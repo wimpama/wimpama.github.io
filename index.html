@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>唐子轩 · Zixuan Tang | AI Systems Architect Portfolio</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+    background: #0b1120;
+    color: #e2e8f0;
+    line-height: 1.6;
+  }
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 36px 24px 64px;
+  }
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+    border: 1px solid #1e3a8a;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .hero h1 { font-size: 32px; font-weight: 800; color: #ffffff; }
+  .hero .subtitle { font-size: 16px; color: #93c5fd; font-weight: 600; margin-top: 4px; }
+  .hero .bio { margin-top: 12px; max-width: 680px; color: #cbd5e1; font-size: 14.5px; }
+  .cta-group { display: flex; flex-direction: column; gap: 9px; min-width: 260px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9.5px 16px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+  .btn-primary { background: #2563eb; color: #ffffff; }
+  .btn-emerald { background: #059669; color: #ffffff; }
+  .btn-ghost { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; }
+
+  .metrics-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 24px 0 36px;
+  }
+  .metric-card {
+    background: #111827;
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .metric-val { font-size: 22px; font-weight: 800; color: #34d399; }
+  .metric-val.blue { color: #38bdf8; }
+  .metric-lbl { font-size: 13px; color: #94a3b8; margin-top: 4px; }
+
+  .section-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #f8fafc;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 4px solid #3b82f6;
+  }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 36px; }
+  @media (max-width: 900px) { .grid-2, .metrics-strip { grid-template-columns: 1fr; } }
+
+  .card {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .card-media { background: #020617; border-bottom: 1px solid #1e293b; }
+  .card-media video { width: 100%; max-height: 310px; display: block; background: #000000; }
+  .card-media img { width: 100%; display: block; cursor: zoom-in; transition: opacity 0.15s ease; }
+  .card-media img:hover { opacity: 0.92; }
+  .card-body { padding: 18px 20px; }
+  .card-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #38bdf8;
+    background: #172554;
+    padding: 2px 9px;
+    border-radius: 99px;
+    margin-bottom: 8px;
+  }
+  .card-badge.green { color: #6ee7b7; background: #064e3b; }
+  .card-title { font-size: 17px; font-weight: 700; color: #ffffff; margin-bottom: 6px; }
+  .card-desc { font-size: 13.5px; color: #94a3b8; }
+  .card-desc a { color: #60a5fa; text-decoration: none; font-weight: 600; }
+
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.92);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    cursor: zoom-out;
+  }
+  .lightbox.active { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 94vh; border-radius: 10px; border: 1px solid #334155; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="hero">
+    <div>
+      <h1>唐子轩 · Zixuan Tang</h1>
+      <div class="subtitle">Senior AI Systems Architect · Founding AI Engineer (Rust + TypeScript)</div>
+      <p class="bio">
+        4 years of systems &amp; full-stack engineering experience (All-in AI Agents &amp; Multimodal since 2023). Specialized in turning research papers and product visions into low-latency, contract-verified 0→1 production AI systems.
+      </p>
+    </div>
+    <div class="cta-group">
+      <a class="btn btn-primary" href="resumes/Zixuan_Tang_Resume_CN.pdf" target="_blank">下载中文简历 PDF（2 页带图）</a>
+      <a class="btn btn-emerald" href="resumes/Zixuan_Tang_Resume_EN.pdf" target="_blank">Download English Resume PDF</a>
+      <a class="btn btn-ghost" href="https://github.com/wimpama/seed-store-rs" target="_blank">GitHub OSS: seed-store-rs (201 Tests)</a>
+      <a class="btn btn-ghost" href="https://www.artz.zone" target="_blank">Live Product: www.artz.zone</a>
+    </div>
+  </header>
+
+  <section class="metrics-strip">
+    <div class="metric-card">
+      <div class="metric-val">-71% ~ -76%</div>
+      <div class="metric-lbl">Hello AI First-Audio Latency (18.30s → 5.24s / 4.45s Cached)</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val blue">201 Tests Pass</div>
+      <div class="metric-lbl">seed-store-rs Open-Source 4-Crate Rust Kernel</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val">86 IPC · 8/8</div>
+      <div class="metric-lbl">Seed Scriptwriting Agent Contracts &amp; Black-Box Acceptance</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-val blue">205 Commits</div>
+      <div class="metric-lbl">MySeed-Future 18-Crate Zero-Unsafe Agent OS</div>
+    </div>
+  </section>
+
+  <h2 class="section-title">实录视频演示 / Live Product Demos</h2>
+  <section class="grid-2">
+    <article class="card">
+      <div class="card-media">
+        <video controls preload="metadata" src="assets/01-hello-ai-demo.mp4"></video>
+      </div>
+      <div class="card-body">
+        <span class="card-badge green">26s Clean Demo · National Museum Deployment</span>
+        <div class="card-title">Hello AI · Native Rust Streaming Voice &amp; 3s Barge-In</div>
+        <p class="card-desc">
+          Zero-Python/CUDA standalone Rust client with managed local Qdrant, parallel intent/preset/RAG routing, concurrent ordered WebSocket TTS, soundcard-clock-synced animation, and instant 3s barge-in interruption.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-media">
+        <video controls preload="metadata" src="assets/02-onetap-design-demo.mp4"></video>
+      </div>
+      <div class="card-body">
+        <span class="card-badge">95s Highlight Reel · 24K+ LOC</span>
+        <div class="card-title">OneTap Design · Multimodal Visual Knowledge Agent Loop</div>
+        <p class="card-desc">
+          End-to-end closed loop: reference ingestion → clarification gate → storyboarding &amp; code-driven animation → automated visual self-review (fixing low-contrast white-on-white text) → 1080p video export.
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <h2 class="section-title">系统架构与性能大图 / Architecture &amp; Benchmarks (Click to Zoom)</h2>
+  <section class="grid-2">
+    <article class="card">
+      <div class="card-media">
+        <img src="assets/seed-script-architecture.png" alt="Seed Script Agent Architecture" onclick="openLightbox(this.src)">
+      </div>
+      <div class="card-body">
+        <span class="card-badge">Agent Runtime &amp; Dirty Propagation</span>
+        <div class="card-title">Seed · Local-First AI Long-Form Scriptwriting Agent</div>
+        <p class="card-desc">
+          L1–L4 narrative DAG, mandatory pre-write clarification gate, Human-in-the-Loop line-by-line Diff approvals, DirtyPropagationService, and Markdown SSOT + rebuildable SQLite/Vector dual index.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-media">
+        <img src="assets/hello-ai-latency-architecture.png" alt="Hello AI Latency Architecture" onclick="openLightbox(this.src)">
+      </div>
+      <div class="card-body">
+        <span class="card-badge green">Systems Latency &amp; Ed25519 OTA</span>
+        <div class="card-title">Hello AI · Rust Streaming Rewrite &amp; Signed OTA Infra</div>
+        <p class="card-desc">
+          Latency breakdown (18.30s → 5.24s streaming / 4.45s cached) paired with <code>product-release</code> Ed25519 manifest-signing &amp; one-click channel rollback.
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <h2 class="section-title">开源与前沿架构 / Open-Source &amp; Independent R&amp;D</h2>
+  <section class="grid-2">
+    <article class="card">
+      <div class="card-body">
+        <span class="card-badge green">Public OSS (MIT) · 201 Offline Tests Pass</span>
+        <div class="card-title">seed-store-rs · Deterministic Agent Store &amp; Atlas Router</div>
+        <p class="card-desc">
+          4-crate Rust kernel (<code>seed-core</code>, <code>seed-store</code>, <code>seed-exec</code>, <code>seed-drivers</code>): zero-I/O pure core, <code>Minter/WriteCap</code> capability-gated <code>as-of</code> fact log, <code>Atlas</code> retrieval-chain planner, and <code>sqlparser</code> AST-allow-listed SQLite driver.<br><br>
+          <a href="https://github.com/wimpama/seed-store-rs" target="_blank">github.com/wimpama/seed-store-rs →</a>
+        </p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-body">
+        <span class="card-badge">Private Flagship · Rust 2024 · 18 Crates</span>
+        <div class="card-title">MySeed-Future · Verifiable Self-Evolving Agent OS</div>
+        <p class="card-desc">
+          <code>unsafe_code = "forbid"</code> 18-crate workspace (205 commits) built around <strong>Pure / Observe / Mutate</strong> primitives, unified resource governance, capability-attenuating handles, Ed25519/KERI tamper-evident audit logs, and deterministic simulation test harness.<br><br>
+          <a href="https://github.com/wimpama" target="_blank">github.com/wimpama →</a>
+        </p>
+      </div>
+    </article>
+  </section>
+</div>
+
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
+  <img id="lightbox-img" src="" alt="Preview">
+</div>
+<script>
+  function openLightbox(src) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('active');
+  }
+</script>
+</body>
+</html>
