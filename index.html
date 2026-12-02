@@ -1,109 +1,277 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>唐子轩 · Zixuan Tang | AI Systems Architect Portfolio</title>
+<title>Zixuan Tang (唐子轩) · AI Systems Architect & Founding Engineer</title>
 <style>
+  :root {
+    --bg: #090d16;
+    --surface: #0f1623;
+    --surface-2: #131c2e;
+    --border: #1e293b;
+    --border-hi: #2b3b55;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --blue: #60a5fa;
+    --blue-bg: #172554;
+    --emerald: #34d399;
+    --emerald-bg: #064e3b;
+    --amber: #fbbf24;
+    --rose: #fb7185;
+  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
-    font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", system-ui, sans-serif;
-    background: #0b1120;
-    color: #e2e8f0;
+    font-family: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
     line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  code, pre, .mono {
+    font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, monospace;
   }
   .container {
     max-width: 1180px;
     margin: 0 auto;
-    padding: 36px 24px 64px;
+    padding: 32px 24px 72px;
   }
+
+  /* Hero */
   .hero {
-    background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
-    border: 1px solid #1e3a8a;
-    border-radius: 16px;
-    padding: 32px;
+    background: linear-gradient(135deg, #0f172a 0%, #111c38 60%, #0d1b2a 100%);
+    border: 1px solid var(--border-hi);
+    border-radius: 14px;
+    padding: 28px 32px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 24px;
     flex-wrap: wrap;
   }
-  .hero h1 { font-size: 32px; font-weight: 800; color: #ffffff; }
-  .hero .subtitle { font-size: 16px; color: #93c5fd; font-weight: 600; margin-top: 4px; }
-  .hero .bio { margin-top: 12px; max-width: 680px; color: #cbd5e1; font-size: 14.5px; }
-  .cta-group { display: flex; flex-direction: column; gap: 9px; min-width: 260px; }
+  .hero-main { max-width: 720px; }
+  .hero-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--emerald);
+    margin-bottom: 6px;
+  }
+  .hero h1 { font-size: 30px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
+  .hero .subtitle { font-size: 15.5px; color: #93c5fd; font-weight: 600; margin-top: 4px; }
+  .hero .bio { margin-top: 10px; color: #cbd5e1; font-size: 14px; }
+  .cta-group { display: flex; flex-direction: column; gap: 8px; min-width: 268px; }
   .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 9.5px 16px;
+    padding: 9px 15px;
     border-radius: 8px;
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 700;
     text-decoration: none;
-    transition: transform 0.15s ease, opacity 0.15s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: transform 0.14s ease, border-color 0.14s ease, opacity 0.14s ease;
   }
-  .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+  .btn:hover { transform: translateY(-1px); opacity: 0.95; }
   .btn-primary { background: #2563eb; color: #ffffff; }
   .btn-emerald { background: #059669; color: #ffffff; }
-  .btn-ghost { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; }
+  .btn-ghost { background: #162033; color: #e2e8f0; border-color: #334155; }
+  .btn-ghost:hover { border-color: #60a5fa; }
 
+  /* KPI Strip */
   .metrics-strip {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 14px;
-    margin: 24px 0 36px;
+    margin: 20px 0 34px;
   }
   .metric-card {
-    background: #111827;
-    border: 1px solid #1e293b;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 16px 18px;
+    padding: 15px 18px;
   }
-  .metric-val { font-size: 22px; font-weight: 800; color: #34d399; }
-  .metric-val.blue { color: #38bdf8; }
-  .metric-lbl { font-size: 13px; color: #94a3b8; margin-top: 4px; }
+  .metric-val { font-size: 20px; font-weight: 800; color: var(--emerald); letter-spacing: -0.01em; }
+  .metric-val.blue { color: var(--blue); }
+  .metric-lbl { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
 
+  /* Section Titles */
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
   .section-title {
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 800;
     color: #f8fafc;
-    margin-bottom: 16px;
     padding-left: 12px;
     border-left: 4px solid #3b82f6;
   }
+  .section-sub {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .section-sub a { color: var(--blue); text-decoration: none; font-weight: 600; }
 
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 36px; }
-  @media (max-width: 900px) { .grid-2, .metrics-strip { grid-template-columns: 1fr; } }
-
-  .card {
+  /* Flagship Terminal Spotlight */
+  .kernel-panel {
+    background: var(--surface);
+    border: 1px solid var(--border-hi);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 38px;
+  }
+  .kernel-top {
+    padding: 16px 20px;
+    background: #111827;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .kernel-title { font-size: 16px; font-weight: 700; color: #ffffff; }
+  .kernel-title span { color: var(--emerald); font-size: 12.5px; margin-left: 8px; font-weight: 600; }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 20px;
+    background: #0c121e;
+    border-bottom: 1px solid var(--border);
+  }
+  .tab-btn {
+    background: #162033;
+    color: #cbd5e1;
+    border: 1px solid #263449;
+    border-radius: 7px;
+    padding: 7px 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+  .tab-btn:hover { border-color: #60a5fa; color: #ffffff; }
+  .tab-btn.active {
+    background: #1d4ed8;
+    border-color: #3b82f6;
+    color: #ffffff;
+  }
+  .terminal-wrap { padding: 18px 20px; background: #070b12; }
+  .cmd-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
     background: #0f172a;
     border: 1px solid #1e293b;
+    border-radius: 8px;
+    padding: 9px 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .cmd-text {
+    font-size: 12.5px;
+    color: #93c5fd;
+    overflow-x: auto;
+  }
+  .copy-btn {
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--emerald); color: var(--emerald); }
+  .term-out {
+    font-size: 12.2px;
+    line-height: 1.55;
+    color: #cbd5e1;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 0;
+  }
+  .term-pane { display: none; }
+  .term-pane.active { display: block; }
+  .pill-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 14px 20px;
+    background: #0f1623;
+    border-top: 1px solid var(--border);
+  }
+  .pill-item {
+    font-size: 12px;
+    color: var(--muted);
+    background: #131c2e;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 11px;
+  }
+  .pill-item strong { display: block; color: #f8fafc; margin-bottom: 2px; font-size: 12.5px; }
+
+  /* Cards Grid */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 36px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 14px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
   }
-  .card-media { background: #020617; border-bottom: 1px solid #1e293b; }
-  .card-media video { width: 100%; max-height: 310px; display: block; background: #000000; }
-  .card-media img { width: 100%; display: block; cursor: zoom-in; transition: opacity 0.15s ease; }
+  .card-media { background: #030712; border-bottom: 1px solid var(--border); }
+  .card-media video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    display: block;
+    background: #030712;
+  }
+  .card-media img {
+    width: 100%;
+    display: block;
+    cursor: zoom-in;
+    transition: opacity 0.15s ease;
+  }
   .card-media img:hover { opacity: 0.92; }
-  .card-body { padding: 18px 20px; }
+  .card-body { padding: 18px 20px; flex: 1; display: flex; flex-direction: column; }
   .card-badge {
     display: inline-block;
-    font-size: 12px;
+    align-self: flex-start;
+    font-size: 11.5px;
     font-weight: 700;
     color: #38bdf8;
-    background: #172554;
+    background: var(--blue-bg);
     padding: 2px 9px;
     border-radius: 99px;
     margin-bottom: 8px;
   }
-  .card-badge.green { color: #6ee7b7; background: #064e3b; }
-  .card-title { font-size: 17px; font-weight: 700; color: #ffffff; margin-bottom: 6px; }
-  .card-desc { font-size: 13.5px; color: #94a3b8; }
-  .card-desc a { color: #60a5fa; text-decoration: none; font-weight: 600; }
+  .card-badge.green { color: #6ee7b7; background: var(--emerald-bg); }
+  .card-title { font-size: 16.5px; font-weight: 700; color: #ffffff; margin-bottom: 7px; }
+  .card-desc { font-size: 13.5px; color: var(--muted); }
+  .card-desc strong { color: #e2e8f0; }
+  .card-links { margin-top: auto; padding-top: 12px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .card-links a { color: var(--blue); text-decoration: none; font-size: 13px; font-weight: 600; }
+  .card-links a:hover { text-decoration: underline; }
 
+  @media (max-width: 900px) {
+    .grid-2, .metrics-strip, .pill-bar { grid-template-columns: 1fr; }
+  }
+
+  /* Lightbox */
   .lightbox {
     display: none;
     position: fixed;
@@ -122,80 +290,234 @@
 <body>
 <div class="container">
   <header class="hero">
-    <div>
-      <h1>唐子轩 · Zixuan Tang</h1>
-      <div class="subtitle">Senior AI Systems Architect · Founding AI Engineer (Rust + TypeScript)</div>
+    <div class="hero-main">
+      <div class="hero-eyebrow">Engineering-First AI Infrastructure · Rust + TypeScript</div>
+      <h1>Zixuan Tang · 唐子轩</h1>
+      <div class="subtitle">Senior AI Systems Architect · Founding AI Engineer</div>
       <p class="bio">
-        4 years of systems &amp; full-stack engineering experience (All-in AI Agents &amp; Multimodal since 2023). Specialized in turning research papers and product visions into low-latency, contract-verified 0→1 production AI systems.
+        4 years of systems &amp; full-stack engineering experience (all-in on production AI Agents, Agent Harnesses &amp; Multimodal RAG since 2023). Specialized in replacing fragile prompt conventions with capability handles, verifiable execution receipts, and contract-tested Rust + TypeScript software.
       </p>
     </div>
     <div class="cta-group">
+      <a class="btn btn-emerald" href="resumes/Zixuan_Tang_Resume_EN.pdf" target="_blank">Download English Resume (PDF)</a>
       <a class="btn btn-primary" href="resumes/Zixuan_Tang_Resume_CN.pdf" target="_blank">下载中文简历 PDF（2 页带图）</a>
-      <a class="btn btn-emerald" href="resumes/Zixuan_Tang_Resume_EN.pdf" target="_blank">Download English Resume PDF</a>
-      <a class="btn btn-ghost" href="https://github.com/wimpama/seed-store-rs" target="_blank">GitHub OSS: seed-store-rs (201 Tests)</a>
-      <a class="btn btn-ghost" href="https://www.artz.zone" target="_blank">Live Product: www.artz.zone</a>
+      <a class="btn btn-ghost" href="https://github.com/wimpama/seed-store-rs" target="_blank">GitHub OSS: seed-store-rs (205 Tests)</a>
+      <a class="btn btn-ghost" href="https://www.artz.zone" target="_blank">Live SaaS: www.artz.zone</a>
     </div>
   </header>
 
   <section class="metrics-strip">
     <div class="metric-card">
-      <div class="metric-val">-71% ~ -76%</div>
-      <div class="metric-lbl">Hello AI First-Audio Latency (18.30s → 5.24s / 4.45s Cached)</div>
+      <div class="metric-val">205 Tests · 4 Demos</div>
+      <div class="metric-lbl">seed-store-rs Open-Source 4-Crate Rust Kernel (Green CI)</div>
     </div>
     <div class="metric-card">
-      <div class="metric-val blue">201 Tests Pass</div>
-      <div class="metric-lbl">seed-store-rs Open-Source 4-Crate Rust Kernel</div>
+      <div class="metric-val blue">130K+ LOC · 0 Unsafe</div>
+      <div class="metric-lbl">Private 16-Crate Rust 2024 Deterministic Agent Runtime</div>
     </div>
     <div class="metric-card">
-      <div class="metric-val">86 IPC · 8/8</div>
-      <div class="metric-lbl">Seed Scriptwriting Agent Contracts &amp; Black-Box Acceptance</div>
+      <div class="metric-val">33K+ LOC Rust RAG</div>
+      <div class="metric-lbl">Future Classroom Dual-Agent Tutor &amp; Teacher Meta-Analytics</div>
     </div>
     <div class="metric-card">
-      <div class="metric-val blue">205 Commits</div>
-      <div class="metric-lbl">MySeed-Future 18-Crate Zero-Unsafe Agent OS</div>
+      <div class="metric-val blue">-71% ~ -76% Latency</div>
+      <div class="metric-lbl">Hello AI Pure Rust Streaming (18.30s → 5.24s) + Ed25519 OTA</div>
     </div>
   </section>
 
-  <h2 class="section-title">实录视频演示 / Live Product Demos</h2>
+  <!-- SECTION 1: FLAGSHIP OSS AGENT KERNEL -->
+  <div class="section-head">
+    <h2 class="section-title">Open-Source Systems Kernel · seed-store-rs (Run Locally, Zero API Keys)</h2>
+    <div class="section-sub">
+      Extracted cleanly from my private agent runtime work · <a href="https://github.com/wimpama/seed-store-rs" target="_blank">View Repository on GitHub →</a>
+    </div>
+  </div>
+
+  <section class="kernel-panel">
+    <div class="kernel-top">
+      <div class="kernel-title">
+        Interactive Offline Proof Suite <span>MIT · 4 Crates · 205 Passing Tests</span>
+      </div>
+      <div class="section-sub">Click tabs below to inspect real captured outputs from each runnable example</div>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showTab(0)">01 · Capability &amp; Taint Guard</button>
+      <button class="tab-btn" onclick="showTab(1)">02 · Tri-State Receipt &amp; OCC</button>
+      <button class="tab-btn" onclick="showTab(2)">03 · Compiled Zero-LLM Hotpath</button>
+      <button class="tab-btn" onclick="showTab(3)">04 · Scoped Evidence Gate</button>
+    </div>
+    <div class="terminal-wrap">
+      <div class="term-pane active" data-pane="0">
+        <div class="cmd-bar">
+          <code class="cmd-text">cargo run -p seed-drivers --example 01_capability_taint_guard</code>
+          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
+        </div>
+        <pre class="term-out">=== 1. Secret Vault: Credentials Never Enter Model Context ===
+  [BLOCKED] Model attempted TrustedInput::from_human -> Err(NotHuman)
+  [PASS]    Human stored secret -> opaque ref "s-18ed79ee6cdf3df8-9170-0-1", Debug view = Vault(1 entries, &lt;redacted&gt;)
+
+=== 2. Taint Tracking &amp; Control-Flow Isolation ===
+  [PASS]    Data taint blocks_auto_mutation = false
+  [BLOCKED] Control-tainted route blocks_auto_mutation = true
+  [BLOCKED] Program cannot write SubscriptionKind::Own (routes=true) or self-open GoalState::Proposed
+
+=== 3. Narrowest AuthScope + CommitIntent Binding ===
+  [PASS]    Staging run inside narrowest AuthScope -> 0 violations
+  [BLOCKED] Swapping staging -> prod binding rejected: [ResourceInstanceNew { slot: "ledger" }]
+  [BLOCKED] Escalating reversibility/visibility rejected: [IrreversibleNotAllowed, VisibleToOthersNotAllowed]
+  [BLOCKED] Expired Ask or bait-and-switch draft fails CommitIntent::approves_commit
+
+=== 4. SQLite AST Allow-List: Rejects Unrecognized/Injected SQL ===
+  [PASS]    Clean parameterized SELECT harvested
+  [BLOCKED] Rejected multi_stmt: NotSelect
+  [BLOCKED] Rejected ddl_dml: NotSelect
+  [BLOCKED] Rejected union_exfil: Unsupported("集合运算或非 SELECT")
+  [BLOCKED] Rejected or_param: UnresolvedParam(":oid")</pre>
+      </div>
+
+      <div class="term-pane" data-pane="1">
+        <div class="cmd-bar">
+          <code class="cmd-text">cargo run -p seed-drivers --example 02_tristate_receipt_replay</code>
+          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
+        </div>
+        <pre class="term-out">=== 1. Tri-State Outcome &amp; Fact-Plane Redaction ===
+  [PASS]    HTTP write timeout -> Outcome::Unconfirmed(UnobservableFailure)
+  [PASS]    Fact-plane projection redacted raw message -> {"Unconfirmed":{"cause":"UnobservableFailure","detail":{"phase":"Process","code":"Undeclared"}}}
+
+=== 2. Exclusive State Machine, Expect OCC &amp; Activity Idempotency ===
+  [BLOCKED] Exclusive write without Expect -> ExclusiveWithoutExpect
+  [BLOCKED] Illegal state jump pending -> refunded -> TransitionDenied
+  [BLOCKED] Crash-recovery replay with same activity key -> DuplicateActivity(TxId(3))
+  [BLOCKED] Concurrent stale writer -> ExpectationFailed(current=charged)
+
+=== 3. As-Of Temporal Replay &amp; 3-Stage Value-Plane Erasure ===
+  [PASS]    As-of query: TxId(2) = Kw(Keyword("pending")), TxId(3) = Kw(Keyword("charged"))
+  [PASS]    Value-plane stream erased immediately on erase_begin; hash chain verified OK</pre>
+      </div>
+
+      <div class="term-pane" data-pane="2">
+        <div class="cmd-bar">
+          <code class="cmd-text">cargo run -p seed-drivers --example 03_compiled_hotpath</code>
+          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
+        </div>
+        <pre class="term-out">=== 1. Cold Path: Derive &amp; Persist Content-Addressed PlanTemplate ===
+  [COMPILED] Steps: 2 -> stored under Hash sha256:ae49e64a93252af49459d718aebe5df2b59a82acfc9e578b59aea290630f2310
+
+=== 2. Hot Path: Load by Content Hash &amp; Execute Twice Without LLM ===
+  [HOT RUN]  o-100 -> result=["enterprise"], receipts=2, journal_entries=6
+  [HOT RUN]  o-200 -> result=["pro"], receipts=2, journal_entries=6</pre>
+      </div>
+
+      <div class="term-pane" data-pane="3">
+        <div class="cmd-bar">
+          <code class="cmd-text">cargo run -p seed-drivers --example 04_scoped_evidence_gate</code>
+          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
+        </div>
+        <pre class="term-out">=== 1. Honest Version Strength &amp; Consistency ===
+  [PASS]    Strong/Strong -> Holds; Weak/Weak -> Recheck; Eventual -> Recheck
+  [PASS]    Mixed manifest downgraded to weak version -> Weak(Digest16(861e701231c164afded458ad05f2d040))
+
+=== 2. Scoped Evidence Invalidation on Drift ===
+  [BLOCKED] Mutation Receipt invalidated prior read-set -> still_valid = false
+  [BLOCKED] Expired deadline invalidated CommitIntent      -> still_valid = false
+
+=== 3. Explicit-Only Gate Relaxation &amp; Anti-Forged Observation ===
+  [PASS]    Implicit Accepted/Ignored may_relax_gates=false; Explicit Verified/AuditPassed=true
+  [BLOCKED] Model claiming Observed evidence over executor stream -> EvidenceNotOwned</pre>
+      </div>
+    </div>
+    <div class="pill-bar">
+      <div class="pill-item"><strong>Object-Capability / CaMeL</strong>Authority in unforgeable handles, Vault separation, taint tracking &amp; SQL AST allow-listing.</div>
+      <div class="pill-item"><strong>Durable Tri-State Receipts</strong>Separates Unconfirmed write timeouts from safe retries; OCC Expect preconditions &amp; replay.</div>
+      <div class="pill-item"><strong>AI as Compiler</strong>Multi-hop Atlas routes compile once into SHA-256 PlanTemplates for zero-LLM hotpaths.</div>
+      <div class="pill-item"><strong>Scoped Evidence Gates</strong>Weak/Eventual reads return Recheck; drift receipts expire approvals; anti-forged provenance.</div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PRODUCTION AGENT HARNESS & DUAL-AGENT SYSTEMS -->
+  <div class="section-head">
+    <h2 class="section-title">Production Agent Harnesses &amp; Live Recordings</h2>
+    <div class="section-sub">Commercial dual-agent RAG, multimodal agent IDE, SaaS billing, and private systems runtime</div>
+  </div>
+
   <section class="grid-2">
     <article class="card">
       <div class="card-media">
-        <video controls preload="metadata" src="assets/01-hello-ai-demo.mp4"></video>
+        <video controls preload="metadata" poster="assets/poster-fc-student.jpg" src="assets/03-future-classroom-student.mp4"></video>
       </div>
       <div class="card-body">
-        <span class="card-badge green">26s Clean Demo · National Museum Deployment</span>
-        <div class="card-title">Hello AI · Native Rust Streaming Voice &amp; 3s Barge-In</div>
+        <span class="card-badge green">Commercial Higher-Ed · 33K+ LOC Rust Axum · Harbin Eng. Univ.</span>
+        <div class="card-title">Future Classroom · Verifiable Multimodal RAG &amp; Student Agent Harness</div>
         <p class="card-desc">
-          Zero-Python/CUDA standalone Rust client with managed local Qdrant, parallel intent/preset/RAG routing, concurrent ordered WebSocket TTS, soundcard-clock-synced animation, and instant 3s barge-in interruption.
+          Host-isolated <strong>Rust Axum + SQLite + Qdrant</strong> backend with Office-free ingestion (PDF, PPTX OMML-to-LaTeX via MathJax SVG, resumable VLM OCR). Every answer binds inline clickable page citations, runs through a Socratic pedagogy verifier (<code>pedagogy.rs</code>), renders schema-validated interactive physics visuals (<code>teaching_visuals.rs</code>), maintains dual-layer learning memory, and logs per-turn JSON AI Trace cost audits.
         </p>
       </div>
     </article>
 
     <article class="card">
       <div class="card-media">
-        <video controls preload="metadata" src="assets/02-onetap-design-demo.mp4"></video>
+        <video controls preload="metadata" poster="assets/poster-fc-teacher.jpg" src="assets/04-future-classroom-teacher.mp4"></video>
       </div>
       <div class="card-body">
-        <span class="card-badge">95s Highlight Reel · 24K+ LOC</span>
-        <div class="card-title">OneTap Design · Multimodal Visual Knowledge Agent Loop</div>
+        <span class="card-badge">Dual-Agent Loop · Cohort Interaction Analytics · Teacher Meta-Agent</span>
+        <div class="card-title">Future Classroom · Teacher Meta-Agent &amp; Misconception Insights</div>
         <p class="card-desc">
-          End-to-end closed loop: reference ingestion → clarification gate → storyboarding &amp; code-driven animation → automated visual self-review (fixing low-contrast white-on-white text) → 1080p video export.
+          Treats student-AI dialogue logs as structured telemetry for a <strong>second Teacher-Side Analyst Agent</strong> (<code>teaching_analysis.rs</code> + <code>teaching_insights.rs</code>): clusters recurring student misconceptions across cohorts, pinpoints knowledge-base coverage blind spots, routes unresolved escalations via <code>tickets.rs</code>, and generates actionable instructor reports.
         </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-media">
+        <video controls preload="metadata" poster="assets/poster-onetap.jpg" src="assets/02-onetap-design-demo.mp4"></video>
+      </div>
+      <div class="card-body">
+        <span class="card-badge">95s Highlight Reel · 24K+ LOC · 76 Skill Entries · 117+ Tests</span>
+        <div class="card-title">OneTap Design (一点设计) · Multimodal Visual Knowledge Agent</div>
+        <p class="card-desc">
+          End-to-end visual creation loop on Electron/React + Rust/Qdrant: reference ingestion → clarification gate → storyboarding &amp; code-driven animation → automated visual contrast self-review (fixing low-contrast text before delivery) → 1080p video export.
+        </p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-body">
+        <span class="card-badge green">Live Commercial SaaS · 162+ Commits · Public Endpoint</span>
+        <div class="card-title">Artz.zone (致美 AI) · Production AIGC Studio &amp; Token Billing</div>
+        <p class="card-desc">
+          Full-stack production monorepo (<strong>Rust Axum + SQLx + PostgreSQL + React 19</strong>) powering async image/video pipelines, immutable versioned pricing, idempotent compute-credit settlement by actual token cost, dual-bucket Aliyun OSS + CDN direct upload, and <code>sqlx::test</code> + <code>wiremock</code> contract suites.
+        </p>
+        <div style="margin: 16px 0; border-top: 1px solid var(--border); padding-top: 16px;">
+          <span class="card-badge">Private R&amp;D · 16-Crate Rust 2024 · unsafe_code = "forbid"</span>
+          <div class="card-title">Deterministic Self-Evolving Agent Runtime (130K+ LOC)</div>
+          <p class="card-desc">
+            Contract-driven 16-crate Rust workspace enforcing mechanical invariants via custom lint/gate tooling across planning, execution, tamper-evident append-only logs, capability attenuation, and deterministic simulation harnesses.
+          </p>
+        </div>
+        <div class="card-links">
+          <a href="https://www.artz.zone" target="_blank">Visit Live SaaS: www.artz.zone →</a>
+          <a href="https://github.com/wimpama/seed-store-rs" target="_blank">Explore Open Kernel: seed-store-rs →</a>
+        </div>
       </div>
     </article>
   </section>
 
-  <h2 class="section-title">系统架构与性能大图 / Architecture &amp; Benchmarks (Click to Zoom)</h2>
+  <!-- SECTION 3: SYSTEMS ARCHITECTURE & BENCHMARKS -->
+  <div class="section-head">
+    <h2 class="section-title">Systems Architecture &amp; Latency Benchmarks (Click Diagrams to Zoom)</h2>
+    <div class="section-sub">Graph dirty propagation, human-in-the-loop diff guardrails, native Rust voice rewrite &amp; Ed25519 OTA</div>
+  </div>
+
   <section class="grid-2">
     <article class="card">
       <div class="card-media">
         <img src="assets/seed-script-architecture.png" alt="Seed Script Agent Architecture" onclick="openLightbox(this.src)">
       </div>
       <div class="card-body">
-        <span class="card-badge">Agent Runtime &amp; Dirty Propagation</span>
-        <div class="card-title">Seed · Local-First AI Long-Form Scriptwriting Agent</div>
+        <span class="card-badge">86 Contracted Tauri IPCs · 8/8 Black-Box Acceptance</span>
+        <div class="card-title">Seed · Local-First Long-Form Scriptwriting Agent IDE</div>
         <p class="card-desc">
-          L1–L4 narrative DAG, mandatory pre-write clarification gate, Human-in-the-Loop line-by-line Diff approvals, DirtyPropagationService, and Markdown SSOT + rebuildable SQLite/Vector dual index.
+          L1–L4 narrative dependency DAG, mandatory pre-write clarification gate, line-by-line Human-in-the-Loop Diff approvals, <code>DirtyPropagationService</code> cascading updates across dependent chapters, and Markdown+YAML SSOT with rebuildable SQLite/Vector index.
         </p>
       </div>
     </article>
@@ -205,68 +527,42 @@
         <img src="assets/hello-ai-latency-architecture.png" alt="Hello AI Latency Architecture" onclick="openLightbox(this.src)">
       </div>
       <div class="card-body">
-        <span class="card-badge green">Systems Latency &amp; Ed25519 OTA</span>
-        <div class="card-title">Hello AI · Rust Streaming Rewrite &amp; Signed OTA Infra</div>
+        <span class="card-badge green">-71% ~ -76% First-Audio Latency · 36 Offline Tests · Ed25519 OTA</span>
+        <div class="card-title">Hello AI · Native Rust Streaming Rewrite &amp; Signed OTA Infra</div>
         <p class="card-desc">
-          Latency breakdown (18.30s → 5.24s streaming / 4.45s cached) paired with <code>product-release</code> Ed25519 manifest-signing &amp; one-click channel rollback.
+          Eliminated Python/CUDA runtime overhead via a standalone native Rust client + managed local Qdrant + 3-sentence concurrent ordered WebSocket TTS + incremental PCM decoding (<code>18.30s → 5.24s</code> streaming / <code>4.45s</code> cached), paired with Ed25519 manifest signing &amp; one-click channel rollback.
         </p>
-      </div>
-    </article>
-  </section>
-
-  <h2 class="section-title">更多生产系统落地 / More Production Systems</h2>
-  <section class="grid-2">
-    <article class="card">
-      <div class="card-body">
-        <span class="card-badge">Commercial Higher-Ed Deployment · Harbin Eng. Univ.</span>
-        <div class="card-title">Future Classroom AI Teaching Assistant (未来课堂 AI 助教)</div>
-        <p class="card-desc">
-          Host-isolated <strong>Rust Axum + SQLite + Qdrant</strong> multimodal RAG backend: Office-free parsers (PDF, PPTX OMML-to-LaTeX via MathJax SVG, DOCX, macro-safe Excel, video keyframes) + resumable VLM page OCR. Features structured tutoring guardrails, in-chat interactive physics simulation widgets, dual-layer student learning memory, teacher-in-the-loop handoffs, and per-turn JSON AI Trace cost auditing.
-        </p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-body">
-        <span class="card-badge green">Live Commercial SaaS · 162+ Commits</span>
-        <div class="card-title">Artz.zone (致美 AI) · Commercial AIGC Studio &amp; Token Billing</div>
-        <p class="card-desc">
-          Full-stack production monorepo (<strong>Rust Axum + SQLx + PostgreSQL + React 19</strong>) powering text-to-image/video async pipelines, immutable versioned pricing, idempotent compute-credit settlement by actual token cost, dual-bucket Aliyun OSS + CDN direct upload, and <code>sqlx::test</code> + <code>wiremock</code> contract suites.<br><br>
-          <a href="https://www.artz.zone" target="_blank">Visit Live Platform: www.artz.zone →</a>
-        </p>
-      </div>
-    </article>
-  </section>
-
-  <h2 class="section-title">开源与前沿架构 / Open-Source &amp; Independent R&amp;D</h2>
-  <section class="grid-2">
-    <article class="card">
-      <div class="card-body">
-        <span class="card-badge green">Public OSS (MIT) · 201 Offline Tests Pass</span>
-        <div class="card-title">seed-store-rs · Deterministic Agent Store &amp; Atlas Router</div>
-        <p class="card-desc">
-          4-crate Rust kernel (<code>seed-core</code>, <code>seed-store</code>, <code>seed-exec</code>, <code>seed-drivers</code>): zero-I/O pure core, <code>Minter/WriteCap</code> capability-gated <code>as-of</code> fact log, <code>Atlas</code> retrieval-chain planner, and <code>sqlparser</code> AST-allow-listed SQLite driver.<br><br>
-          <a href="https://github.com/wimpama/seed-store-rs" target="_blank">github.com/wimpama/seed-store-rs →</a>
-        </p>
-      </div>
-    </article>
-    <article class="card">
-      <div class="card-body">
-        <span class="card-badge">Private Flagship · Rust 2024 · 18 Crates</span>
-        <div class="card-title">MySeed-Future · Verifiable Self-Evolving Agent OS</div>
-        <p class="card-desc">
-          <code>unsafe_code = "forbid"</code> 18-crate workspace (205 commits) built around <strong>Pure / Observe / Mutate</strong> primitives, unified resource governance, capability-attenuating handles, Ed25519/KERI tamper-evident audit logs, and deterministic simulation test harness.<br><br>
-          <a href="https://github.com/wimpama" target="_blank">github.com/wimpama →</a>
-        </p>
+        <div class="card-links">
+          <a href="assets/01-hello-ai-demo.mp4" target="_blank">Watch 26s Rust Voice &amp; 3s Barge-In Recording →</a>
+        </div>
       </div>
     </article>
   </section>
 </div>
 
 <div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
-  <img id="lightbox-img" src="" alt="Preview">
+  <img id="lightbox-img" src="" alt="Architecture Preview">
 </div>
+
 <script>
+  function showTab(idx) {
+    document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+      btn.classList.toggle('active', i === idx);
+    });
+    document.querySelectorAll('.term-pane').forEach((pane, i) => {
+      pane.classList.toggle('active', i === idx);
+    });
+  }
+
+  function copyCmd(btn) {
+    const cmd = btn.parentElement.querySelector('.cmd-text').textContent.trim();
+    navigator.clipboard.writeText(cmd).then(() => {
+      const prev = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = prev; }, 1400);
+    });
+  }
+
   function openLightbox(src) {
     document.getElementById('lightbox-img').src = src;
     document.getElementById('lightbox').classList.add('active');
