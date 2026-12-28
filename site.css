@@ -91,7 +91,7 @@ pre{font:13.5px/1.83 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;pad
 .compact p{max-width:890px;font-size:15px;margin-top:6px}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
 .duo small,.compact small{margin-left:9px}
-video{aspect-ratio:1.8;background:#050604;border-radius:6px;object-fit:contain}
+video{-webkit-touch-callout:none;-webkit-user-drag:none;aspect-ratio:1.8;background:#050604;border-radius:6px;object-fit:contain}
 .duo video{margin:13px 0 11px}.duo p{font-size:15px}.duo .jump{display:inline-flex;vertical-align:baseline}
 #xana{display:grid;grid-template-columns:27% 1fr;gap:4%;align-items:start}
 #xana h3{font-size:23px}

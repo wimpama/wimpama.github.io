@@ -581,7 +581,8 @@ function start(title,kind){
  $('#guide').hidden=true
  screen.replaceChildren();$('#caption').textContent=title
  screen.className='';dlg.className=kind;$('#zoomIn').setAttribute('aria-pressed','false')
- $('#open').hidden=kind==='note';$('#zoomIn').hidden=kind!=='image'
+ $('#open').hidden=kind!=='image';$('#zoomIn').hidden=kind!=='image'
+ if(kind!=='image')$('#open').removeAttribute('href')
  $('.pager').hidden=true
  if(!dlg.open)dlg.showModal()
  dlg.scrollTop=0
@@ -624,8 +625,9 @@ all('[data-gallery]').forEach(b=>b.onclick=()=>showGallery(b.dataset.gallery,Num
 $('#inspect-coach').onclick=()=>showGallery('coach')
 all('[data-video]').forEach(b=>b.onclick=()=>{
  const [title,file,txt]=details[lang].videos[b.dataset.video];start(title,'movie')
- $('#open').textContent=tr('Video ↗','原视频 ↗');$('#open').href=asset('assets/'+file)
- const v=document.createElement('video');v.controls=true;v.playsInline=true;v.src=asset('assets/'+file)
+ const v=document.createElement('video')
+ v.setAttribute('controlslist','nodownload');v.draggable=false
+ v.controls=true;v.playsInline=true;v.src=asset('assets/'+file)
  v.setAttribute('aria-label',title);screen.append(v,ui('p',txt));v.play().catch(()=>{})
 })
 all('[data-note]').forEach(b=>b.onclick=()=>{
@@ -635,6 +637,11 @@ all('[data-note]').forEach(b=>b.onclick=()=>{
 $('#close').onclick=()=>dlg.close()
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
 dlg.onclose=()=>screen.replaceChildren()
+for(const event of ['contextmenu','dragstart']){
+ document.addEventListener(event,e=>{
+  if(e.target instanceof HTMLVideoElement)e.preventDefault()
+ },true)
+}
 document.addEventListener('play',e=>all('video').forEach(v=>{if(v!==e.target&&!v.paused)v.pause()}),true)
 const artzFilm=$('#artz-film')
 const cues=all('#artz [data-cue]')
