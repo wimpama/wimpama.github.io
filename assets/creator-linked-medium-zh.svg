@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1960" viewBox="0 0 720 980" role="img" aria-labelledby="name desc"><title id="name">创作智能体 · 记忆、推理与经验学习</title><desc id="desc">微信与录音进入带来源的时序事件图。检索补不齐条件时，用信息价值判断要不要追问。独立探索多个叙事方向，剔除没有依据的说法，融合可兼容的开场与演示，再按个人偏好评估。作者选题之后生成提纲、口播和分镜。事实更正只修正对应事件，表达策略经留出集和反例验证后才能用于下一次创作。</desc>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.81" fill="#375065" opacity=".42"/></pattern>
+<marker id="a0" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#89a6bf" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a1" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#7bcaff" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a2" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#c9b4ff" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a3" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#61e5c2" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a4" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ffca7f" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a5" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ff9f90" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a6" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#bccfdf" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a7" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#90aabd" d="M0 0L8 4L0 8L2 4Z"/></marker>
+</defs><rect width="100%" height="100%" fill="#091826"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<path d="M29 22C41.5 22 41.5 31 54 31" stroke="#7bcaff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="29" cy="22" r="2.5" fill="#7bcaff" stroke="#7bcaff" stroke-width="1.6"/>
+<path d="M29 31C41.5 31 41.5 31 54 31" stroke="#c9b4ff" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="29" cy="31" r="2.5" fill="#c9b4ff" stroke="#c9b4ff" stroke-width="1.6"/>
+<path d="M29 40C41.5 40 41.5 31 54 31" stroke="#61e5c2" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="29" cy="40" r="2.5" fill="#61e5c2" stroke="#61e5c2" stroke-width="1.6"/>
+<circle cx="55" cy="31" r="4" fill="#091826" stroke="#61e5c2" stroke-width="1.6"/>
+<text x="74" y="38" data-bound="356" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="650" fill="#f0f7ff">创作智能体  /  Agent Harness</text>
+<path d="M459 31L485 31" stroke="#bccfdf" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a6)"/>
+<text x="492" y="35" data-bound="62" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.6" font-weight="500" fill="#bccfdf">数据流</text>
+<path d="M555 31L581 31" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="588" y="35" data-bound="111" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.6" font-weight="500" fill="#bccfdf">追问与反馈</text>
+<path d="M34 58L686 58" stroke="#324b5e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="35" y="72" width="25" height="21" rx="4" fill="#7bcaff" stroke="none" stroke-width="1" />
+<text x="47.5" y="87.3" data-bound="23" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13.7" font-weight="700" fill="#091826">01</text>
+<text x="69" y="89" data-bound="615" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.1" font-weight="650" fill="#f0f7ff">事件记忆与主动追问</text>
+<text x="684" y="88" data-bound="345" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.25" font-weight="550" fill="#7bcaff">微信 · 随身录音 · ASR</text>
+<path d="M45 117.96L45 122.04" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M48.55 113.88L48.55 126.12" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52.1 115.92L52.1 124.08" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M55.65 111.84L55.65 128.16" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M59.2 115.24L59.2 124.76" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62.75 117.96L62.75 122.04" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M66.3 116.6L66.3 123.4" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69.85 113.88L69.85 126.12" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M73.4 115.92L73.4 124.08" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M76.95 117.96L76.95 122.04" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80.5 115.24L80.5 124.76" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M84.05 117.28L84.05 122.72" stroke="#7bcaff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<text x="96" y="125" data-bound="124" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="620" fill="#f0f7ff">跨天对话</text>
+<path d="M44 151L44 240" stroke="#324b5e" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="44" cy="149" r="3.6" fill="#091826" stroke="#7bcaff" stroke-width="1.6"/>
+<text x="57" y="152" data-bound="151" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="550" fill="#7bcaff">周二  /  实测</text>
+<text x="57" y="170" data-bound="152" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="500" fill="#f0f7ff">「已帮您修改」</text>
+<circle cx="44" cy="193" r="3.6" fill="#091826" stroke="#7bcaff" stroke-width="1.6"/>
+<text x="57" y="196" data-bound="151" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="550" fill="#7bcaff">周四  /  店主提问</text>
+<text x="57" y="214" data-bound="152" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="500" fill="#f0f7ff">选客服，看榜单就够吗？</text>
+<circle cx="44" cy="237" r="3.6" fill="#ffca7f" stroke="#ffca7f" stroke-width="1.6"/>
+<text x="57" y="240" data-bound="151" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="550" fill="#ffca7f">作者补充  /  同一次测试</text>
+<text x="57" y="258" data-bound="152" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" font-weight="500" fill="#f0f7ff">接了，还没查操作日志</text>
+<rect x="239" y="106" width="216" height="159" rx="9" fill="#102738" stroke="#3a6177" stroke-width="1" />
+<path d="M249 118C249 113 263 113 263 118 V129 C263 134 249 134 249 129Z" stroke="#7bcaff" fill="#122d43" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249 118 C249 123 263 123 263 118" stroke="#7bcaff" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249 123.5 C249 128.5 263 128.5 263 123.5" stroke="#7bcaff" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="273" y="128" data-bound="168" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.4" font-weight="650" fill="#f0f7ff">双时态事件图</text>
+<path d="M208 149C222 149 222 149 236 149" stroke="#7bcaff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M208 193C222 193 222 183 236 183" stroke="#7bcaff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M208 237C222 237 222 217 236 217" stroke="#ffca7f" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<path d="M257 149C285 149 285 149 313 149" stroke="#7bcaff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M257 183C285 183 285 183 313 183" stroke="#7bcaff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M257 217C285 217 285 217 313 217" stroke="#ffca7f" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<path d="M320 149C346 149 346 166 372 166" stroke="#7bcaff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 183C346 183 346 166 372 166" stroke="#c9b4ff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 217C346 217 346 201 372 201" stroke="#ffca7f" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<path d="M320 149C346 149 346 201 372 201" stroke="#7bcaff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="254" cy="149" r="3.8" fill="#7bcaff" stroke="#7bcaff" stroke-width="1.6"/>
+<circle cx="254" cy="183" r="3.8" fill="#7bcaff" stroke="#7bcaff" stroke-width="1.6"/>
+<circle cx="254" cy="217" r="3.8" fill="#ffca7f" stroke="#ffca7f" stroke-width="1.6"/>
+<circle cx="317" cy="149" r="3.8" fill="#091826" stroke="#7bcaff" stroke-width="1.6"/>
+<circle cx="317" cy="183" r="3.8" fill="#091826" stroke="#7bcaff" stroke-width="1.6"/>
+<circle cx="317" cy="217" r="3.8" fill="#091826" stroke="#ffca7f" stroke-width="1.6"/>
+<path d="M376 161L381 166L376 171L371 166Z" stroke="#c9b4ff" fill="#262640" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M376 196L381 201L376 206L371 201Z" stroke="#61e5c2" fill="#103136" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="389" y="170" data-bound="62" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="550" fill="#c9b4ff">需求</text>
+<text x="389" y="205" data-bound="62" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="550" fill="#61e5c2">证据</text>
+<rect x="266" y="138" width="43" height="20" rx="1" fill="#102738" stroke="none" stroke-width="1" />
+<text x="286" y="152.8" data-bound="43" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11.7" font-weight="530" fill="#7bcaff">实测</text>
+<rect x="266" y="172" width="43" height="20" rx="1" fill="#102738" stroke="none" stroke-width="1" />
+<text x="286" y="186.8" data-bound="43" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11.7" font-weight="530" fill="#7bcaff">选型</text>
+<rect x="266" y="206" width="43" height="20" rx="1" fill="#102738" stroke="none" stroke-width="1" />
+<text x="286" y="220.8" data-bound="43" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="11.7" font-weight="530" fill="#ffca7f">权限</text>
+<text x="347" y="246" data-bound="206" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.1" font-weight="450" fill="#bccfdf">事件时间 × 记录时间</text>
+<rect x="489" y="106" width="194" height="159" rx="9" fill="#102738" stroke="#3a6177" stroke-width="1" />
+<path d="M455 144L487 144" stroke="#7bcaff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M16 16l6 6M18 10a8 8 0 1 1-16 0a8 8 0 0 1 16 0M7 10h6M10 7v6" transform="translate(500 116) scale(0.6666666666666666)" fill="none" stroke="#7bcaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="522" y="129" data-bound="149" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.3" font-weight="650" fill="#f0f7ff">按缺口补检</text>
+<text x="586" y="150" data-bound="181" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.25" font-weight="500" fill="#bccfdf">BM25 + 向量 → 重排</text>
+<text x="586" y="168" data-bound="179" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="450" fill="#bccfdf">主体 · 原话 · 限定条件</text>
+<path d="M501 180L671 180" stroke="#324b5e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="586" y="200" data-bound="184" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.4" font-weight="600" fill="#f0f7ff">还缺一个关键条件？</text>
+<text x="586" y="222" data-bound="186" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="560" fill="#ffca7f">净 VoI = 期望增益 − 打扰成本</text>
+<text x="586" y="247" data-bound="181" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.9" font-weight="600" fill="#ffca7f">净收益为正，追问</text>
+<path d="M586 265L586 277Q586 284 579 284L51 284Q44 284 44 277L44 245" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<rect x="147" y="271" width="332" height="25" rx="2" fill="#091826" stroke="none" stroke-width="1" />
+<text x="313" y="289" data-bound="330" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.1" font-weight="520" fill="#ffca7f">教练追问   “说改好了的那个，接了订单系统吗？”</text>
+<path d="M683 159L694 159Q702 159 702 167L702 299Q702 307 694 307L63 307Q55 307 55 315L55 362" stroke="#7bcaff" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="429" y="296" width="224" height="22" rx="1" fill="#091826" stroke="none" stroke-width="1" />
+<text x="541" y="311" data-bound="220" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.1" font-weight="530" fill="#7bcaff">EvidenceSet   /   只传有依据的事实</text>
+<rect x="81" y="323" width="25" height="21" rx="4" fill="#c9b4ff" stroke="none" stroke-width="1" />
+<text x="93.5" y="338.3" data-bound="23" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13.7" font-weight="700" fill="#091826">02</text>
+<text x="115" y="340" data-bound="569" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.1" font-weight="650" fill="#f0f7ff">跨事件推理与候选融合</text>
+<text x="684" y="339" data-bound="345" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.25" font-weight="550" fill="#c9b4ff">推理时搜索 · 证据约束</text>
+<rect x="34" y="364" width="119" height="95" rx="7" fill="#262640" stroke="#69578a" stroke-width="1" />
+<text x="93.5" y="386" data-bound="110" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.2" font-weight="650" fill="#f0f7ff">跨事件关联</text>
+<text x="93.5" y="409" data-bound="109" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.65" font-weight="500" fill="#bccfdf">调用排名</text>
+<text x="93.5" y="428" data-bound="102" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="600" fill="#c9b4ff">×</text>
+<text x="93.5" y="447" data-bound="110" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.65" font-weight="500" fill="#bccfdf">操作日志</text>
+<path d="M153 412C176 412 176 374 199 374" stroke="#c9b4ff" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<circle cx="212" cy="374" r="10.5" fill="#262640" stroke="#c9b4ff" stroke-width="1.2"/>
+<text x="212" y="378.5" data-bound="19" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13" font-weight="650" fill="#c9b4ff">A</text>
+<text x="230" y="375" data-bound="111" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="620" fill="#f0f7ff">回放实测</text>
+<text x="230" y="392" data-bound="109" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="430" fill="#bccfdf">让观众听见原话</text>
+<path d="M153 412C176 412 176 425 199 425" stroke="#c9b4ff" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<circle cx="212" cy="425" r="10.5" fill="#262640" stroke="#c9b4ff" stroke-width="1.2"/>
+<text x="212" y="429.5" data-bound="19" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13" font-weight="650" fill="#c9b4ff">B</text>
+<text x="230" y="426" data-bound="111" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="620" fill="#f0f7ff">店主验收</text>
+<text x="230" y="443" data-bound="109" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="430" fill="#bccfdf">现场核对订单</text>
+<path d="M153 412C176 412 176 476 199 476" stroke="#ff9f90" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5)" stroke-dasharray="4 4"/>
+<circle cx="212" cy="476" r="10.5" fill="#33272c" stroke="#ff9f90" stroke-width="1.2"/>
+<text x="212" y="480.5" data-bound="19" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13" font-weight="650" fill="#ff9f90">C</text>
+<text x="230" y="477" data-bound="111" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="620" fill="#ff9f90">订单已变更</text>
+<text x="230" y="494" data-bound="109" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="430" fill="#bccfdf">无凭据，剪枝</text>
+<circle cx="154" cy="412" r="3" fill="#c9b4ff" stroke="#c9b4ff" stroke-width="1.6"/>
+<path d="M340 374C358 374 358 393 376 393" stroke="#c9b4ff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M340 425C358 425 358 405 376 405" stroke="#c9b4ff" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M385 390.2L393.8 399L385 407.8L376.2 399Z" stroke="#c9b4ff" fill="#262640" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M394 399L402 399" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="412" y="375" width="70" height="24" rx="5" fill="#262640" stroke="#c9b4ff" stroke-width="0.85" />
+<text x="447" y="391.4" data-bound="63" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="550" fill="#c9b4ff">A 的开场</text>
+<rect x="412" y="405" width="70" height="24" rx="5" fill="#262640" stroke="#c9b4ff" stroke-width="0.85" />
+<text x="447" y="421.4" data-bound="63" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="550" fill="#c9b4ff">B 的落点</text>
+<path d="M397 399L399.5 399Q402 399 402 396.5L402 391Q402 387 406 387L410 387" stroke="#c9b4ff" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M402 399L402 413Q402 417 406 417L410 417" stroke="#c9b4ff" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<text x="419" y="450" data-bound="147" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="550" fill="#c9b4ff">共享证据 · 候选融合</text>
+<path d="M339 476L350 476" stroke="#ff9f90" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<path d="M351 472L359 480" stroke="#ff9f90" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M359 472L351 480" stroke="#ff9f90" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M482 387L488 387Q493 387 493 392L493 412Q493 417 488 417L482 417" stroke="#c9b4ff" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M493 402L509 402" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="511" y="363" width="171" height="111" rx="7" fill="#262640" stroke="#78609f" stroke-width="1" />
+<path d="M16 7a4 4 0 1 1-8 0a4 4 0 1 1 8 0M4 21c0-9 16-9 16 0z" transform="translate(521 374) scale(0.6666666666666666)" fill="none" stroke="#c9b4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="542" y="387" data-bound="136" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.75" font-weight="650" fill="#f0f7ff">个性化奖励模型</text>
+<text x="596.5" y="408" data-bound="163" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="450" fill="#bccfdf">按作者与场景生成量表</text>
+<text x="596.5" y="429" data-bound="163" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="450" fill="#bccfdf">换序盲评 · 分歧估计</text>
+<path d="M525 440L668 440" stroke="#51496b" fill="none" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+<text x="596.5" y="461" data-bound="159" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.7" font-weight="550" fill="#c9b4ff">偏好不明，保留备选</text>
+<path d="M596 474L596 515Q596 520 591 520L583 520" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="34" y="506" width="547" height="31" rx="5" fill="#191e37" stroke="#443b64" stroke-width="1" />
+<text x="44" y="526" data-bound="80" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.45" font-weight="600" fill="#c9b4ff">候选 A+B</text>
+<text x="120" y="526" data-bound="450" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.2" font-weight="550" fill="#f0f7ff">“接了后台，它就真的改了吗？”   →   核对操作日志</text>
+<path d="M558 537L558 545Q558 550 563 550L573 550Q578 550 578 555L578 575" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<text x="681" y="559" data-bound="107" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.7" font-weight="550" fill="#c9b4ff">作者选定</text>
+<rect x="35" y="545" width="25" height="21" rx="4" fill="#61e5c2" stroke="none" stroke-width="1" />
+<text x="47.5" y="560.3" data-bound="23" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13.7" font-weight="700" fill="#091826">03</text>
+<text x="69" y="562" data-bound="615" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.1" font-weight="650" fill="#f0f7ff">写稿、核验与交付</text>
+<rect x="511" y="577" width="171" height="75" rx="6" fill="#103136" stroke="#324b5e" stroke-width="1" />
+<path d="M12 2l4 4-4 4-4-4zM12 10v3H5v4m7-4h7v4M2 17h6v5H2zM16 17h6v5h-6z" transform="translate(521 588.5) scale(0.6666666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="542" y="601.5" data-bound="135" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.2" font-weight="650" fill="#f0f7ff">叙事依赖图</text>
+<text x="596.5" y="619.5" data-bound="163" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="450" fill="#bccfdf">脚本 · 心流口播 · 分镜</text>
+<text x="596.5" y="636.5" data-bound="163" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="450" fill="#bccfdf">段落绑定原话位置</text>
+<path d="M511 614L489 614" stroke="#61e5c2" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<rect x="246" y="577" width="241" height="75" rx="7" fill="#102d33" stroke="#387361" stroke-width="1" />
+<path d="M3 5l9-3 9 3v7q-1 6-9 10-8-4-9-10zM8 12l3 3 5-6" transform="translate(258 586) scale(0.6666666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="279" y="600" data-bound="200" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.2" font-weight="650" fill="#f0f7ff">独立核验</text>
+<text x="259" y="621" data-bound="221" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.35" font-weight="520" fill="#bccfdf">事实核验   /   逐句对齐原话 · NLI</text>
+<text x="259" y="640" data-bound="221" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.35" font-weight="520" fill="#bccfdf">叙事兑现   /   结尾回答了开场吗？</text>
+<path d="M246 614L198 614" stroke="#61e5c2" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<text x="222" y="605" data-bound="42" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="11.75" font-weight="650" fill="#61e5c2">PASS</text>
+<rect x="35" y="577" width="161" height="75" rx="6" fill="#103136" stroke="#61e5c2" stroke-width="1.15" />
+<path d="M6 2h12v20H6zM10 5h4M10 19h4" transform="translate(45 588.5) scale(0.6666666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="66" y="601.5" data-bound="125" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.2" font-weight="650" fill="#61e5c2">小程序交稿</text>
+<text x="115.5" y="619.5" data-bound="153" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="450" fill="#bccfdf">CAS + Outbox</text>
+<text x="115.5" y="636.5" data-bound="153" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="450" fill="#bccfdf">只提交完整修订</text>
+<path d="M434 652L434 669Q434 674 439 674L592 674Q597 674 597 669L597 654" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<rect x="464" y="662" width="113" height="23" rx="2" fill="#091826" stroke="none" stroke-width="1" />
+<text x="520" y="678" data-bound="111" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.1" font-weight="550" fill="#ffca7f">只改依赖段落</text>
+<path d="M284 652L284 671Q284 676 279 676L25 676Q20 676 20 671L20 123Q20 118 25 118L37 118" stroke="#7bcaff" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="4 4"/>
+<rect x="152" y="664" width="119" height="23" rx="2" fill="#091826" stroke="none" stroke-width="1" />
+<text x="211" y="680" data-bound="118" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.3" font-weight="550" fill="#7bcaff">缺失原话则补检</text>
+<path d="M84 652L84 720" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<circle cx="84" cy="676" r="3.5" fill="#091826" stroke="none" stroke-width="1"/>
+<path d="M84 672L84 680" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<rect x="111" y="694" width="25" height="21" rx="4" fill="#ffca7f" stroke="none" stroke-width="1" />
+<text x="123.5" y="709.3" data-bound="23" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="13.7" font-weight="700" fill="#091826">04</text>
+<text x="145" y="711" data-bound="539" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.1" font-weight="650" fill="#f0f7ff">从改稿中学习</text>
+<text x="684" y="710" data-bound="345" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.25" font-weight="550" fill="#ffca7f">离线验证  /  下一次任务生效</text>
+<rect x="35" y="728" width="648" height="132" rx="9" fill="#142431" stroke="#465564" stroke-width="1" />
+<path d="M84 720L84 726Q84 730 84 734L84 738" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<path d="M4 16L17 3l4 4L8 20l-5 1zM13 7l4 4M13 21h9" transform="translate(49 744) scale(0.6666666666666666)" fill="none" stroke="#ffca7f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="757" data-bound="118" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="650" fill="#f0f7ff">修改归因</text>
+<text x="49" y="783" data-bound="130" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.2" font-weight="550" fill="#7bcaff">事实更正</text>
+<text x="49" y="807" data-bound="130" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.2" font-weight="550" fill="#ffca7f">表达偏好</text>
+<path d="M176 745L176 842" stroke="#324b5e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M339 745L339 842" stroke="#324b5e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M527 745L527 842" stroke="#324b5e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="258" y="757" data-bound="147" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="620" fill="#f0f7ff">候选策略</text>
+<path d="M151 803L184 803" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="258" y="783" data-bound="147" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.25" font-weight="500" fill="#bccfdf">限于产品实测类视频</text>
+<text x="258" y="807" data-bound="135" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.1" font-weight="550" fill="#ffca7f">先放原话，再讲判断</text>
+<text x="258" y="837" data-bound="145" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.1" font-weight="500" fill="#bccfdf">适用范围 · 正例 · 反例</text>
+<path d="M322 803L353 803" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="433" y="757" data-bound="150" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="620" fill="#f0f7ff">配对回放</text>
+<text x="433" y="782" data-bound="161" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.3" font-weight="500" fill="#bccfdf">按时间留出后续任务</text>
+<path d="M377 804L425.5 804" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)"/>
+<circle cx="371" cy="804" r="4" fill="#ffca7f" stroke="#ffca7f" stroke-width="1.6"/>
+<text x="371" y="825" data-bound="59.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.3" font-weight="550" fill="#bccfdf">原策略</text>
+<path d="M438.5 804L487 804" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)"/>
+<circle cx="432.5" cy="804" r="4" fill="#091826" stroke="#ffca7f" stroke-width="1.6"/>
+<text x="432.5" y="825" data-bound="59.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.3" font-weight="550" fill="#bccfdf">候选</text>
+<circle cx="494" cy="804" r="4" fill="#091826" stroke="#ffca7f" stroke-width="1.6"/>
+<text x="494" y="825" data-bound="59.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.3" font-weight="550" fill="#bccfdf">盲选</text>
+<path d="M501 803L539 803" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="605" y="757" data-bound="138" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="620" fill="#f0f7ff">策略库</text>
+<text x="605" y="782" data-bound="141" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="500" fill="#bccfdf">盲选胜出且无新增错误</text>
+<rect x="547" y="792" width="117" height="24" rx="5" fill="#322c23" stroke="#ffca7f" stroke-width="0.85" />
+<text x="605.5" y="808.4" data-bound="110" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="550" fill="#ffca7f">版本化策略</text>
+<text x="605" y="837" data-bound="135" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.25" font-weight="500" fill="#bccfdf">失效即回滚</text>
+<path d="M45 779L14 779Q9 779 9 774L9 103Q9 98 14 98L245.5 98Q249 98 249 101.5L249 105" stroke="#7bcaff" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="4 4"/>
+<path d="M665 804L704 804Q709 804 709 799L709 424Q709 419 704 419L684 419" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<path d="M34 878L686 878" stroke="#324b5e" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M5 6h14v12H5z M2 9h3m-3 6h3m14-6h3m-3 6h3M9 3v3m6-3v3M9 18v3m6-3v3M9 10l2 2-2 2m4 0h2" transform="translate(36 893) scale(0.7916666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="908" data-bound="113" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13.8" font-weight="650" fill="#f0f7ff">Rust / Tokio</text>
+<text x="171" y="908" data-bound="506" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.6" font-weight="500" fill="#bccfdf">任务快照  ·  状态机  ·  检查点  ·  重试与令牌预算</text>
+<path d="M36 926C36 921 52 921 52 926 V934 C52 939 36 939 36 934Z" stroke="#7bcaff" fill="#122d43" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M36 926 C36 931 52 931 52 926" stroke="#7bcaff" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M36 930 C36 935 52 935 52 930" stroke="#7bcaff" fill="none" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="60" y="936" data-bound="103" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.9" font-weight="610" fill="#7bcaff">PostgreSQL</text>
+<text x="171" y="936" data-bound="508" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="510" fill="#bccfdf">原文与版本    /    Qdrant   稠密与稀疏索引    /    OpenTelemetry   执行轨迹</text>
+<path d="M35 958L56 958" stroke="#7bcaff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="4 4"/>
+<text x="62" y="962" data-bound="145" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.1" font-weight="450" fill="#bccfdf">回查与更正</text>
+<path d="M226 958L247 958" stroke="#ffca7f" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="253" y="962" data-bound="225" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.1" font-weight="450" fill="#bccfdf">人类反馈与策略更新</text>
+<text x="670" y="962" data-bound="202" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12.05" font-weight="500" fill="#ffca7f">版本冲突或超限  →  保留旧稿</text>
+</svg>

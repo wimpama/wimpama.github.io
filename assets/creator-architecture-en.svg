@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="2352" viewBox="0 0 1120 1176" role="img" aria-labelledby="name desc"><title id="name">Creative agent · Memory, reasoning and learning</title><desc id="desc">Source-linked events connect voice notes across days. Value of information determines whether to ask a question. Parallel proposals are grounded, combined and evaluated against the author’s preferences. Approved ideas become a script, speaking cues and shots. Fact edits update the event. Style rules must pass held-out replay and counterexamples before reuse.</desc>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.81" fill="#375065" opacity=".42"/></pattern>
+<marker id="a0" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#89a6bf" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a1" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#7bcaff" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a2" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#c9b4ff" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a3" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#61e5c2" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a4" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ffca7f" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a5" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ff9f90" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a6" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#bccfdf" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a7" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#90aabd" d="M0 0L8 4L0 8L2 4Z"/></marker>
+</defs><rect width="100%" height="100%" fill="#091826"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<path d="M45.11 26.4C64.56 26.4 64.56 37.2 84 37.2" stroke="#7bcaff" fill="none" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="45.11" cy="26.4" r="3.21" fill="#7bcaff" stroke="#7bcaff" stroke-width="2.06"/>
+<path d="M45.11 37.2C64.56 37.2 64.56 37.2 84 37.2" stroke="#c9b4ff" fill="none" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="45.11" cy="37.2" r="3.21" fill="#c9b4ff" stroke="#c9b4ff" stroke-width="2.06"/>
+<path d="M45.11 48C64.56 48 64.56 37.2 84 37.2" stroke="#61e5c2" fill="none" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="45.11" cy="48" r="3.21" fill="#61e5c2" stroke="#61e5c2" stroke-width="2.06"/>
+<circle cx="85.56" cy="37.2" r="5.14" fill="#091826" stroke="#61e5c2" stroke-width="2.06"/>
+<text x="115.11" y="45.6" data-bound="553.78" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="28.27" font-weight="650" fill="#f0f7ff">Creative agent  /  Harness</text>
+<path d="M714 37.2L754.44 37.2" stroke="#bccfdf" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a6)"/>
+<text x="765.33" y="42" data-bound="96.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.19" font-weight="500" fill="#bccfdf">Data</text>
+<path d="M863.33 37.2L903.78 37.2" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="914.67" y="42" data-bound="172.67" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.19" font-weight="500" fill="#bccfdf">User feedback</text>
+<path d="M52.89 69.6L1067.11 69.6" stroke="#324b5e" fill="none" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="54.44" y="86.4" width="38.89" height="25.2" rx="5.14" fill="#7bcaff" stroke="none" stroke-width="1.28" />
+<text x="73.89" y="104.76" data-bound="35.78" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="17.6" font-weight="700" fill="#091826">01</text>
+<text x="107.33" y="106.8" data-bound="956.67" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20.69" font-weight="650" fill="#f0f7ff">Memory &amp; active clarification</text>
+<text x="1064" y="105.6" data-bound="536.67" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.74" font-weight="550" fill="#7bcaff">WeChat + recorder  /  ASR · per-account scope</text>
+<path d="M70 141.55L70 146.45" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M75.52 136.66L75.52 151.34" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M81.04 139.1L81.04 148.9" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M86.57 134.21L86.57 153.79" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.09 138.29L92.09 149.71" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M97.61 141.55L97.61 146.45" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M103.13 139.92L103.13 148.08" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108.66 136.66L108.66 151.34" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M114.18 139.1L114.18 148.9" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M119.7 141.55L119.7 146.45" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M125.22 138.29L125.22 149.71" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M130.74 140.74L130.74 147.26" stroke="#7bcaff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" />
+<text x="149.33" y="150" data-bound="192.89" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.99" font-weight="620" fill="#f0f7ff">Across sessions</text>
+<path d="M68.44 181.2L68.44 288" stroke="#324b5e" fill="none" stroke-width="2.31" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="68.44" cy="178.8" r="4.63" fill="#091826" stroke="#7bcaff" stroke-width="2.06"/>
+<text x="88.67" y="182.4" data-bound="234.89" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="550" fill="#7bcaff">Tue  /  Bot B</text>
+<text x="88.67" y="204" data-bound="236.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.7" font-weight="500" fill="#f0f7ff">“All fixed for you.”</text>
+<circle cx="68.44" cy="231.6" r="4.63" fill="#091826" stroke="#7bcaff" stroke-width="2.06"/>
+<text x="88.67" y="235.2" data-bound="234.89" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="550" fill="#7bcaff">Thu  /  Shop owner</text>
+<text x="88.67" y="256.8" data-bound="236.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.7" font-weight="500" fill="#f0f7ff">Pick the top-ranked bot?</text>
+<circle cx="68.44" cy="284.4" r="4.63" fill="#ffca7f" stroke="#ffca7f" stroke-width="2.06"/>
+<text x="88.67" y="288" data-bound="234.89" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="550" fill="#ffca7f">Reply  /  Same test</text>
+<text x="88.67" y="309.6" data-bound="236.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.7" font-weight="500" fill="#f0f7ff">No access. No address.</text>
+<rect x="371.78" y="127.2" width="336" height="190.8" rx="11.56" fill="#102738" stroke="#3a6177" stroke-width="1.28" />
+<path d="M387.33 141.6C387.33 135.6 409.11 135.6 409.11 141.6 V154.8 C409.11 160.8 387.33 160.8 387.33 154.8Z" stroke="#7bcaff" fill="#122d43" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M387.33 141.6 C387.33 147.6 409.11 147.6 409.11 141.6" stroke="#7bcaff" fill="none" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M387.33 148.2 C387.33 154.2 409.11 154.2 409.11 148.2" stroke="#7bcaff" fill="none" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round" />
+<text x="424.67" y="153.6" data-bound="261.33" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18.5" font-weight="650" fill="#f0f7ff">Bitemporal graph</text>
+<path d="M323.56 178.8C345.33 178.8 345.33 178.8 367.11 178.8" stroke="#7bcaff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M323.56 231.6C345.33 231.6 345.33 219.6 367.11 219.6" stroke="#7bcaff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M323.56 284.4C345.33 284.4 345.33 260.4 367.11 260.4" stroke="#ffca7f" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<path d="M399.78 178.8C443.33 178.8 443.33 178.8 486.89 178.8" stroke="#7bcaff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M399.78 219.6C443.33 219.6 443.33 219.6 486.89 219.6" stroke="#7bcaff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M399.78 260.4C443.33 260.4 443.33 260.4 486.89 260.4" stroke="#ffca7f" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<path d="M497.78 178.8C538.22 178.8 538.22 199.2 578.67 199.2" stroke="#7bcaff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M497.78 219.6C538.22 219.6 538.22 199.2 578.67 199.2" stroke="#c9b4ff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M497.78 260.4C538.22 260.4 538.22 241.2 578.67 241.2" stroke="#ffca7f" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<path d="M497.78 178.8C538.22 178.8 538.22 241.2 578.67 241.2" stroke="#7bcaff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="395.11" cy="178.8" r="4.88" fill="#7bcaff" stroke="#7bcaff" stroke-width="2.06"/>
+<circle cx="395.11" cy="219.6" r="4.88" fill="#7bcaff" stroke="#7bcaff" stroke-width="2.06"/>
+<circle cx="395.11" cy="260.4" r="4.88" fill="#ffca7f" stroke="#ffca7f" stroke-width="2.06"/>
+<circle cx="493.11" cy="178.8" r="4.88" fill="#091826" stroke="#7bcaff" stroke-width="2.06"/>
+<circle cx="493.11" cy="219.6" r="4.88" fill="#091826" stroke="#7bcaff" stroke-width="2.06"/>
+<circle cx="493.11" cy="260.4" r="4.88" fill="#091826" stroke="#ffca7f" stroke-width="2.06"/>
+<path d="M584.89 193.2L592.67 199.2L584.89 205.2L577.11 199.2Z" stroke="#c9b4ff" fill="#262640" stroke-width="1.93" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M584.89 235.2L592.67 241.2L584.89 247.2L577.11 241.2Z" stroke="#61e5c2" fill="#103136" stroke-width="1.93" stroke-linecap="round" stroke-linejoin="round" />
+<text x="605.11" y="204" data-bound="96.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.93" font-weight="550" fill="#c9b4ff">Intent</text>
+<text x="605.11" y="246" data-bound="96.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.93" font-weight="550" fill="#61e5c2">Proof</text>
+<rect x="413.78" y="165.6" width="66.89" height="24" rx="1.28" fill="#102738" stroke="none" stroke-width="1.28" />
+<text x="444.89" y="183.36" data-bound="66.89" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.03" font-weight="530" fill="#7bcaff">Test</text>
+<rect x="413.78" y="206.4" width="66.89" height="24" rx="1.28" fill="#102738" stroke="none" stroke-width="1.28" />
+<text x="444.89" y="224.16" data-bound="66.89" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.03" font-weight="530" fill="#7bcaff">Choice</text>
+<rect x="413.78" y="247.2" width="66.89" height="24" rx="1.28" fill="#102738" stroke="none" stroke-width="1.28" />
+<text x="444.89" y="264.96" data-bound="66.89" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.03" font-weight="530" fill="#ffca7f">Access</text>
+<text x="539.78" y="295.2" data-bound="320.44" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.55" font-weight="450" fill="#bccfdf">PostgreSQL  /  Event time × logged time</text>
+<rect x="760.67" y="127.2" width="301.78" height="190.8" rx="11.56" fill="#102738" stroke="#3a6177" stroke-width="1.28" />
+<path d="M707.78 172.8L757.56 172.8" stroke="#7bcaff" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<path d="M16 16l6 6M18 10a8 8 0 1 1-16 0a8 8 0 0 1 16 0M7 10h6M10 7v6" transform="translate(777.78 139.2) scale(0.8566666666666666)" fill="none" stroke="#7bcaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="154.8" data-bound="231.78" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18.38" font-weight="650" fill="#f0f7ff">Gap retrieval</text>
+<text x="911.56" y="180" data-bound="281.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.74" font-weight="500" fill="#bccfdf">BM25 + Qwen3 vectors → rerank</text>
+<text x="911.56" y="201.6" data-bound="278.44" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.93" font-weight="450" fill="#bccfdf">Subject · quote · conditions</text>
+<path d="M779.33 216L1043.78 216" stroke="#324b5e" fill="none" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
+<text x="911.56" y="240" data-bound="286.22" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.22" font-weight="600" fill="#f0f7ff">Still missing a key fact?</text>
+<text x="911.56" y="266.4" data-bound="289.33" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="560" fill="#ffca7f">Net VoI = gain − effort</text>
+<text x="911.56" y="296.4" data-bound="281.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.58" font-weight="600" fill="#ffca7f">Net gain &gt; 0 · ask</text>
+<path d="M911.56 318L911.56 331.81Q911.56 340.8 902.5699999999999 340.8L77.42999999999999 340.8Q68.44 340.8 68.44 331.81L68.44 294" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<rect x="228.67" y="325.2" width="516.44" height="30" rx="2.57" fill="#091826" stroke="none" stroke-width="1.28" />
+<text x="486.89" y="346.8" data-bound="513.33" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.83" font-weight="520" fill="#ffca7f">“Did the bot that said ‘all fixed’ have order access?”</text>
+<path d="M1062.44 190.8L1081.72 190.8Q1092 190.8 1092 201.08L1092 358.12Q1092 368.4 1081.72 368.4L95.84 368.4Q85.56 368.4 85.56 378.67999999999995L85.56 434.4" stroke="#7bcaff" fill="none" stroke-width="1.73" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)"/>
+<rect x="667.33" y="355.2" width="348.44" height="26.4" rx="1.28" fill="#091826" stroke="none" stroke-width="1.28" />
+<text x="841.56" y="373.2" data-bound="342.22" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.55" font-weight="530" fill="#7bcaff">EvidenceSet  /  Supported claims</text>
+<rect x="126" y="387.6" width="38.89" height="25.2" rx="5.14" fill="#c9b4ff" stroke="none" stroke-width="1.28" />
+<text x="145.44" y="405.96" data-bound="35.78" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="17.6" font-weight="700" fill="#091826">02</text>
+<text x="178.89" y="408" data-bound="885.11" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20.69" font-weight="650" fill="#f0f7ff">Story search &amp; fusion</text>
+<text x="1064" y="406.8" data-bound="536.67" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.74" font-weight="550" fill="#c9b4ff">Test-time search  /  Ground first, then rank</text>
+<rect x="52.89" y="436.8" width="185.11" height="114" rx="8.99" fill="#262640" stroke="#69578a" stroke-width="1.28" />
+<text x="145.44" y="463.2" data-bound="171.11" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18.25" font-weight="650" fill="#f0f7ff">Link events</text>
+<text x="145.44" y="490.8" data-bound="169.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.26" font-weight="500" fill="#bccfdf">Usage rank</text>
+<text x="145.44" y="513.6" data-bound="158.67" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.42" font-weight="600" fill="#c9b4ff">×</text>
+<text x="145.44" y="536.4" data-bound="171.11" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.26" font-weight="500" fill="#bccfdf">Actual access</text>
+<path d="M238 494.4C273.78 494.4 273.78 448.8 309.56 448.8" stroke="#c9b4ff" fill="none" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<circle cx="329.78" cy="448.8" r="13.49" fill="#262640" stroke="#c9b4ff" stroke-width="1.54"/>
+<text x="329.78" y="454.2" data-bound="29.56" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="16.7" font-weight="650" fill="#c9b4ff">A</text>
+<text x="357.78" y="450" data-bound="172.67" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.35" font-weight="620" fill="#f0f7ff">Test replay</text>
+<text x="357.78" y="470.4" data-bound="169.56" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="430" fill="#bccfdf">Use the quote</text>
+<path d="M238 494.4C273.78 494.4 273.78 510 309.56 510" stroke="#c9b4ff" fill="none" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<circle cx="329.78" cy="510" r="13.49" fill="#262640" stroke="#c9b4ff" stroke-width="1.54"/>
+<text x="329.78" y="515.4" data-bound="29.56" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="16.7" font-weight="650" fill="#c9b4ff">B</text>
+<text x="357.78" y="511.2" data-bound="172.67" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.35" font-weight="620" fill="#f0f7ff">Buyer checklist</text>
+<text x="357.78" y="531.6" data-bound="169.56" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="430" fill="#bccfdf">Check the order</text>
+<path d="M238 494.4C273.78 494.4 273.78 571.2 309.56 571.2" stroke="#ff9f90" fill="none" stroke-width="2.12" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a5)" stroke-dasharray="4 4"/>
+<circle cx="329.78" cy="571.2" r="13.49" fill="#33272c" stroke="#ff9f90" stroke-width="1.54"/>
+<text x="329.78" y="576.6" data-bound="29.56" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="16.7" font-weight="650" fill="#ff9f90">C</text>
+<text x="357.78" y="572.4" data-bound="172.67" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.35" font-weight="620" fill="#ff9f90">Shipping loss</text>
+<text x="357.78" y="592.8" data-bound="169.56" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="430" fill="#bccfdf">No proof · prune</text>
+<circle cx="239.56" cy="494.4" r="3.85" fill="#c9b4ff" stroke="#c9b4ff" stroke-width="2.06"/>
+<path d="M528.89 448.8C556.89 448.8 556.89 471.6 584.89 471.6" stroke="#c9b4ff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M528.89 510C556.89 510 556.89 486 584.89 486" stroke="#c9b4ff" fill="none" stroke-width="2.06" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M598.89 468.24L612.58 478.8L598.89 489.36L585.2 478.8Z" stroke="#c9b4ff" fill="#262640" stroke-width="1.93" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M612.89 478.8L625.33 478.8" stroke="#c9b4ff" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="640.89" y="450" width="108.89" height="28.8" rx="6.42" fill="#262640" stroke="#c9b4ff" stroke-width="1.09" />
+<text x="695.33" y="469.68" data-bound="98" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="550" fill="#c9b4ff">A · hook</text>
+<rect x="640.89" y="486" width="108.89" height="28.8" rx="6.42" fill="#262640" stroke="#c9b4ff" stroke-width="1.09" />
+<text x="695.33" y="505.68" data-bound="98" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="550" fill="#c9b4ff">B · close</text>
+<path d="M617.56 478.8L621.4449999999999 478.8Q625.33 478.8 625.33 474.91499999999996L625.33 470.62499999999994Q625.33 464.4 631.5550000000001 464.4L637.78 464.4" stroke="#c9b4ff" fill="none" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<path d="M625.33 478.8L625.33 494.175Q625.33 500.4 631.5550000000001 500.4L637.78 500.4" stroke="#c9b4ff" fill="none" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<text x="651.78" y="540" data-bound="228.67" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.93" font-weight="550" fill="#c9b4ff">Grounded fusion</text>
+<path d="M527.33 571.2L544.44 571.2" stroke="#ff9f90" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<path d="M546 566.4L558.44 576" stroke="#ff9f90" fill="none" stroke-width="2.31" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M558.44 566.4L546 576" stroke="#ff9f90" fill="none" stroke-width="2.31" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M749.78 464.4L760.47 464.4Q766.89 464.4 766.89 470.82L766.89 493.97999999999996Q766.89 500.4 760.47 500.4L749.78 500.4" stroke="#c9b4ff" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M766.89 482.4L791.78 482.4" stroke="#c9b4ff" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="794.89" y="435.6" width="266" height="133.2" rx="8.99" fill="#262640" stroke="#78609f" stroke-width="1.28" />
+<path d="M16 7a4 4 0 1 1-8 0a4 4 0 1 1 8 0M4 21c0-9 16-9 16 0z" transform="translate(810.44 448.8) scale(0.8566666666666666)" fill="none" stroke="#c9b4ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="843.11" y="464.4" data-bound="211.56" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.67" font-weight="650" fill="#f0f7ff">Personalized RM</text>
+<text x="927.89" y="489.6" data-bound="253.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.93" font-weight="450" fill="#bccfdf">Author × task rubric</text>
+<text x="927.89" y="514.8" data-bound="253.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.93" font-weight="450" fill="#bccfdf">Swap order · compare</text>
+<path d="M816.67 528L1039.11 528" stroke="#51496b" fill="none" stroke-width="1.16" stroke-linecap="round" stroke-linejoin="round" />
+<text x="927.89" y="553.2" data-bound="247.33" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.32" font-weight="550" fill="#c9b4ff">Unsure? Keep both</text>
+<path d="M927.11 568.8L927.11 617.58Q927.11 624 920.69 624L906.89 624" stroke="#c9b4ff" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="52.89" y="607.2" width="850.89" height="37.2" rx="6.42" fill="#191e37" stroke="#443b64" stroke-width="1.28" />
+<text x="68.44" y="631.2" data-bound="124.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" fill="#c9b4ff">A+B</text>
+<text x="136.89" y="631.2" data-bound="756" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.96" font-weight="550" fill="#f0f7ff">“All fixed? I never gave it an address.”   →   Check a test order</text>
+<path d="M868 644.4L868 653.58Q868 660 874.42 660L892.69 660Q899.11 660 899.11 666.42L899.11 690" stroke="#c9b4ff" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<text x="1059.33" y="670.8" data-bound="166.44" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.32" font-weight="550" fill="#c9b4ff">Creator picks</text>
+<rect x="54.44" y="654" width="38.89" height="25.2" rx="5.14" fill="#61e5c2" stroke="none" stroke-width="1.28" />
+<text x="73.89" y="672.36" data-bound="35.78" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="17.6" font-weight="700" fill="#091826">03</text>
+<text x="107.33" y="674.4" data-bound="956.67" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20.69" font-weight="650" fill="#f0f7ff">Draft, verify &amp; commit</text>
+<rect x="794.89" y="692.4" width="266" height="90" rx="7.71" fill="#103136" stroke="#324b5e" stroke-width="1.28" />
+<path d="M12 2l4 4-4 4-4-4zM12 10v3H5v4m7-4h7v4M2 17h6v5H2zM16 17h6v5h-6z" transform="translate(810.44 706.2) scale(0.8566666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="843.11" y="721.8" data-bound="210" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18.25" font-weight="650" fill="#f0f7ff">Beat DAG</text>
+<text x="927.89" y="743.4" data-bound="253.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="450" fill="#bccfdf">Script · cues · shots</text>
+<text x="927.89" y="763.8" data-bound="253.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="450" fill="#bccfdf">Beat → source span</text>
+<path d="M794.89 736.8L760.67 736.8" stroke="#61e5c2" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<rect x="382.67" y="692.4" width="374.89" height="90" rx="8.99" fill="#102d33" stroke="#387361" stroke-width="1.28" />
+<path d="M3 5l9-3 9 3v7q-1 6-9 10-8-4-9-10zM8 12l3 3 5-6" transform="translate(401.33 703.2) scale(0.8566666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="434" y="720" data-bound="311.11" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18.25" font-weight="650" fill="#f0f7ff">Independent checks</text>
+<text x="402.89" y="745.2" data-bound="343.78" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.87" font-weight="520" fill="#bccfdf">NLI  /  Does the source support it?</text>
+<text x="402.89" y="768" data-bound="343.78" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.87" font-weight="520" fill="#bccfdf">Payoff  /  Is the opening resolved?</text>
+<path d="M382.67 736.8L308 736.8" stroke="#61e5c2" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<text x="345.33" y="726" data-bound="65.33" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="15.1" font-weight="650" fill="#61e5c2">PASS</text>
+<rect x="54.44" y="692.4" width="250.44" height="90" rx="7.71" fill="#103136" stroke="#61e5c2" stroke-width="1.48" />
+<path d="M6 2h12v20H6zM10 5h4M10 19h4" transform="translate(70 706.2) scale(0.8566666666666666)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102.67" y="721.8" data-bound="194.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18.25" font-weight="650" fill="#61e5c2">Mini app</text>
+<text x="179.67" y="743.4" data-bound="238" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="450" fill="#bccfdf">CAS + Outbox</text>
+<text x="179.67" y="763.8" data-bound="238" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="450" fill="#bccfdf">Atomic revision</text>
+<path d="M675.11 782.4L675.11 802.38Q675.11 808.8 681.53 808.8L922.25 808.8Q928.67 808.8 928.67 802.38L928.67 784.8" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<rect x="721.78" y="794.4" width="175.78" height="27.6" rx="2.57" fill="#091826" stroke="none" stroke-width="1.28" />
+<text x="808.89" y="813.6" data-bound="172.67" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.55" font-weight="550" fill="#ffca7f">Repair beats</text>
+<path d="M441.78 782.4L441.78 804.7800000000001Q441.78 811.2 435.35999999999996 811.2L37.53 811.2Q31.11 811.2 31.11 804.7800000000001L31.11 148.01999999999998Q31.11 141.6 37.53 141.6L57.56 141.6" stroke="#7bcaff" fill="none" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="4 4"/>
+<rect x="236.44" y="796.8" width="185.11" height="27.6" rx="2.57" fill="#091826" stroke="none" stroke-width="1.28" />
+<text x="328.22" y="816" data-bound="183.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.81" font-weight="550" fill="#7bcaff">Refetch sources</text>
+<path d="M130.67 782.4L130.67 864" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<circle cx="130.67" cy="811.2" r="4.5" fill="#091826" stroke="none" stroke-width="1.28"/>
+<path d="M130.67 806.4L130.67 816" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round"  stroke-dasharray="4 4"/>
+<rect x="172.67" y="832.8" width="38.89" height="25.2" rx="5.14" fill="#ffca7f" stroke="none" stroke-width="1.28" />
+<text x="192.11" y="851.16" data-bound="35.78" text-anchor="middle" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="17.6" font-weight="700" fill="#091826">04</text>
+<text x="225.56" y="853.2" data-bound="838.44" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="20.69" font-weight="650" fill="#f0f7ff">Learning from edits</text>
+<text x="1064" y="852" data-bound="536.67" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.74" font-weight="550" fill="#ffca7f">Offline validation  /  Next run only</text>
+<rect x="54.44" y="873.6" width="1008" height="158.4" rx="11.56" fill="#142431" stroke="#465564" stroke-width="1.28" />
+<path d="M130.67 864L130.67 871.2Q130.67 876 130.67 880.8L130.67 885.6" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<path d="M4 16L17 3l4 4L8 20l-5 1zM13 7l4 4M13 21h9" transform="translate(76.22 892.8) scale(0.8566666666666666)" fill="none" stroke="#ffca7f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110.44" y="908.4" data-bound="183.56" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.99" font-weight="650" fill="#f0f7ff">Classify edits</text>
+<text x="76.22" y="939.6" data-bound="202.22" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.96" font-weight="550" fill="#7bcaff">Fact correction</text>
+<text x="76.22" y="968.4" data-bound="202.22" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.96" font-weight="550" fill="#ffca7f">Style preference</text>
+<path d="M273.78 894L273.78 1010.4" stroke="#324b5e" fill="none" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M527.33 894L527.33 1010.4" stroke="#324b5e" fill="none" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M819.78 894L819.78 1010.4" stroke="#324b5e" fill="none" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
+<text x="401.33" y="908.4" data-bound="228.67" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.99" font-weight="620" fill="#f0f7ff">Candidate rule</text>
+<path d="M234.89 963.6L286.22 963.6" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="401.33" y="939.6" data-bound="228.67" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.74" font-weight="500" fill="#bccfdf">For reviews only</text>
+<text x="401.33" y="968.4" data-bound="210" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.83" font-weight="550" fill="#ffca7f">Lead with quotes</text>
+<text x="401.33" y="1004.4" data-bound="225.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.55" font-weight="500" fill="#bccfdf">Scope · exceptions</text>
+<path d="M500.89 963.6L549.11 963.6" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="673.56" y="908.4" data-bound="233.33" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.99" font-weight="620" fill="#f0f7ff">Paired replay</text>
+<text x="673.56" y="938.4" data-bound="250.44" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.81" font-weight="500" fill="#bccfdf">Hold out later tasks</text>
+<path d="M586.44 964.8L661.89 964.8" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)"/>
+<circle cx="577.11" cy="964.8" r="5.14" fill="#ffca7f" stroke="#ffca7f" stroke-width="2.06"/>
+<text x="577.11" y="990" data-bound="92.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.81" font-weight="550" fill="#bccfdf">Base</text>
+<path d="M682.11 964.8L757.56 964.8" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)"/>
+<circle cx="672.78" cy="964.8" r="5.14" fill="#091826" stroke="#ffca7f" stroke-width="2.06"/>
+<text x="672.78" y="990" data-bound="92.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.81" font-weight="550" fill="#bccfdf">Trial</text>
+<circle cx="768.44" cy="964.8" r="5.14" fill="#091826" stroke="#ffca7f" stroke-width="2.06"/>
+<text x="768.44" y="990" data-bound="92.56" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.81" font-weight="550" fill="#bccfdf">Blind</text>
+<path d="M779.33 963.6L838.44 963.6" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="941.11" y="908.4" data-bound="214.67" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.99" font-weight="620" fill="#f0f7ff">Skill registry</text>
+<text x="941.11" y="938.4" data-bound="219.33" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.68" font-weight="500" fill="#bccfdf">Check regressions</text>
+<rect x="850.89" y="950.4" width="182" height="28.8" rx="6.42" fill="#322c23" stroke="#ffca7f" stroke-width="1.09" />
+<text x="941.89" y="970.08" data-bound="171.11" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="550" fill="#ffca7f">Versioned skill</text>
+<text x="941.11" y="1004.4" data-bound="210" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.74" font-weight="500" fill="#bccfdf">Revert on drift</text>
+<path d="M70 934.8L20.42 934.8Q14 934.8 14 928.38L14 124.02Q14 117.6 20.42 117.6L383.13 117.6Q387.33 117.6 387.33 121.8L387.33 126" stroke="#7bcaff" fill="none" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="4 4"/>
+<path d="M1034.44 964.8L1096.47 964.8Q1102.89 964.8 1102.89 958.38L1102.89 509.22Q1102.89 502.8 1096.47 502.8L1064 502.8" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<path d="M52.89 1053.6L1067.11 1053.6" stroke="#324b5e" fill="none" stroke-width="1.28" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M5 6h14v12H5z M2 9h3m-3 6h3m14-6h3m-3 6h3M9 3v3m6-3v3M9 18v3m6-3v3M9 10l2 2-2 2m4 0h2" transform="translate(56 1071.6) scale(1.0170833333333333)" fill="none" stroke="#61e5c2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="93.33" y="1089.6" data-bound="175.78" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.73" font-weight="650" fill="#f0f7ff">Rust / Tokio</text>
+<text x="266" y="1089.6" data-bound="787.11" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.19" font-weight="500" fill="#bccfdf">Run snapshot  ·  State machine  ·  Checkpoints  ·  Token &amp; retry limits</text>
+<path d="M56 1111.2C56 1105.2 80.89 1105.2 80.89 1111.2 V1120.8 C80.89 1126.8 56 1126.8 56 1120.8Z" stroke="#7bcaff" fill="#122d43" stroke-width="1.67" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 1111.2 C56 1117.2 80.89 1117.2 80.89 1111.2" stroke="#7bcaff" fill="none" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 1116 C56 1122 80.89 1122 80.89 1116" stroke="#7bcaff" fill="none" stroke-width="1.41" stroke-linecap="round" stroke-linejoin="round" />
+<text x="93.33" y="1123.2" data-bound="160.22" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.58" font-weight="610" fill="#7bcaff">PostgreSQL</text>
+<text x="266" y="1123.2" data-bound="790.22" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.06" font-weight="510" fill="#bccfdf">Source revisions     /     Qdrant   dense + sparse index     /     OpenTelemetry   spans</text>
+<path d="M54.44 1149.6L87.11 1149.6" stroke="#7bcaff" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a1)" stroke-dasharray="4 4"/>
+<text x="96.44" y="1154.4" data-bound="225.56" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.55" font-weight="450" fill="#bccfdf">Source updates</text>
+<path d="M351.56 1149.6L384.22 1149.6" stroke="#ffca7f" fill="none" stroke-width="1.86" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a4)" stroke-dasharray="4 4"/>
+<text x="393.56" y="1154.4" data-bound="350" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.55" font-weight="450" fill="#bccfdf">Feedback &amp; policy changes</text>
+<text x="1042.22" y="1154.4" data-bound="314.22" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.48" font-weight="500" fill="#ffca7f">Conflict / timeout → hold</text>
+</svg>

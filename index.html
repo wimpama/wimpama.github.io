@@ -1,573 +1,371 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zixuan Tang (唐子轩) · AI Systems Architect & Founding Engineer</title>
-<style>
-  :root {
-    --bg: #090d16;
-    --surface: #0f1623;
-    --surface-2: #131c2e;
-    --border: #1e293b;
-    --border-hi: #2b3b55;
-    --text: #e2e8f0;
-    --muted: #94a3b8;
-    --blue: #60a5fa;
-    --blue-bg: #172554;
-    --emerald: #34d399;
-    --emerald-bg: #064e3b;
-    --amber: #fbbf24;
-    --rose: #fb7185;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  code, pre, .mono {
-    font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, monospace;
-  }
-  .container {
-    max-width: 1180px;
-    margin: 0 auto;
-    padding: 32px 24px 72px;
-  }
-
-  /* Hero */
-  .hero {
-    background: linear-gradient(135deg, #0f172a 0%, #111c38 60%, #0d1b2a 100%);
-    border: 1px solid var(--border-hi);
-    border-radius: 14px;
-    padding: 28px 32px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-    flex-wrap: wrap;
-  }
-  .hero-main { max-width: 720px; }
-  .hero-eyebrow {
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--emerald);
-    margin-bottom: 6px;
-  }
-  .hero h1 { font-size: 30px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; }
-  .hero .subtitle { font-size: 15.5px; color: #93c5fd; font-weight: 600; margin-top: 4px; }
-  .hero .bio { margin-top: 10px; color: #cbd5e1; font-size: 14px; }
-  .cta-group { display: flex; flex-direction: column; gap: 8px; min-width: 268px; }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 9px 15px;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
-    cursor: pointer;
-    border: 1px solid transparent;
-    transition: transform 0.14s ease, border-color 0.14s ease, opacity 0.14s ease;
-  }
-  .btn:hover { transform: translateY(-1px); opacity: 0.95; }
-  .btn-primary { background: #2563eb; color: #ffffff; }
-  .btn-emerald { background: #059669; color: #ffffff; }
-  .btn-ghost { background: #162033; color: #e2e8f0; border-color: #334155; }
-  .btn-ghost:hover { border-color: #60a5fa; }
-
-  /* KPI Strip */
-  .metrics-strip {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-    margin: 20px 0 34px;
-  }
-  .metric-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 15px 18px;
-  }
-  .metric-val { font-size: 20px; font-weight: 800; color: var(--emerald); letter-spacing: -0.01em; }
-  .metric-val.blue { color: var(--blue); }
-  .metric-lbl { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
-
-  /* Section Titles */
-  .section-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 14px;
-  }
-  .section-title {
-    font-size: 19px;
-    font-weight: 800;
-    color: #f8fafc;
-    padding-left: 12px;
-    border-left: 4px solid #3b82f6;
-  }
-  .section-sub {
-    font-size: 13px;
-    color: var(--muted);
-  }
-  .section-sub a { color: var(--blue); text-decoration: none; font-weight: 600; }
-
-  /* Flagship Terminal Spotlight */
-  .kernel-panel {
-    background: var(--surface);
-    border: 1px solid var(--border-hi);
-    border-radius: 14px;
-    overflow: hidden;
-    margin-bottom: 38px;
-  }
-  .kernel-top {
-    padding: 16px 20px;
-    background: #111827;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  .kernel-title { font-size: 16px; font-weight: 700; color: #ffffff; }
-  .kernel-title span { color: var(--emerald); font-size: 12.5px; margin-left: 8px; font-weight: 600; }
-  .tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    padding: 12px 20px;
-    background: #0c121e;
-    border-bottom: 1px solid var(--border);
-  }
-  .tab-btn {
-    background: #162033;
-    color: #cbd5e1;
-    border: 1px solid #263449;
-    border-radius: 7px;
-    padding: 7px 12px;
-    font-size: 12.5px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.14s ease;
-  }
-  .tab-btn:hover { border-color: #60a5fa; color: #ffffff; }
-  .tab-btn.active {
-    background: #1d4ed8;
-    border-color: #3b82f6;
-    color: #ffffff;
-  }
-  .terminal-wrap { padding: 18px 20px; background: #070b12; }
-  .cmd-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    background: #0f172a;
-    border: 1px solid #1e293b;
-    border-radius: 8px;
-    padding: 9px 12px;
-    margin-bottom: 12px;
-    flex-wrap: wrap;
-  }
-  .cmd-text {
-    font-size: 12.5px;
-    color: #93c5fd;
-    overflow-x: auto;
-  }
-  .copy-btn {
-    background: #1e293b;
-    color: #e2e8f0;
-    border: 1px solid #334155;
-    border-radius: 6px;
-    padding: 4px 10px;
-    font-size: 11.5px;
-    font-weight: 600;
-    cursor: pointer;
-  }
-  .copy-btn:hover { border-color: var(--emerald); color: var(--emerald); }
-  .term-out {
-    font-size: 12.2px;
-    line-height: 1.55;
-    color: #cbd5e1;
-    white-space: pre-wrap;
-    word-break: break-word;
-    margin: 0;
-  }
-  .term-pane { display: none; }
-  .term-pane.active { display: block; }
-  .pill-bar {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    padding: 14px 20px;
-    background: #0f1623;
-    border-top: 1px solid var(--border);
-  }
-  .pill-item {
-    font-size: 12px;
-    color: var(--muted);
-    background: #131c2e;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 9px 11px;
-  }
-  .pill-item strong { display: block; color: #f8fafc; margin-bottom: 2px; font-size: 12.5px; }
-
-  /* Cards Grid */
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 36px; }
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
-  .card-media { background: #030712; border-bottom: 1px solid var(--border); }
-  .card-media video {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
-    display: block;
-    background: #030712;
-  }
-  .card-media img {
-    width: 100%;
-    display: block;
-    cursor: zoom-in;
-    transition: opacity 0.15s ease;
-  }
-  .card-media img:hover { opacity: 0.92; }
-  .card-body { padding: 18px 20px; flex: 1; display: flex; flex-direction: column; }
-  .card-badge {
-    display: inline-block;
-    align-self: flex-start;
-    font-size: 11.5px;
-    font-weight: 700;
-    color: #38bdf8;
-    background: var(--blue-bg);
-    padding: 2px 9px;
-    border-radius: 99px;
-    margin-bottom: 8px;
-  }
-  .card-badge.green { color: #6ee7b7; background: var(--emerald-bg); }
-  .card-title { font-size: 16.5px; font-weight: 700; color: #ffffff; margin-bottom: 7px; }
-  .card-desc { font-size: 13.5px; color: var(--muted); }
-  .card-desc strong { color: #e2e8f0; }
-  .card-links { margin-top: auto; padding-top: 12px; display: flex; gap: 14px; flex-wrap: wrap; }
-  .card-links a { color: var(--blue); text-decoration: none; font-size: 13px; font-weight: 600; }
-  .card-links a:hover { text-decoration: underline; }
-
-  @media (max-width: 900px) {
-    .grid-2, .metrics-strip, .pill-bar { grid-template-columns: 1fr; }
-  }
-
-  /* Lightbox */
-  .lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(2, 6, 23, 0.92);
-    z-index: 999;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-    cursor: zoom-out;
-  }
-  .lightbox.active { display: flex; }
-  .lightbox img { max-width: 96vw; max-height: 94vh; border-radius: 10px; border: 1px solid #334155; }
-</style>
-</head>
-<body>
-<div class="container">
-  <header class="hero">
-    <div class="hero-main">
-      <div class="hero-eyebrow">Engineering-First AI Infrastructure · Rust + TypeScript</div>
-      <h1>Zixuan Tang · 唐子轩</h1>
-      <div class="subtitle">Senior AI Systems Architect · Founding AI Engineer</div>
-      <p class="bio">
-        AI application R&amp;D since 2020, spanning international product incubation, commercial content-generation workflows, and production AI systems. Currently focused on contract-tested Rust + TypeScript software for Agent orchestration, multimodal RAG, and real-time interactive products.
-      </p>
-    </div>
-    <div class="cta-group">
-      <a class="btn btn-emerald" href="resumes/Zixuan_Tang_Resume_EN.pdf" target="_blank">Download English Resume (PDF)</a>
-      <a class="btn btn-primary" href="resumes/Zixuan_Tang_Resume_CN.pdf" target="_blank">下载中文简历 PDF（2 页带图）</a>
-      <a class="btn btn-ghost" href="https://github.com/wimpama/seed-store-rs" target="_blank">GitHub OSS: seed-store-rs (205 Tests)</a>
-      <a class="btn btn-ghost" href="https://www.artz.zone" target="_blank">Live SaaS: www.artz.zone</a>
-    </div>
-  </header>
-
-  <section class="metrics-strip">
-    <div class="metric-card">
-      <div class="metric-val">205 Tests · 4 Demos</div>
-      <div class="metric-lbl">seed-store-rs Open-Source 4-Crate Rust Kernel (Green CI)</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-val blue">130K+ LOC · 0 Unsafe</div>
-      <div class="metric-lbl">Private 16-Crate Rust 2024 Deterministic Agent Runtime</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-val">33K+ LOC Rust RAG</div>
-      <div class="metric-lbl">Future Classroom Dual-Agent Tutor &amp; Teacher Meta-Analytics</div>
-    </div>
-    <div class="metric-card">
-      <div class="metric-val blue">-71% ~ -76% Latency</div>
-      <div class="metric-lbl">Hello AI Pure Rust Streaming (18.30s → 5.24s) + Ed25519 OTA</div>
-    </div>
-  </section>
-
-  <!-- SECTION 1: FLAGSHIP OSS AGENT KERNEL -->
-  <div class="section-head">
-    <h2 class="section-title">Open-Source Systems Kernel · seed-store-rs (Run Locally, Zero API Keys)</h2>
-    <div class="section-sub">
-      Extracted cleanly from my private agent runtime work · <a href="https://github.com/wimpama/seed-store-rs" target="_blank">View Repository on GitHub →</a>
-    </div>
-  </div>
-
-  <section class="kernel-panel">
-    <div class="kernel-top">
-      <div class="kernel-title">
-        Interactive Offline Proof Suite <span>MIT · 4 Crates · 205 Passing Tests</span>
-      </div>
-      <div class="section-sub">Click tabs below to inspect real captured outputs from each runnable example</div>
-    </div>
-    <div class="tabs">
-      <button class="tab-btn active" onclick="showTab(0)">01 · Capability &amp; Taint Guard</button>
-      <button class="tab-btn" onclick="showTab(1)">02 · Tri-State Receipt &amp; OCC</button>
-      <button class="tab-btn" onclick="showTab(2)">03 · Compiled Zero-LLM Hotpath</button>
-      <button class="tab-btn" onclick="showTab(3)">04 · Scoped Evidence Gate</button>
-    </div>
-    <div class="terminal-wrap">
-      <div class="term-pane active" data-pane="0">
-        <div class="cmd-bar">
-          <code class="cmd-text">cargo run -p seed-drivers --example 01_capability_taint_guard</code>
-          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
-        </div>
-        <pre class="term-out">=== 1. Secret Vault: Credentials Never Enter Model Context ===
-  [BLOCKED] Model attempted TrustedInput::from_human -> Err(NotHuman)
-  [PASS]    Human stored secret -> opaque ref "s-18ed79ee6cdf3df8-9170-0-1", Debug view = Vault(1 entries, &lt;redacted&gt;)
-
-=== 2. Taint Tracking &amp; Control-Flow Isolation ===
-  [PASS]    Data taint blocks_auto_mutation = false
-  [BLOCKED] Control-tainted route blocks_auto_mutation = true
-  [BLOCKED] Program cannot write SubscriptionKind::Own (routes=true) or self-open GoalState::Proposed
-
-=== 3. Narrowest AuthScope + CommitIntent Binding ===
-  [PASS]    Staging run inside narrowest AuthScope -> 0 violations
-  [BLOCKED] Swapping staging -> prod binding rejected: [ResourceInstanceNew { slot: "ledger" }]
-  [BLOCKED] Escalating reversibility/visibility rejected: [IrreversibleNotAllowed, VisibleToOthersNotAllowed]
-  [BLOCKED] Expired Ask or bait-and-switch draft fails CommitIntent::approves_commit
-
-=== 4. SQLite AST Allow-List: Rejects Unrecognized/Injected SQL ===
-  [PASS]    Clean parameterized SELECT harvested
-  [BLOCKED] Rejected multi_stmt: NotSelect
-  [BLOCKED] Rejected ddl_dml: NotSelect
-  [BLOCKED] Rejected union_exfil: Unsupported("集合运算或非 SELECT")
-  [BLOCKED] Rejected or_param: UnresolvedParam(":oid")</pre>
-      </div>
-
-      <div class="term-pane" data-pane="1">
-        <div class="cmd-bar">
-          <code class="cmd-text">cargo run -p seed-drivers --example 02_tristate_receipt_replay</code>
-          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
-        </div>
-        <pre class="term-out">=== 1. Tri-State Outcome &amp; Fact-Plane Redaction ===
-  [PASS]    HTTP write timeout -> Outcome::Unconfirmed(UnobservableFailure)
-  [PASS]    Fact-plane projection redacted raw message -> {"Unconfirmed":{"cause":"UnobservableFailure","detail":{"phase":"Process","code":"Undeclared"}}}
-
-=== 2. Exclusive State Machine, Expect OCC &amp; Activity Idempotency ===
-  [BLOCKED] Exclusive write without Expect -> ExclusiveWithoutExpect
-  [BLOCKED] Illegal state jump pending -> refunded -> TransitionDenied
-  [BLOCKED] Crash-recovery replay with same activity key -> DuplicateActivity(TxId(3))
-  [BLOCKED] Concurrent stale writer -> ExpectationFailed(current=charged)
-
-=== 3. As-Of Temporal Replay &amp; 3-Stage Value-Plane Erasure ===
-  [PASS]    As-of query: TxId(2) = Kw(Keyword("pending")), TxId(3) = Kw(Keyword("charged"))
-  [PASS]    Value-plane stream erased immediately on erase_begin; hash chain verified OK</pre>
-      </div>
-
-      <div class="term-pane" data-pane="2">
-        <div class="cmd-bar">
-          <code class="cmd-text">cargo run -p seed-drivers --example 03_compiled_hotpath</code>
-          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
-        </div>
-        <pre class="term-out">=== 1. Cold Path: Derive &amp; Persist Content-Addressed PlanTemplate ===
-  [COMPILED] Steps: 2 -> stored under Hash sha256:ae49e64a93252af49459d718aebe5df2b59a82acfc9e578b59aea290630f2310
-
-=== 2. Hot Path: Load by Content Hash &amp; Execute Twice Without LLM ===
-  [HOT RUN]  o-100 -> result=["enterprise"], receipts=2, journal_entries=6
-  [HOT RUN]  o-200 -> result=["pro"], receipts=2, journal_entries=6</pre>
-      </div>
-
-      <div class="term-pane" data-pane="3">
-        <div class="cmd-bar">
-          <code class="cmd-text">cargo run -p seed-drivers --example 04_scoped_evidence_gate</code>
-          <button class="copy-btn" onclick="copyCmd(this)">Copy command</button>
-        </div>
-        <pre class="term-out">=== 1. Honest Version Strength &amp; Consistency ===
-  [PASS]    Strong/Strong -> Holds; Weak/Weak -> Recheck; Eventual -> Recheck
-  [PASS]    Mixed manifest downgraded to weak version -> Weak(Digest16(861e701231c164afded458ad05f2d040))
-
-=== 2. Scoped Evidence Invalidation on Drift ===
-  [BLOCKED] Mutation Receipt invalidated prior read-set -> still_valid = false
-  [BLOCKED] Expired deadline invalidated CommitIntent      -> still_valid = false
-
-=== 3. Explicit-Only Gate Relaxation &amp; Anti-Forged Observation ===
-  [PASS]    Implicit Accepted/Ignored may_relax_gates=false; Explicit Verified/AuditPassed=true
-  [BLOCKED] Model claiming Observed evidence over executor stream -> EvidenceNotOwned</pre>
-      </div>
-    </div>
-    <div class="pill-bar">
-      <div class="pill-item"><strong>Object-Capability / CaMeL</strong>Authority in unforgeable handles, Vault separation, taint tracking &amp; SQL AST allow-listing.</div>
-      <div class="pill-item"><strong>Durable Tri-State Receipts</strong>Separates Unconfirmed write timeouts from safe retries; OCC Expect preconditions &amp; replay.</div>
-      <div class="pill-item"><strong>AI as Compiler</strong>Multi-hop Atlas routes compile once into SHA-256 PlanTemplates for zero-LLM hotpaths.</div>
-      <div class="pill-item"><strong>Scoped Evidence Gates</strong>Weak/Eventual reads return Recheck; drift receipts expire approvals; anti-forged provenance.</div>
-    </div>
-  </section>
-
-  <!-- SECTION 2: PRODUCTION AGENT HARNESS & DUAL-AGENT SYSTEMS -->
-  <div class="section-head">
-    <h2 class="section-title">Production Agent Harnesses &amp; Live Recordings</h2>
-    <div class="section-sub">Commercial dual-agent RAG, multimodal agent IDE, SaaS billing, and private systems runtime</div>
-  </div>
-
-  <section class="grid-2">
-    <article class="card">
-      <div class="card-media">
-        <video controls preload="metadata" poster="assets/poster-fc-student.jpg" src="assets/03-future-classroom-student.mp4"></video>
-      </div>
-      <div class="card-body">
-        <span class="card-badge green">Commercial Higher-Ed · 33K+ LOC Rust Axum · Harbin Eng. Univ.</span>
-        <div class="card-title">Future Classroom · Verifiable Multimodal RAG &amp; Student Agent Harness</div>
-        <p class="card-desc">
-          Host-isolated <strong>Rust Axum + SQLite + Qdrant</strong> backend with Office-free ingestion (PDF, PPTX OMML-to-LaTeX via MathJax SVG, resumable VLM OCR). Every answer binds inline clickable page citations, runs through a Socratic pedagogy verifier (<code>pedagogy.rs</code>), renders schema-validated interactive physics visuals (<code>teaching_visuals.rs</code>), maintains dual-layer learning memory, and logs per-turn JSON AI Trace cost audits.
-        </p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-media">
-        <video controls preload="metadata" poster="assets/poster-fc-teacher.jpg" src="assets/04-future-classroom-teacher.mp4"></video>
-      </div>
-      <div class="card-body">
-        <span class="card-badge">Dual-Agent Loop · Cohort Interaction Analytics · Teacher Meta-Agent</span>
-        <div class="card-title">Future Classroom · Teacher Meta-Agent &amp; Misconception Insights</div>
-        <p class="card-desc">
-          Treats student-AI dialogue logs as structured telemetry for a <strong>second Teacher-Side Analyst Agent</strong> (<code>teaching_analysis.rs</code> + <code>teaching_insights.rs</code>): clusters recurring student misconceptions across cohorts, pinpoints knowledge-base coverage blind spots, routes unresolved escalations via <code>tickets.rs</code>, and generates actionable instructor reports.
-        </p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-media">
-        <video controls preload="metadata" poster="assets/poster-onetap.jpg" src="assets/02-onetap-design-demo.mp4"></video>
-      </div>
-      <div class="card-body">
-        <span class="card-badge">95s Highlight Reel · 24K+ LOC · 76 Skill Entries · 117+ Tests</span>
-        <div class="card-title">OneTap Design (一点设计) · Multimodal Visual Knowledge Agent</div>
-        <p class="card-desc">
-          End-to-end visual creation loop on Electron/React + Rust/Qdrant: reference ingestion → clarification gate → storyboarding &amp; code-driven animation → automated visual contrast self-review (fixing low-contrast text before delivery) → 1080p video export.
-        </p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-body">
-        <span class="card-badge green">Live Commercial SaaS · 162+ Commits · Public Endpoint</span>
-        <div class="card-title">Artz.zone (致美 AI) · Production AIGC Studio &amp; Token Billing</div>
-        <p class="card-desc">
-          Full-stack production monorepo (<strong>Rust Axum + SQLx + PostgreSQL + React 19</strong>) powering async image/video pipelines, immutable versioned pricing, idempotent compute-credit settlement by actual token cost, dual-bucket Aliyun OSS + CDN direct upload, and <code>sqlx::test</code> + <code>wiremock</code> contract suites.
-        </p>
-        <div style="margin: 16px 0; border-top: 1px solid var(--border); padding-top: 16px;">
-          <span class="card-badge">Private R&amp;D · 16-Crate Rust 2024 · unsafe_code = "forbid"</span>
-          <div class="card-title">Deterministic Self-Evolving Agent Runtime (130K+ LOC)</div>
-          <p class="card-desc">
-            Contract-driven 16-crate Rust workspace enforcing mechanical invariants via custom lint/gate tooling across planning, execution, tamper-evident append-only logs, capability attenuation, and deterministic simulation harnesses.
-          </p>
-        </div>
-        <div class="card-links">
-          <a href="https://www.artz.zone" target="_blank">Visit Live SaaS: www.artz.zone →</a>
-          <a href="https://github.com/wimpama/seed-store-rs" target="_blank">Explore Open Kernel: seed-store-rs →</a>
-        </div>
-      </div>
-    </article>
-  </section>
-
-  <!-- SECTION 3: SYSTEMS ARCHITECTURE & BENCHMARKS -->
-  <div class="section-head">
-    <h2 class="section-title">Systems Architecture &amp; Latency Benchmarks (Click Diagrams to Zoom)</h2>
-    <div class="section-sub">Graph dirty propagation, human-in-the-loop diff guardrails, native Rust voice rewrite &amp; Ed25519 OTA</div>
-  </div>
-
-  <section class="grid-2">
-    <article class="card">
-      <div class="card-media">
-        <img src="assets/seed-script-architecture.png" alt="Seed Script Agent Architecture" onclick="openLightbox(this.src)">
-      </div>
-      <div class="card-body">
-        <span class="card-badge">86 Contracted Tauri IPCs · 8/8 Black-Box Acceptance</span>
-        <div class="card-title">Seed · Local-First Long-Form Scriptwriting Agent IDE</div>
-        <p class="card-desc">
-          L1–L4 narrative dependency DAG, mandatory pre-write clarification gate, line-by-line Human-in-the-Loop Diff approvals, <code>DirtyPropagationService</code> cascading updates across dependent chapters, and Markdown+YAML SSOT with rebuildable SQLite/Vector index.
-        </p>
-      </div>
-    </article>
-
-    <article class="card">
-      <div class="card-media">
-        <img src="assets/hello-ai-latency-architecture.png" alt="Hello AI Latency Architecture" onclick="openLightbox(this.src)">
-      </div>
-      <div class="card-body">
-        <span class="card-badge green">-71% ~ -76% First-Audio Latency · 36 Offline Tests · Ed25519 OTA</span>
-        <div class="card-title">Hello AI · Native Rust Streaming Rewrite &amp; Signed OTA Infra</div>
-        <p class="card-desc">
-          Eliminated Python/CUDA runtime overhead via a standalone native Rust client + managed local Qdrant + 3-sentence concurrent ordered WebSocket TTS + incremental PCM decoding (<code>18.30s → 5.24s</code> streaming / <code>4.45s</code> cached), paired with Ed25519 manifest signing &amp; one-click channel rollback.
-        </p>
-        <div class="card-links">
-          <a href="assets/01-hello-ai-demo.mp4" target="_blank">Watch 26s Rust Voice &amp; 3s Barge-In Recording →</a>
-        </div>
-      </div>
-    </article>
-  </section>
-</div>
-
-<div class="lightbox" id="lightbox" onclick="this.classList.remove('active')">
-  <img id="lightbox-img" src="" alt="Architecture Preview">
-</div>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Zixuan Tang · AI product and systems engineer. Rust agent runtimes, creative tools, voice systems and classroom assistants.">
 <script>
-  function showTab(idx) {
-    document.querySelectorAll('.tab-btn').forEach((btn, i) => {
-      btn.classList.toggle('active', i === idx);
-    });
-    document.querySelectorAll('.term-pane').forEach((pane, i) => {
-      pane.classList.toggle('active', i === idx);
-    });
+// Start the country lookup in parallel with page loading. Never block rendering.
+const portfolioLocale = (() => {
+  const online = location.origin === 'https://wimpama.github.io'
+  const storageKey = 'portfolio.language'
+  const supported = value => value === 'zh' || value === 'en' ? value : null
+  const linked = () => supported(new URL(location.href).searchParams.get('lang'))
+  let manual = null
+  let automatic = online && /^zh(?:-|$)/i.test(navigator.language) ? 'zh' : 'en'
+  if (online) {
+    try { manual = supported(localStorage.getItem(storageKey)) } catch {}
   }
+  const current = () => linked() || manual || automatic
+  const choose = value => {
+    if (!supported(value)) return
+    manual = value
+    if (online) {
+      try { localStorage.setItem(storageKey, value) } catch {}
+    }
+    const url = new URL(location.href)
+    url.searchParams.set('lang', value)
+    try { history.replaceState(history.state, '', url.href) } catch {}
+  }
+  async function detect() {
+    if (!online || linked() || manual || !window.fetch || !window.AbortController) return
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), 1800)
+    try {
+      const response = await fetch('https://api.country.is/', {
+        credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store',
+        redirect: 'error', signal: controller.signal
+      })
+      if (!response.ok) return
+      const country = (await response.json()).country
+      if (typeof country !== 'string' || !/^[A-Z]{2}$/.test(country) || ['XX', 'ZZ'].includes(country)) return
+      automatic = ['CN', 'HK', 'MO', 'TW'].includes(country) ? 'zh' : 'en'
+    } catch {
+      // A slow or blocked lookup leaves the browser-language fallback in place.
+    } finally {
+      clearTimeout(timer)
+    }
+  }
+  return {current, choose, ready: detect()}
+})()
 
-  function copyCmd(btn) {
-    const cmd = btn.parentElement.querySelector('.cmd-text').textContent.trim();
-    navigator.clipboard.writeText(cmd).then(() => {
-      const prev = btn.textContent;
-      btn.textContent = 'Copied!';
-      setTimeout(() => { btn.textContent = prev; }, 1400);
-    });
-  }
-
-  function openLightbox(src) {
-    document.getElementById('lightbox-img').src = src;
-    document.getElementById('lightbox').classList.add('active');
-  }
 </script>
+<meta name="theme-color" content="#fbfaf6">
+<title>Zixuan Tang · AI Product &amp; Systems Engineer</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body id="top">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8v8l6-4z" stroke-width="1.2" fill="currentColor"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="2"/><path d="M15 4V3H4v13h1"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M6 18Q2 16 2 11C2 0 22 0 22 11q0 9-12 8l-5 2z"/><path d="M7 11h.1m4.8 0h.1m4.8 0h.1" stroke-width="2.5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M7 3H19v18H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3ZM4 18c0-2 1-3 3-3h12M9 7h6m-6 4h3"/></symbol>
+<symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M6 7.5v9m12-9c0 8-12 1-12 9"/></symbol>
+<symbol id="paper" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H4V2zm8 0v6h6M8 12h8m-8 4h5"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+</defs></svg>
+
+<header>
+  <nav class="wrap" aria-label="Navigation" data-zh-aria="主导航">
+    <a class="signature" href="#top" aria-label="Zixuan Tang · Home" data-zh-aria="唐子轩 · 首页"><svg viewBox="0 0 40 38" aria-hidden="true"><path d="m3 11 12-7h19L22 11zm4 20L20 9h8L15 31zM16 31l12-7h8l-12 7z" fill="currentColor" stroke="none"/></svg>wimpama</a>
+    <div class="menu">
+      <a href="#engineering" data-zh="系统工程">Engineering</a>
+      <a href="#work" data-zh="产品实践">Products</a>
+      <a href="#demo" data-zh="影音演示">Demos</a>
+      <a href="#experience" data-zh="经历与分享">Experience</a>
+    </div>
+    <div class="lang" role="group" aria-label="Language · 语言">
+      <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span>
+      <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="false">中文</button>
+    </div>
+    <a class="contact" href="mailto:radwimpama@gmail.com" data-zh="联系我"><svg><use href="#mail"/></svg>Contact</a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero" aria-label="About me" data-zh-aria="关于我">
+    <div>
+      <h1 data-zh="唐子轩">Zixuan Tang <span data-zh="AI 产品与系统工程师">AI Product &amp; Systems Engineer</span></h1>
+      <p><span data-zh="我用 Rust 做智能体运行时和流式语音系统，也和创作者、老师一起设计产品。我做的">I build agent runtimes and streaming audio systems in Rust. I also work with creators and teachers to build tools like a </span><a href="#creator" data-zh="短视频创作助手">WeChat coach</a><span data-zh="能把几天的聊天整理成选题，"> that turns voice notes into video ideas and a </span><a href="#classroom" data-zh="课堂助教">classroom assistant</a><span data-zh="能带学生从答案回到课件原页。"> that links answers to the original slides.</span></p>
+      <p data-zh="最近在探索 AI 如何积累和复用经验，逐渐理解每个人的目标与节奏。">I’m exploring how agents can learn from past work and adapt to each person’s goals.</p>
+      <div class="byline">
+        <a href="https://github.com/wimpama" target="_blank" rel="noopener"><svg><use href="#branch"/></svg>GitHub <svg><use href="#up"/></svg></a>
+        <a class="cv" data-en-pdf="resumes/Zixuan_Tang_Resume_EN.pdf" data-zh-pdf="resumes/Zixuan_Tang_Resume_CN.pdf" href="resumes/Zixuan_Tang_Resume_EN.pdf" data-zh="中文简历" target="_blank" rel="noopener"><svg><use href="#paper"/></svg>Résumé <svg><use href="#up"/></svg></a>
+        <span class="location" data-zh="北京"><svg><use href="#pin"/></svg>Beijing</span>
+      </div>
+    </div>
+    <figure>
+      <button data-gallery="portrait" aria-label="Enlarge photo" data-zh-aria="放大现场照片"><img src="assets/itec.jpg" alt="Zixuan Tang presenting at ITEC 2025" data-zh-alt="唐子轩在 ITEC 2025 AI 场景专项赛汇报" fetchpriority="high"></button>
+      <figcaption data-zh="北京 · ITEC 2025 AI 场景专项赛">Presenting at ITEC 2025, Beijing</figcaption>
+    </figure>
+  </section>
+  <section id="engineering" class="part">
+    <h2 data-zh="系统架构">System architecture <i data-zh="Systems"></i>
+      <span class="index"><a href="#runtime" data-zh="Rust 运行记录">Rust examples</a><a href="#creator-architecture" data-zh="创作助手架构 ↓">Creator coach architecture ↓</a></span>
+    </h2>
+    <div class="system-pair">
+      <article id="seed">
+        <button class="preview" data-gallery="seed" aria-label="Enlarge Seed architecture" data-zh-aria="放大 Seed 架构图"><img data-map="seed" alt="How story dependencies lead to a reviewed edit in Seed" data-zh-alt="Seed 的叙事依赖图、审阅与版本校验" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
+        <div class="caption-row"><h3 data-zh="Seed · 剧本工作台">Seed · Screenplay editor</h3><button class="jump" data-gallery="seed" data-index="1" data-zh="详细架构">Full diagram <svg><use href="#zoom"/></svg></button></div>
+        <p data-zh="编剧改了一个角色的身世，哪些场戏要跟着改？我用有向图追踪影响。编剧逐条确认修改后，编辑器再核对原稿版本，避免覆盖刚写的内容。">When a writer changes a character’s backstory, a dependency graph flags the scenes that may need edits. The writer reviews each change. My editor checks the draft version again before writing.</p>
+      </article>
+      <article id="voice">
+        <button class="preview" data-gallery="hello" aria-label="Enlarge Hello AI architecture" data-zh-aria="放大创星语音架构图"><img data-map="hello" alt="Time to first audio and parallel speech synthesis in Hello AI" data-zh-alt="创星的首音延迟对照、并发语音合成与顺序播放" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
+        <div class="caption-row"><h3 data-zh="创星 · 场馆语音交互">Hello AI · Voice exhibit</h3><button class="jump" data-gallery="hello" data-index="1" data-zh="详细架构">Full diagram <svg><use href="#zoom"/></svg></button></div>
+        <p><span data-zh="我用 Rust 重写了场馆语音客户端。最多三句话并发合成，播放时仍按原句顺序。同一段录音下，首音等待从 18.30 秒缩短到 5.24 秒。">I rewrote the voice client in Rust. It synthesizes up to three sentences in parallel and plays them in order. On the same recording, time to first audio fell from 18.30 to 5.24 seconds. </span><a href="#voice-demo" data-zh="看现场演示 →">Watch the demo →</a></p>
+      </article>
+    </div>
+    <h2 id="runtime" data-zh="智能体运行时">Agent runtime <i data-zh="Runtime &amp; harness">Rust</i>
+      <a class="jump" href="https://github.com/wimpama/seed-store-rs" target="_blank" rel="noopener"><svg><use href="#branch"/></svg>seed-store-rs<svg><use href="#up"/></svg></a>
+    </h2>
+    <p class="lead" data-zh="我把写入、授权和计划复用的逻辑整理成了 Rust 开源库。这里可以对照运行记录，也可以复制命令在仓库里复现。">I built a Rust library for agent permissions, writes and plan reuse. Compare recorded outputs or run the examples in the repository.</p>
+    <div class="lab">
+      <div class="tabs" role="group" aria-label="Runtime examples" data-zh-aria="选择运行示例">
+        <button data-zh="写入与重试" aria-pressed="true">Writes &amp; retries</button>
+        <button data-zh="权限边界" aria-pressed="false">Permissions</button>
+        <button data-zh="复用执行计划" aria-pressed="false">Plan reuse</button>
+        <button data-zh="执行前检查" aria-pressed="false">Revalidation</button>
+      </div>
+      <div class="labbody">
+        <div class="explain">
+          <h3 id="q"></h3>
+          <p id="finding"></p>
+          <div class="switch" role="group" aria-label="Select a scenario" data-zh-aria="切换执行条件"><button></button><button></button></div>
+        </div>
+        <div class="terminal">
+          <div class="bar">
+            <code id="command"></code>
+            <button id="copy" aria-label="Copy command" data-zh-aria="复制命令"><svg><use href="#icon-copy"/></svg><span data-zh="复制">Copy</span></button>
+          </div>
+          <pre id="output" aria-label="Recorded output from the repository" data-zh-aria="仓库示例的运行记录"></pre>
+          <div class="terminalFoot"><span id="logMode" data-zh="运行记录 · 节选">Recorded output · excerpt</span><button id="logs" aria-controls="full" aria-expanded="false"></button></div>
+        </div>
+      </div>
+      <pre id="full" hidden tabindex="0" aria-label="Full recorded output" data-zh-aria="完整运行记录"></pre>
+    </div>
+  </section>
+  <section id="work" class="part">
+    <h2 data-zh="产品实践">Selected products <i data-zh="Selected work"></i>
+      <span class="index"><a href="#creator" data-zh="创作助手">Creator coach</a><a href="#artz" data-zh="致美 AI">Artz AI</a><a href="#classroom" data-zh="未来课堂">Future Classroom</a><a href="#jingshi" data-zh="京师模力">Jingshi</a></span>
+    </h2>
+    <article id="creator" class="story">
+      <div class="headline"><h3 data-zh="短视频创作助手">AI coach for video creators <span data-zh="让选题从生活里长出来">From everyday moments to scripts</span></h3><a class="jump" href="#creator-architecture" data-zh="系统架构 ↓">Architecture ↓</a></div>
+      <p class="lead" data-zh="我和一位大 V 一起设计了这款创作助手，并负责核心开发。创作者在微信里分享近况，AI 教练结合账号定位追问细节。第二天，小程序把几天的素材串成选题，帮创作者搭结构、写稿和准备拍摄。">I designed this with an established creator and wrote the core code. As creators share their day on WeChat, an AI coach asks follow-up questions tailored to their audience. The next morning, a mini app turns recent conversations into video ideas, outlines and scripts.</p>
+      <div class="replay">
+        <div class="casebar">
+          <div id="case-list" class="picks" role="group" aria-label="Choose a creator" data-zh-aria="选择创作者案例">
+            <button aria-pressed="true" data-zh="AI 应用博主">AI reviewer</button>
+            <button aria-pressed="false" data-zh="烟花摊主">Fireworks seller</button>
+          </div>
+          <small><span data-zh="项目样例改编">Adapted examples</span><span data-zh="交互演示">Interactive demo</span></small>
+        </div>
+        <div class="takes">
+          <section class="source" aria-label="Recent conversations" data-zh-aria="创作素材">
+            <h4 data-zh="微信机器人"><svg><use href="#chat"/></svg>WeChat conversation</h4>
+            <p id="creator-profile"></p>
+            <div id="messages"></div>
+          </section>
+          <section class="plan" aria-label="Mini app walkthrough" data-zh-aria="小程序创作演示">
+            <div class="plan-heading"><span data-zh="小程序 · 次日选题"><svg><use href="#book"/></svg>Mini app · The next morning</span><span id="position"></span></div>
+            <h4 id="topic-title" aria-live="polite"></h4>
+            <div class="stages" role="group" aria-label="Creative process" data-zh-aria="创作步骤">
+              <button aria-pressed="true" data-zh="选题思路">Idea</button>
+              <button aria-pressed="false" data-zh="标题与开场">Title &amp; hook</button>
+              <button aria-pressed="false" data-zh="内容结构">Outline</button>
+              <button aria-pressed="false" data-zh="拍摄稿">Script</button>
+              <button aria-pressed="false" data-zh="改稿">Edit</button>
+            </div>
+            <div id="result" aria-live="polite"></div>
+            <div class="turn"><button id="backStep" data-zh="← 上一步">← Back</button><button id="advance"></button></div>
+          </section>
+        </div>
+      </div>
+      <section id="creator-architecture">
+        <div id="creator-atlas"></div>
+        <div id="creator-case" hidden>
+        <div class="caption-row">
+          <h4 data-zh="选题与审稿 · 运行示例">Story planning · Replay</h4>
+          <div class="diagram-actions">
+            <button class="jump" id="inspect-coach" data-zh="查看决策规则">Decision rules <svg><use href="#zoom"/></svg></button>
+            <button class="jump" data-note="creator" data-zh="设计取舍">Design decisions <svg><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+        <p data-zh="一句「已帮您修改」，能拍成什么样的视频？我把教练的追问、选题和审稿放进同一个决策过程。改变一个条件，看看哪条故事线还能成立。">A support bot says “All fixed.” What story can the creator tell? Change one condition to see how it affects the coach’s question, the evidence and the script.</p>
+        <div class="story-routes" hidden>
+          <div class="route-options" role="group" aria-label="Replay a scenario" data-zh-aria="切换模拟情境">
+            <button type="button" aria-pressed="true" data-zh="没接后台">No access</button>
+            <button type="button" aria-pressed="false" data-zh="已接，没查日志">Access, no log</button>
+            <button type="button" aria-pressed="false" data-zh="暂不打扰作者">Skip the question</button>
+          </div>
+          <small data-zh="情境模拟 · Rust / WebAssembly">Simulation · Rust / WebAssembly</small>
+        </div>
+        <div id="route-summary" role="status" aria-live="polite" aria-atomic="true" hidden><b id="route-action"></b><span id="route-outcome"></span></div>
+        <button class="preview" data-gallery="coach" aria-label="Enlarge the creator coach system design" data-zh-aria="放大短视频创作助手系统设计图"><img data-map="coach" width="1120" height="1176" alt="A temporal event graph informs whether to ask a follow-up. Grounded story candidates are combined, reviewed and delivered. Later edits are tested on held-out examples before the next run." data-zh-alt="双时态事件图支持主动追问，候选经过证据核验、融合和个性化评审后生成脚本。修改中的表达偏好经独立回放才能影响下一轮。"><span><svg><use href="#zoom"/></svg></span></button>
+        <div id="learning-lab" hidden>
+          <div class="claim-top">
+            <h5 data-zh="一次改稿，能成为下次的写作习惯吗？">When should an edit become a rule?</h5>
+            <small data-zh="模拟盲选数据 · 本地计算">Simulated blind choices · Computed locally</small>
+          </div>
+          <div class="claim-body">
+            <div class="claim-sources">
+              <div><b data-zh="作者的修改">Author’s edit</b><p data-zh="把「亲，已帮您修改」放在第一句，我想让店主先听到原话。">Open with “All fixed for you!” I want shop owners to hear the bot’s exact words first.</p></div>
+              <div><b data-zh="候选策略 · 仅用于产品实测">Proposed rule · Product reviews only</b><p data-zh="先回放原话，再讲自己的判断。用之后的八个独立选题，各写两种开场，随机换序，隐去版本让作者选。">Quote the exchange before giving an opinion. Compare both openings on eight later topics with the order randomized and labels hidden.</p></div>
+            </div>
+            <div class="claim-run">
+              <div class="skill-picks picks" role="group" aria-label="Simulated votes for the new opening" data-zh-aria="选择模拟盲选结果">
+                <button type="button" aria-pressed="true" data-zh="只改过一次">One edit</button>
+                <button type="button" aria-pressed="false" data-zh="八次选六次">6 of 8</button>
+                <button type="button" aria-pressed="false" data-zh="八次选七次">7 of 8</button>
+              </div>
+              <div class="skill-inputs">
+                <label><input type="checkbox" id="skill-risk"><span data-zh="引入事实错误">New factual error</span></label>
+                <label><input type="checkbox" id="skill-mismatch"><span data-zh="换成生活随笔">Switch to a personal story</span></label>
+              </div>
+              <div class="skill-decision" role="status" aria-live="polite" aria-atomic="true">
+                <div><strong id="skill-action"></strong><code id="skill-detail"></code></div>
+                <p id="skill-reason"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="claim-lab" hidden>
+          <div class="claim-top">
+            <h5 data-zh="逐句审稿 · 第 5 段能写到哪一步？">Claim review · What can section 5 say?</h5>
+            <small data-zh="固定样例 · 第二个客服没接后台">Annotated case · Bot B had no access</small>
+          </div>
+          <div class="claim-body">
+            <div class="claim-sources">
+              <div><b data-zh="E1　周二 · 实测录音">E1　Tuesday · Test</b><p id="fact-a"></p></div>
+              <div><b data-zh="E2　周四 · 教练追问">E2　Thursday · Follow-up</b><p id="fact-b"></p></div>
+            </div>
+            <div class="claim-run">
+              <div class="claim-picks picks" role="group" aria-label="Choose a draft sentence" data-zh-aria="选择第 5 段的候选句">
+                <button type="button" aria-pressed="true" data-zh="两个都没接">Both bots</button>
+                <button type="button" aria-pressed="false" data-zh="只说第二个">Second bot</button>
+                <button type="button" aria-pressed="false" data-zh="地址已改">Order updated</button>
+              </div>
+              <p id="claim-sentence"></p>
+              <div class="claim-inputs">
+                <label><input type="checkbox" id="claim-link" checked><span data-zh="提纲带上 E2">Cite E2 in brief</span></label>
+                <label><input type="checkbox" id="claim-payoff" checked><span data-zh="正文回应开场">Hook resolved</span></label>
+                <label><input type="checkbox" id="claim-stale"><span data-zh="作者已另存新稿">Newer draft</span></label>
+              </div>
+              <div class="claim-output" role="status" aria-live="polite" aria-atomic="true">
+                <div><strong id="claim-action"></strong><code id="claim-detail"></code></div>
+                <p id="claim-message"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+      <div class="desk">
+        <button class="preview" data-gallery="desk" aria-label="Open the web editor screenshot" data-zh-aria="查看网页创作工作台开发截图"><img src="assets/workbench.png" alt="Four slides about a travel mug in the web editor" data-zh-alt="文创随行杯主题的四页图文创作预览" loading="lazy"><span><svg><use href="#zoom"/></svg></span></button>
+        <div><h4 data-zh="网页创作工作台">Web editor <small class="wip" data-zh="开发中">In development</small></h4><p data-zh="我正在把这套选题流程拓展到图文创作，尝试在同一个工作台上完成组图生成、逐页改稿和排版。">I’m extending the idea workflow to illustrated posts. The web editor brings image generation, editing and layout together so creators can revise one page at a time.</p></div>
+      </div>
+    </article>
+    <article class="story" id="artz">
+      <div class="artz-copy">
+        <div class="headline"><h3 data-zh="致美 AI">Artz AI <span data-zh="影视创作平台">Image and video studio</span></h3></div>
+        <p data-zh="我主导了整站研发。从图像与视频创作台、作品库到课程中心和运营后台，大部分前后端代码都由我编写。">I led development and wrote most of the frontend and backend for the studio, media library, course portal and admin tools.</p>
+        <p data-zh="我把每次生成用到的参考素材、提示词和模型参数随作品一起保存。作者允许复用后，其他人点「做同款」就能把这套设置带回创作台，换张参考图、调整运镜，再做一版。">I built a way to save the prompts, references and model settings behind each video. With the creator’s permission, anyone can open those settings in the studio, swap an image or change a camera move and make another cut.</p>
+        <div class="row"><a class="jump" href="https://www.artz.zone" target="_blank" rel="noopener" data-zh="访问致美 AI">Visit Artz AI <svg><use href="#up"/></svg></a><button class="jump" data-note="artz" data-zh="实现细节">How I built it <svg><use href="#arrow"/></svg></button></div>
+      </div>
+      <figure>
+        <video id="artz-film" aria-label="Reusing a creator’s settings in Artz AI" data-zh-aria="致美 AI 创作台录屏，使用《废墟中的旅人》做同款" controls playsinline preload="none" poster="assets/artz-studio.jpg" src="assets/05-artz-studio.mp4"></video>
+        <figcaption><div class="cuts" role="group" aria-label="Jump to a chapter" data-zh-aria="跳到录屏片段">
+          <button data-cue="0" aria-controls="artz-film" data-zh="选作品"><time>00:00</time>Pick a video</button>
+          <button data-cue="5" aria-controls="artz-film" data-zh="做同款"><time>00:05</time>Remix</button>
+          <button data-cue="11" aria-controls="artz-film" data-zh="看成片"><time>00:11</time>Watch</button>
+        </div><small data-zh="21 秒实录 · 已省略等待时间">21s recording · Wait time cut</small></figcaption>
+      </figure>
+    </article>
+    <article class="story" id="classroom">
+      <div class="headline"><h3 data-zh="未来课堂">Future Classroom <span data-zh="哈尔滨工程大学">Harbin Engineering University</span></h3><button class="jump" data-gallery="classroom" data-zh="完整架构图">Full architecture <svg><use href="#zoom"/></svg></button></div>
+      <p class="lead" data-zh="我把课件版本、引用片段和问答记录连起来。学生可以从答案跳回课件原页，老师可以从学情报告回看原始提问。">I linked every citation to a course revision and a conversation. Students can jump from an answer to the source slide. Teachers can trace a concern in a class report back to the question that raised it.</p>
+      <div class="board">
+        <div class="plane"><b data-zh="课程 AI 助教">Course assistant</b><span>Rust / Axum · SQLite · Qdrant</span></div>
+        <div class="tracks" role="group" aria-label="Course workflow" data-zh-aria="选择课堂场景"><button aria-pressed="true" data-zh="更新教材">Materials</button><button aria-pressed="false" data-zh="学生提问">Questions</button><button aria-pressed="false" data-zh="学习记忆">Memory</button><button aria-pressed="false" data-zh="教师接手">Handoff</button></div>
+        <div id="chain" aria-live="polite"><div class="nodes"></div><div class="bottom-line"><p id="chainNote"></p><button class="jump" id="chainMap" data-zh="查看分图">View diagram <svg><use href="#zoom"/></svg></button></div></div>
+      </div>
+      <div class="plays">
+        <button data-video="student"><svg><use href="#play"/></svg><b data-zh="学生端演示">Student view</b><span data-zh="答疑与课件引用">Questions and citations</span><time>02:15</time></button>
+        <button data-video="teacher"><svg><use href="#play"/></svg><b data-zh="教师端演示">Teacher view</b><span data-zh="查看学情与原始会话">Reports and conversations</span><time>02:18</time></button>
+      </div>
+    </article>
+    <article class="story js-product" id="jingshi">
+      <div><div class="headline"><h3 data-zh="京师模力">Jingshi Moli <span data-zh="北京师范大学">Beijing Normal University</span></h3></div>
+        <p data-zh="我搭建了北京师范大学的京师模力教育 AI 平台。我把不同的教学任务做成独立应用，老师可以按学科或场景查找，涵盖备课、课堂互动、命题批改、教务管理和家校沟通。">I built Jingshi Moli, Beijing Normal University’s AI platform for teachers. I organized its standalone apps by subject and task, from lesson planning and classroom activities to grading, school administration and communication with families.</p>
+        <p data-zh="比如准备一节几何课，老师可以先拆解优秀教案，生成演示文稿和配图，再用互动课件让学生动手把正方体展开、折回去。">For a geometry lesson, teachers can analyze a sample lesson plan, generate slides and illustrations, then let students unfold a cube into a flat net and fold it back again.</p>
+        <div class="row"><button class="jump" data-gallery="jingshi" data-zh="应用广场">App library <svg><use href="#zoom"/></svg></button><button class="jump" data-gallery="jingshi" data-index="1" data-zh="教学示例">Lesson examples <svg><use href="#arrow"/></svg></button></div>
+      </div>
+      <button class="preview" data-gallery="jingshi"><img src="assets/jingshi-5.png" loading="lazy" alt="Jingshi Moli library of teaching apps grouped by subject and task" data-zh-alt="京师模力教师应用广场，按学科和任务选择不同应用"><span><svg><use href="#zoom"/></svg></span></button>
+    </article>
+  </section>
+  <section id="demo" class="part">
+    <h2 data-zh="影音演示">Product recordings <i data-zh="Visuals &amp; audio"></i></h2>
+    <div class="duo">
+      <article>
+        <h4 data-zh="一点设计">OneTap Design <small data-zh="视觉创作工具">Visual storytelling</small></h4>
+        <video controls playsinline preload="none" poster="assets/design.jpg" src="assets/02-onetap-design-demo.mp4" aria-label="Creating visuals in OneTap Design" data-zh-aria="一点设计的视觉创作演示"></video>
+        <p data-zh="我把资料检索、分镜规划和代码动画放进同一个工作台。导出前，系统检查字幕对比度和画面遮挡，尝试修正排版。">I built a workspace for research, storyboarding and animation in code. Before export, it checks subtitle contrast and tries to reposition overlapping elements.</p>
+      </article>
+      <article id="voice-demo">
+        <h4 data-zh="创星 Hello AI">Hello AI <small data-zh="宋庆龄青少年交流中心">Soong Ching Ling Youth Center</small></h4>
+        <video controls playsinline preload="none" poster="assets/voice.jpg" src="assets/01-hello-ai-demo.mp4" aria-label="Voice interaction at the exhibition" data-zh-aria="创星语音交互演示"></video>
+        <p data-zh="场馆里，观众随时可能插话。我让口型、字幕和动画跟着声卡时钟走。切到新回答时，客户端取消上一轮还在合成的语音。">Visitors can interrupt the exhibit. The audio clock keeps lip movements, captions and animation in sync. When the next answer starts, the client cancels pending speech from the previous turn. <button class="jump" data-gallery="hello" data-zh="对照架构图">Compare designs <svg><use href="#zoom"/></svg></button></p>
+      </article>
+    </div>
+  </section>
+  <section class="part" id="experience">
+    <h2 data-zh="工作经历">Experience <i data-zh="Experience"></i></h2>
+    <article id="current-role">
+      <div class="role"><h3 data-zh="美顺元界">Meishun Yuanjie</h3><p data-zh="AI 技术研发总监 · 核心系统架构师">Director of AI R&amp;D · Systems Architect</p><small data-zh="2024.10 – 至今">Oct 2024 – Present</small></div>
+      <div class="history"><p data-zh="我和产品、编剧及教研团队一起梳理需求，负责技术选型、系统架构和核心开发。做过的产品包括影视创作平台、剧本工作台、课堂助教和场馆语音交互系统。">I work with product teams, screenwriters and educators to define what to build. I lead architecture and write core software for our creative tools, learning platforms and voice exhibits.</p></div>
+    </article>
+    <article id="xana">
+      <div class="role"><h3>XANA</h3><p data-zh="技术负责人 · AI 应用与后端架构">Technical Lead · AI &amp; Backend</p><small data-zh="2023.09 – 2024.09">Sep 2023 – Sep 2024</small></div>
+      <div class="history"><p data-zh="我主导中国区 AI 研发，与东京团队一起为海外用户开发 XANA Genesis 的虚拟角色交互功能。用户可以直接和角色交谈，角色会用语音、表情和动作回应。">I led AI R&amp;D in China and worked with the Tokyo team on character interactions in XANA Genesis for international users. People could speak to a virtual character and hear it respond, with matching expressions and gestures.</p>
+        <div class="row">
+          <a id="genesis" class="jump" href="https://xana.net/blog/xana-genesis-ai-now-expresses-emotions-moves-and-speaks/" target="_blank" rel="noopener" hreflang="en" data-zh="官方介绍（日文）">Product announcement <svg><use href="#up"/></svg></a>
+          <a class="jump" href="https://www.youtube.com/watch?v=13O3Yy0QI8o" target="_blank" rel="noopener" data-zh="官方演示（YouTube）">Official demo (YouTube) <svg><use href="#up"/></svg></a>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section id="events" class="part">
+    <h2 data-zh="课程与交流">Teaching &amp; talks <i data-zh="Teaching &amp; talks"></i></h2>
+    <div class="events">
+      <button class="poster preview" data-gallery="events" aria-label="Enlarge the GeekTime course poster" data-zh-aria="放大极客时间课程海报"><img src="assets/geektime-course.jpg" loading="lazy" alt="AI for audio and video, taught by Zixuan Tang" data-zh-alt="极客时间 AI 音视频创作入门课，讲师唐子轩"></button>
+      <div class="appearances">
+        <article class="geek"><h4 data-zh="极客时间 · AI 音视频创作入门课">GeekTime · AI for audio and video</h4><p data-zh="我带学员把自己的创作方法变成可复用的 AI 工作流。我们用一部短片做练习，拆解从分镜到成片的每一步，再写插件把重复操作自动化。">I taught creators to build reusable AI workflows for their own projects. We broke down the making of a short film, from storyboard to final cut, and wrote plugins to automate repetitive tasks.</p></article>
+        <article><button class="mini workshop" data-gallery="events" data-index="1"><img loading="lazy" src="assets/workshop.jpg" alt="AI workshop for designers" data-zh-alt="设计师 AI 实战成长训练营现场"></button><div><h4 data-zh="设计师 AI 实战成长训练营">AI workshop for designers</h4><p data-zh="设计与数字内容创作实操分享">A hands-on session on using AI in design and digital media.</p></div></article>
+        <article><button class="mini interview" data-gallery="events" data-index="2"><img loading="lazy" src="assets/interview.jpg" alt="Interview with Yuandian Academy" data-zh-alt="原点学堂夜校采访画面"></button><div><h4 data-zh="原点学堂 · AIGC 艺术创作访谈">Yuandian Academy · Interview on AI and art</h4><p data-zh="聊聊创作中哪些判断留给人，哪些环节交给 AI。">Which creative decisions should stay with the artist, and where can AI help?</p></div></article>
+        <article><button class="mini ifly" data-gallery="events" data-index="3"><img loading="lazy" src="assets/iflytek.jpg" alt="At the iFLYTEK AI Developer Competition" data-zh-alt="科大讯飞 AI 开发者大赛现场"></button><div><h4 data-zh="科大讯飞 AI 开发者大赛">iFLYTEK AI Developer Competition</h4><p data-zh="参赛选手 / 嘉宾">Contestant and guest</p></div></article>
+      </div>
+    </div>
+    <p class="venture-note" data-zh="曾与奇绩创坛团队交流创业项目。">I discussed a startup I was working on with the team at MiraclePlus.</p>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="mailto:radwimpama@gmail.com">radwimpama@gmail.com <svg><use href="#up"/></svg></a>
+  <div><a target="_blank" rel="noopener" href="resumes/Zixuan_Tang_Resume_EN.pdf">English CV ↗</a><a target="_blank" rel="noopener" href="resumes/Zixuan_Tang_Resume_CN.pdf" lang="zh-CN">中文简历 ↗</a><a href="#top" data-zh="回到顶部 ↑">Back to top ↑</a></div>
+</footer>
+<dialog aria-labelledby="caption">
+  <div class="toolbar"><strong id="caption"></strong><div><button id="zoomIn" aria-label="Toggle zoom" data-zh-aria="切换图片缩放"><svg><use href="#lens"/></svg></button><a id="open" target="_blank" rel="noopener">Original ↗</a><button id="close" aria-label="Close" data-zh-aria="关闭"><svg><use href="#icon-close"/></svg></button></div></div>
+  <div id="screen"></div>
+  <p id="guide" hidden></p>
+  <div class="pager"><button id="prev" aria-label="Previous image" data-zh-aria="上一张">←</button><span id="count"></span><button id="next" aria-label="Next image" data-zh-aria="下一张">→</button></div>
+</dialog>
+<script src="content.js"></script>
+<script src="examples.js"></script>
+<script src="policy.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
-
