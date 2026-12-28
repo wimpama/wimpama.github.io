@@ -12,7 +12,7 @@ const portfolioLocale = (() => {
   const supported = value => value === 'zh' || value === 'en' ? value : null
   const linked = () => supported(new URL(location.href).searchParams.get('lang'))
   let manual = null
-  let automatic = online && /^zh(?:-|$)/i.test(navigator.language) ? 'zh' : 'en'
+  let automatic = !online || /^zh(?:-|$)/i.test(navigator.language) ? 'zh' : 'en'
   if (online) {
     try { manual = supported(localStorage.getItem(storageKey)) } catch {}
   }
@@ -51,7 +51,7 @@ const portfolioLocale = (() => {
 </script>
 <meta name="theme-color" content="#fbfaf6">
 <title>Zixuan Tang · AI Product &amp; Systems Engineer</title>
-<link rel="stylesheet" href="site.css?v=overview1">
+<link rel="stylesheet" href="site.css?v=story2">
 </head>
 <body id="top">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
@@ -114,7 +114,7 @@ const portfolioLocale = (() => {
       <article id="seed">
         <button class="preview" type="button" id="seed-cover" aria-haspopup="dialog" aria-label="Enlarge Seed overview" data-zh-aria="放大 Seed 产品概览"><img data-map="seed" alt="Seed · From premise to episode script" data-zh-alt="Seed · 从构思到分集剧本" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
         <div class="caption-row"><h3 data-zh="Seed · 剧本工作台">Seed · Screenwriting workspace</h3><button type="button" class="jump df-switch" data-toggle-design="seed" aria-expanded="false" aria-controls="seed-architecture"><span></span><i aria-hidden="true"></i></button></div>
-        <p><span data-zh="我把故事概论、人物小传、场景设定和分集剧本放进同一个工作台。删掉第三集的一场戏，第四集里她先签字的理由还站得住吗？">I built a workspace for developing a premise, character bios, settings and episode scripts. Cut one scene from episode three. Does her decision to sign first in episode four still make sense? </span><a href="#seed-case" data-seed-open="7" aria-controls="seed-architecture" data-zh="试删一场 →">Try the cut →</a></p>
+        <p><span data-zh="我把故事概论、人物小传、场景设定和分集剧本放进同一个工作台。试着删掉《白马经过的下午》里妹妹挪椅子的那一段，再读婚礼那场戏。">I built a workspace for story outlines, character bios, settings and episode scripts. Cut the moment when the bride moves a chair in The Afternoon the White Horse Passed By. Then reread the wedding scene. </span><a href="#seed-case" data-seed-open="7" aria-controls="seed-architecture" data-zh="读剧本片段 →">Read the scene →</a></p>
       </article>
       <article id="voice">
         <button class="preview" data-gallery="hello" aria-label="Enlarge Hello AI architecture" data-zh-aria="放大创星语音架构图"><img data-map="hello" alt="Time to first audio and parallel speech synthesis in Hello AI" data-zh-alt="创星的首音延迟对照、并发语音合成与顺序播放" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
@@ -125,14 +125,14 @@ const portfolioLocale = (() => {
     <section hidden class="sd-unit" id="seed-architecture"></section>
     <div id="voice-design" class="df-extra" hidden></div><article id="creator" class="story">
       <div class="headline"><h3 data-zh="短视频创作助手">AI coach for video creators <span data-zh="让选题从生活里长出来">From everyday moments to scripts</span></h3><button type="button" class="jump df-switch" data-toggle-design="creator" aria-expanded="false" aria-controls="creator-architecture"><span></span><i aria-hidden="true"></i></button></div>
-      <p class="lead" data-zh="我和一位大 V 一起设计了这款创作助手，并负责核心开发。创作者在微信里分享近况，AI 教练结合账号定位追问细节。第二天，小程序把几天的素材串成选题，帮创作者搭结构、写稿和准备拍摄。">I designed this with an established creator and wrote the core code. As creators share their day on WeChat, an AI coach asks follow-up questions tailored to their audience. The next morning, a mini app turns recent conversations into video ideas, outlines and scripts.</p>
+      <p class="lead" data-zh="我和一位短视频大 V 一起设计了这款助手，负责微信教练和小程序的核心开发。创作者在微信里随手聊几句。第二天打开小程序，就能挑选题、搭结构，照稿讲，或者跟着提问用自己的话讲。">I designed this with an established video creator and built the core of the WeChat coach and mini app. Tell the coach about your day. The next morning, pick an idea and outline, then read a script or talk through a series of prompts.</p>
       <div class="replay">
         <div class="casebar">
           <div id="case-list" class="picks" role="group" aria-label="Choose a creator" data-zh-aria="选择创作者案例">
-            <button aria-pressed="true" data-zh="AI 应用博主">AI reviewer</button>
-            <button aria-pressed="false" data-zh="烟花摊主">Fireworks seller</button>
+            <button aria-pressed="true" data-zh="烟花摊主">Fireworks seller</button>
+            <button aria-pressed="false" data-zh="AI 应用博主">AI reviewer</button>
           </div>
-          <small><span data-zh="项目样例改编">Adapted examples</span><span data-zh="交互演示">Interactive demo</span></small>
+          <small data-zh="项目样例改编 · 模拟对话">Adapted scenarios · Simulated chat</small>
         </div>
         <div class="takes">
           <section class="source" aria-label="Recent conversations" data-zh-aria="创作素材">
@@ -142,13 +142,14 @@ const portfolioLocale = (() => {
           </section>
           <section class="plan" aria-label="Mini app walkthrough" data-zh-aria="小程序创作演示">
             <div class="plan-heading"><span data-zh="小程序 · 次日选题"><svg><use href="#book"/></svg>Mini app · The next morning</span><span id="position"></span></div>
+            <div id="author-choice"></div>
             <h4 id="topic-title" aria-live="polite"></h4>
             <div class="stages" role="group" aria-label="Creative process" data-zh-aria="创作步骤">
-              <button aria-pressed="true" data-zh="选题思路">Idea</button>
-              <button aria-pressed="false" data-zh="标题与开场">Title &amp; hook</button>
-              <button aria-pressed="false" data-zh="内容结构">Outline</button>
+              <button aria-pressed="true" data-zh="选题">Idea</button>
+              <button aria-pressed="false" data-zh="开场">Opening</button>
+              <button aria-pressed="false" data-zh="结构">Outline</button>
               <button aria-pressed="false" data-zh="拍摄稿">Script</button>
-              <button aria-pressed="false" data-zh="改稿">Edit</button>
+              <button aria-pressed="false" data-zh="改稿与核验">Edit &amp; check</button>
             </div>
             <div id="result" aria-live="polite"></div>
             <div class="turn"><button id="backStep" data-zh="← 上一步">← Back</button><button id="advance"></button></div>
@@ -159,23 +160,55 @@ const portfolioLocale = (() => {
         <div id="creator-atlas"></div>
         <div id="creator-case" hidden>
         <div class="caption-row">
-          <h4 data-zh="选题与审稿 · 运行示例">Story planning · Replay</h4>
+          <h4 data-zh="选题与审稿 · 模拟案例">Planning and review · Simulation</h4>
           <div class="diagram-actions">
-            <button class="jump" id="inspect-coach" data-zh="查看决策规则">Decision rules <svg><use href="#zoom"/></svg></button>
             <button class="jump" data-note="creator" data-zh="设计取舍">Design decisions <svg><use href="#arrow"/></svg></button>
           </div>
         </div>
-        <p data-zh="一句「已帮您修改」，能拍成什么样的视频？我把教练的追问、选题和审稿放进同一个决策过程。改变一个条件，看看哪条故事线还能成立。">A support bot says “All fixed.” What story can the creator tell? Change one condition to see how it affects the coach’s question, the evidence and the script.</p>
-        <div class="story-routes" hidden>
-          <div class="route-options" role="group" aria-label="Replay a scenario" data-zh-aria="切换模拟情境">
+        <p data-zh="AI 应用博主 · 这三种情境共用同一份客服测试记录。换一条补充信息，看看哪些话还能写进稿子。">AI reviewer · Keep the same recording and change the follow-up. Which claims can the creator still make?</p>
+        <div class="story-routes">
+            <div class="route-options" role="group" aria-label="Replay a scenario" data-zh-aria="切换模拟情境">
             <button type="button" aria-pressed="true" data-zh="没接后台">No access</button>
-            <button type="button" aria-pressed="false" data-zh="已接，没查日志">Access, no log</button>
-            <button type="button" aria-pressed="false" data-zh="暂不打扰作者">Skip the question</button>
+            <button type="button" aria-pressed="false" data-zh="接了，没查日志">Access, no log</button>
+            <button type="button" aria-pressed="false" data-zh="这次不追问">Skip follow-up</button>
           </div>
           <small data-zh="情境模拟 · Rust / WebAssembly">Simulation · Rust / WebAssembly</small>
         </div>
-        <div id="route-summary" role="status" aria-live="polite" aria-atomic="true" hidden><b id="route-action"></b><span id="route-outcome"></span></div>
-        <button class="preview" data-gallery="coach" aria-label="Enlarge the creator coach system design" data-zh-aria="放大短视频创作助手系统设计图"><img data-map="coach" width="1120" height="1176" alt="A temporal event graph informs whether to ask a follow-up. Grounded story candidates are combined, reviewed and delivered. Later edits are tested on held-out examples before the next run." data-zh-alt="双时态事件图支持主动追问，候选经过证据核验、融合和个性化评审后生成脚本。修改中的表达偏好经独立回放才能影响下一轮。"><span><svg><use href="#zoom"/></svg></span></button>
+        <div id="route-summary" role="status" aria-live="polite" aria-atomic="true"><b id="route-action"></b><span id="route-outcome"></span></div>
+        <div class="proof-track"><span data-zh="01　原始回复">01　Replies</span><i>→</i><span data-zh="02　追问与补充">02　Clarification</span><i>→</i><span data-zh="03　选择一句">03　Select a claim</span><i>→</i><span data-zh="04　审稿决定">04　Review</span></div>
+        <div id="claim-lab">
+          <div class="claim-top">
+            <h5 data-zh="第 4 段可以写到哪一步？">What can beat four say?</h5>
+            <small data-zh="人工标注证据 · 本地运行规则">Manual evidence labels · Rules run locally</small>
+          </div>
+          <div class="claim-body">
+            <div class="claim-sources">
+              <div><b data-zh="E1　周二 · 模拟测试记录">E1　Tuesday · Example test</b><p id="fact-a"></p></div>
+              <div><b data-zh="E2　周四 · 教练追问">E2　Thursday · Follow-up</b><p id="fact-b"></p></div>
+            </div>
+            <div class="claim-run">
+              <div class="claim-picks picks" role="group" aria-label="Choose a draft sentence" data-zh-aria="选择第 4 段的候选句">
+                <button type="button" aria-pressed="true" data-zh="两个都没接">Both bots</button>
+                <button type="button" aria-pressed="false" data-zh="按现有证据">Supported</button>
+                <button type="button" aria-pressed="false" data-zh="地址已改">Order updated</button>
+              </div>
+              <p id="claim-sentence"></p>
+              <div class="claim-inputs">
+                <label><input type="checkbox" id="claim-link" checked><span data-zh="提纲带上 E2">Cite E2 in brief</span></label>
+                <label><input type="checkbox" id="claim-payoff" checked><span data-zh="正文回应开场">Hook resolved</span></label>
+                <label><input type="checkbox" id="claim-stale"><span data-zh="作者已另存新稿">Newer draft</span></label>
+              </div>
+              <div class="claim-output" role="status" aria-live="polite" aria-atomic="true">
+                <div><strong id="claim-action"></strong><code id="claim-detail"></code></div>
+                <p id="claim-message"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+          <button id="edit-example" class="wh-link" data-zh="带这句回到改稿 →">Try this line in the editor →</button>
+          <details class="bench"><summary data-zh="实验详情 · 追问成本与模拟盲选">Lab notes · Cost of asking and simulated choices</summary>
+          <p data-zh="两种权限状态等可能。对照回复的效用设为 6，问清后分别为 10 和 8。假设八成能答复，期望增益为 2.4。再减去打扰成本 1 或 4。以下数字均为模拟输入。">Assume equally likely access states, a baseline utility of 6, informed utilities of 10 and 8 and an 80% reply rate. Expected gain is 2.4 before an interruption cost of 1 or 4. All inputs are illustrative.</p>
+          <strong id="net-demo"></strong>
         <div id="learning-lab" hidden>
           <div class="claim-top">
             <h5 data-zh="一次改稿，能成为下次的写作习惯吗？">When should an edit become a rule?</h5>
@@ -203,35 +236,7 @@ const portfolioLocale = (() => {
             </div>
           </div>
         </div>
-        <div id="claim-lab" hidden>
-          <div class="claim-top">
-            <h5 data-zh="逐句审稿 · 第 5 段能写到哪一步？">Claim review · What can section 5 say?</h5>
-            <small data-zh="固定样例 · 第二个客服没接后台">Annotated case · Bot B had no access</small>
-          </div>
-          <div class="claim-body">
-            <div class="claim-sources">
-              <div><b data-zh="E1　周二 · 实测录音">E1　Tuesday · Test</b><p id="fact-a"></p></div>
-              <div><b data-zh="E2　周四 · 教练追问">E2　Thursday · Follow-up</b><p id="fact-b"></p></div>
-            </div>
-            <div class="claim-run">
-              <div class="claim-picks picks" role="group" aria-label="Choose a draft sentence" data-zh-aria="选择第 5 段的候选句">
-                <button type="button" aria-pressed="true" data-zh="两个都没接">Both bots</button>
-                <button type="button" aria-pressed="false" data-zh="只说第二个">Second bot</button>
-                <button type="button" aria-pressed="false" data-zh="地址已改">Order updated</button>
-              </div>
-              <p id="claim-sentence"></p>
-              <div class="claim-inputs">
-                <label><input type="checkbox" id="claim-link" checked><span data-zh="提纲带上 E2">Cite E2 in brief</span></label>
-                <label><input type="checkbox" id="claim-payoff" checked><span data-zh="正文回应开场">Hook resolved</span></label>
-                <label><input type="checkbox" id="claim-stale"><span data-zh="作者已另存新稿">Newer draft</span></label>
-              </div>
-              <div class="claim-output" role="status" aria-live="polite" aria-atomic="true">
-                <div><strong id="claim-action"></strong><code id="claim-detail"></code></div>
-                <p id="claim-message"></p>
-              </div>
-            </div>
-          </div>
-        </div>
+          </details>
         </div>
       </section>
       <div class="desk">
@@ -361,11 +366,11 @@ const portfolioLocale = (() => {
   <p id="guide" hidden></p>
   <div class="pager"><button id="prev" aria-label="Previous image" data-zh-aria="上一张">←</button><span id="count"></span><button id="next" aria-label="Next image" data-zh-aria="下一张">→</button></div>
 </dialog>
-<script src="content.js"></script>
-<script src="examples.js"></script>
-<script src="policy.js"></script>
-<script src="app.js?v=overview1"></script>
-<script src="seed.js?v=overview1"></script>
-<script src="designs.js?v=overview1"></script>
+<script src="content.js?v=story2"></script>
+<script src="examples.js?v=story2"></script>
+<script src="policy.js?v=story2"></script>
+<script src="app.js?v=story2"></script>
+<script src="seed.js?v=story2"></script>
+<script src="designs.js?v=story2"></script>
 </body>
 </html>

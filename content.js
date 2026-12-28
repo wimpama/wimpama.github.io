@@ -12,9 +12,9 @@ scenarios:[
  desk:[['workbench.png','网页创作工作台 · 开发截图']],
  classroom:['端到端技术架构','总体架构','知识库与证据溯源','教学策略与回答核验','多模态输入与教学工具','个性化辅导与双层记忆','教师协同与学情分析','平台工程与运行治理'].map((s,i)=>['course-'+i+'.png',s]),
  jingshi:[['jingshi-5.png','京师模力 · 教师应用广场'],['jingshi-8.png','京师模力 · 互动课件'],['jingshi-10.png','京师模力 · 多模态教学应用']],
- seed:[['seed-architecture-zh.svg','Seed · 从设定变更到正文修改'],['seed-script-architecture.png','Seed · 剧本依赖与修改审核']],
+ seed:[['seed-architecture-zh.svg','Seed · 从构思到分集剧本']],
  hello:[['hello-architecture-zh.svg','创星 · 首音延迟与并发合成'],['hello-ai-latency-architecture.png','创星 · 流式语音与版本更新']],
- coach:[['creator-architecture-zh.svg','短视频创作助手 · Agent Harness 设计']],
+
  events:[['geektime-course.jpg','极客时间 · AI 音视频创作入门课'],['workshop.jpg','设计师 AI 实战成长训练营'],['interview.jpg','原点学堂 · 访谈'],['iflytek.jpg','科大讯飞 AI 开发者大赛']]
 }
 ,videos:{
@@ -22,12 +22,12 @@ scenarios:[
  teacher:['未来课堂 · 教师端','04-future-classroom-teacher.mp4','查看学情 → 归纳共性问题 → 回看学生会话']
 }
 ,notes:{
- creator:['创作智能体 · 设计取舍',[
-   ['先算清楚，这句话值不值得问','教练先回查同一次测试的原话和更正。若权限仍不清楚，比较追问前后能选的最佳故事。示例里两种权限状态等可能，直接对比回复的效用为 6，问清后分别为 10 和 8。假设八成能得到回答，期望增益是 2.4。扣除打扰成本 1 或 4，净收益为 +1.4 或 −1.6。数字是演示假设。'],
-   ['把几天的对话连起来','周二是一次客服实测，周四是店主问如何选型。两件事通过同一个问题连起来，回复听着像真人，能不能代表任务做完了？事件发生时间和系统获知时间分开保存，回放周二时不能偷看周四的答案。'],
-   ['借一个开场，保留另一条的落点','让候选沿实测、验收和风险三个角度分别展开。没有证据的实际损失直接剔除。融合后要再核对有没有新增因果关系。个性化奖励模型根据作者改稿和目标受众生成评审标准，交换顺序比较开场。两次意见不一致就让作者选。'],
-   ['只把经得住反例的经验带到下一次','纠正权限只更新事件。把原话挪到开头才可能是风格偏好。演示把策略限制在产品实测，在预先固定的八个独立后续选题上做配对盲选，单侧符号检验阈值为 0.05。出现事实退化就否决。样例用模拟输入验证分支，真实上线还需更多创作者、跨期验证和回滚监控。']
-  ]],
+ creator:['短视频创作助手 · 设计取舍',[
+  ['聊天与公开稿件','教练能听作者谈家事。进入公开稿之前，按素材记录允许的用途。作者只许口述，分镜就不能再建议使用家人照片。'],
+  ['把两天的经历连起来','录屏里有两种回答，店主过了两天才问怎么买。可以把它们放进同一条视频，但要分别保留日期、说话人和原话。'],
+  ['一次追问能改变什么','确认第二个客服的权限，才能决定拍回复对照，还是演示怎么查操作记录。没问到，就留在能证明的范围内。'],
+  ['修订与偏好','改正一个事实只影响它的引用。开场换了写法，先留在当前稿。以后要不要沿用，听作者明确指示，或用后续同类选题做对照。']
+ ]],
  artz:['致美 AI · 从作品到下一次创作',[
  ['创作台与模型接入','我用 React 和 TypeScript 开发创作台，用 Rust 和 Axum 接入多个图像与视频模型。用户可以在提示词里用 @ 指定图片、视频或音频。切换模型时，界面会根据模型支持的参考方式、画幅和时长调整选项。'],
  ['作者决定分享范围','作者可以只展示成片，也可以公开模型参数或全部创作信息。只有作者公开了完整设置并允许复用，分享页才会出现「做同款」。服务端会在导入前再次核对权限。'],
@@ -49,9 +49,9 @@ details.en = {
   desk:[['workbench.png','Web editor · Work in progress']],
   classroom:['End-to-end architecture','System overview','Knowledge base and source tracing','Teaching strategies and answer checks','Multimodal input and teaching tools','Personal tutoring and memory','Teacher handoff and class reports','Deployment and operations'].map((s,i)=>['course-'+i+'.png',s]),
   jingshi:[['jingshi-5.png','Jingshi Moli · Teacher app library'],['jingshi-8.png','Jingshi Moli · Interactive lessons'],['jingshi-10.png','Jingshi Moli · Multimodal activities']],
-  seed:[['seed-architecture-en.svg','Seed · From a story change to a reviewed edit'],['seed-script-architecture.png','Seed · Full architecture (Chinese)']],
+ seed:[['seed-architecture-en.svg','Seed · From premise to script']],
   hello:[['hello-architecture-en.svg','Hello AI · Latency and speech synthesis'],['hello-ai-latency-architecture.png','Hello AI · Full architecture (Chinese)']],
-  coach:[['creator-architecture-en.svg','Video creator coach · Agent harness design']],
+
   events:[['geektime-course.jpg','GeekTime · AI for audio and video'],['workshop.jpg','AI workshop for designers'],['interview.jpg','Yuandian Academy · Artist interview'],['iflytek.jpg','iFLYTEK AI Developer Competition']]
  },
  videos:{
@@ -59,11 +59,11 @@ details.en = {
   teacher:['Future Classroom · Teacher view','04-future-classroom-teacher.mp4','Read a class report, find recurring questions and return to the original conversations. Recorded in Chinese.']
  },
  notes:{
-  creator:['Creative agent · Design decisions',[
-   ['Spend a question only when it can change the story','Check prior answers first. This simulation assumes two equally likely states. Comparing replies gives 6 utility units. Knowing the access state allows a story worth 10 or 8. At an 80% response rate the expected gain is 2.4. Subtracting an interruption cost of 1 or 4 gives +1.4 or −1.6. These are illustrative inputs.'],
-   ['Reconstruct what the coach knew at the time','Tuesday’s chat records a bot test. Thursday’s question from a shop owner gives it an audience. Both relate to whether a convincing reply proves the job was done. Separate event time from recording time so that replaying Tuesday cannot use Thursday’s answer.'],
-   ['Keep the strongest opening and the most useful ending','Explore a replay, a buyer checklist and a possible risk. Reject unsupported loss claims. Combine compatible beats and recheck every new implication. A personalized reward model builds a rubric from author edits and the intended audience. Compare the options in both orders. If judgments disagree, preserve the choice for the author.'],
-   ['Decide what carries over','An access correction updates the event. Moving a quote to the opening suggests a style rule. The demo tests the rule only on product reviews. It uses a fixed set of eight hypothetical later topics and a one-sided sign test at 0.05. A new factual error vetoes adoption. Live use would require broader validation, monitoring and rollback.']
+  creator:['Creator coach · Design decisions',[
+   ['Private chat and publication','Save permissions per source. Consent to mention a memory does not grant permission to show family photos.'],
+   ['Across two days','The recording came first. The shop owner asked a question two days later. Link them without collapsing dates or speakers.'],
+   ['When to ask','The answer determines whether the video can cover order access. Without it, stay with the replies.'],
+   ['Corrections and preferences','A correction invalidates its references. One new opening stays local until the author asks to reuse it or later comparisons support it.']
   ]],
   artz:['Artz AI · How remixing works',[
    ['A studio for several models','I built the studio in React and TypeScript, with Rust and Axum connecting to image and video models. Creators use @ to reference images, clips or audio. The controls adjust to the references, aspect ratios and durations each model supports.'],
@@ -120,7 +120,7 @@ details.en.ui={
  saved:'Only this section has changed.',unsaved:'Edit the suggestion here. Refresh to reset.',next:'Next · ',read:'Read full script →'
 }
 details.zh.ui={
- modes:['逐字稿','引导式口播','Vlog 分镜'],platforms:['抖音','小红书','视频号'],platform:'发布平台',mode:'创作形式',
+ modes:['逐字稿','心流口播','分镜'],platforms:['抖音','小红书','视频号'],platform:'发布平台',mode:'创作形式',
  brief:['受众','想说的话','希望观众做什么','可能的质疑'],hooks:['视频标题','开场第一句','切入方式','接下来怎么讲'],shot:'镜头 · ',
  review:' · 逐字稿 / 第 ',request:'改稿要求',before:'原稿',after:'改后口播',proposal:'修改建议',undo:'撤销本次修改',apply:n=>'确认替换第 '+n+' 段',
  saved:'已更新这段口播，其他段落不变。',unsaved:'可直接编辑建议。刷新页面后还原。',next:'下一步 · ',read:'查看完整逐字稿 →'

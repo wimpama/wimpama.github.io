@@ -8,12 +8,16 @@ function createBriefPolicy(){
     const bytes=Uint8Array.from(atob(base64),c=>c.charCodeAt(0))
     kernel=new WebAssembly.Instance(new WebAssembly.Module(bytes)).exports
   }catch{return null}
-  const saidB=1,offlineB=2,offlineA=4,orderUpdated=8
-  const candidate=[offlineA|offlineB,saidB|offlineB,orderUpdated]
-  const facts=[saidB,offlineB]
-  const review=(idx,link,payoff,stale)=>{
+  // The three fixtures annotate different sets of known facts. No free-text inference.
+  const saidB=1,offlineB=2,offlineA=4,orderUpdated=8,linkedB=16,noLog=32
+  const review=(idx,link,payoff,stale,route=0)=>{
+    const supplement=[offlineB,linkedB|noLog,0][route]
+    const candidate=[offlineA|offlineB,saidB|supplement,orderUpdated]
+    const facts=[saidB,supplement]
     const need=candidate[idx]
     const masks=[facts[0],link?facts[1]:0]
+    // A confirmed connection contradicts this negative claim. Retrieve that counterexample before asking for more evidence.
+    if(!stale&&!link&&idx===0&&(supplement&linkedB))return {code:1,sources:[]}
     const proof=kernel.proof(need,masks[0]|(masks[1]<<8),0x0101,2)
     const code=kernel.decide(need,masks[0]|masks[1],facts[0]|facts[1],idx===0?candidate[1]:0,
                              7,stale?8:7,payoff,1,1)

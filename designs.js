@@ -200,11 +200,18 @@ const q=(s,p=document)=>p.querySelector(s)
      if(on){g.mark=0;layout(g)}
      else{resetStack(g);g.container.hidden=true;g.last=0}
    }
+   q('.bench').open=on
    extras(on)
    labels()
    updateURL(null,-1)
  }
- top.onclick=()=>allDesigns(!groups.every(g=>g.many&&!g.container.hidden))
+ top.onclick=()=>{
+   const expand=!groups.every(g=>g.many&&!g.container.hidden)
+   allDesigns(expand)
+   if(expand)go(seed.container,true)
+   else go(top,true)
+ }
+ window.openStoryProof=()=>{show(coach,7,false);go(q('#claim-lab'),true)}
  for(const b of document.querySelectorAll('[data-seed-open]'))b.onclick=e=>{e.preventDefault();show(seed,Number(b.dataset.seedOpen))}
  window.updatePortfolioDesigns=locale=>{
    seed.api.localize(locale)
