@@ -61,7 +61,7 @@ function mountStoryAtlas(host,library,standalone=false){
    }
    return {...item,filename:item.filename.replace('.svg','-recovered.svg'),svg:new XMLSerializer().serializeToString(svg)}
  }
- fix.onclick=()=>{retryDone=!retryDone;draw(locale)}
+ fix.onclick=()=>{retryDone=!retryDone;if(host.refreshTrial)host.refreshTrial();else draw(locale)}
  const thumb=make('button','atlas-map',figure)
  const img=make('img','',thumb);img.width=1200;img.height=950
  const mobile=make('span','atlas-mobile',thumb)
@@ -134,10 +134,10 @@ function mountStoryAtlas(host,library,standalone=false){
    const u=new URL(location.href)
    curr?u.searchParams.set('panel',String(curr)):u.searchParams.delete('panel')
    if(standalone)u.searchParams.set('lang',locale)
-   if(caseView()&&curr!==7)u.hash='creator-architecture'
+   if(!standalone)u.hash=curr===7?'creator-case':'creator-architecture'
    try{history.replaceState(null,'',u.href)}catch{}
  }
- function choose(i,save=true){curr=i;draw(locale);if(save)remember()}
+ function choose(i,save=true){if(host.stackGo&&save){host.stackGo(i);return}curr=i;draw(locale);if(save)remember()}
  function draw(lang){
    locale=lang
    h.textContent=label('短视频创作助手 · 系统架构','Creator coach · System architecture')
@@ -216,7 +216,14 @@ function mountStoryAtlas(host,library,standalone=false){
    if(document.querySelector('dialog[open]')||bar.contains(e.target)||e.ctrlKey||e.metaKey||e.altKey)return
    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();choose((curr+(e.key==='ArrowRight'?1:6))%7)}
  })
- addEventListener('hashchange',()=>{if(caseView()){choose(7,false);document.querySelector(location.hash)?.scrollIntoView()}})
+ host.design={
+ get current(){return curr},bar,figure,cases,trial,source,buttons,view,
+ display(i){choose(i,false)}, sheets:()=>library[locale],
+ notes:()=>notes[locale],
+ extract(){const saved=curr;curr=1;const d=picked();curr=saved;return d},
+ refreshTrial(){const saved=curr;curr=1;draw(locale);curr=saved;draw(locale);trial.hidden=!demoCore},
+ trialActive:!!demoCore
+ }
  draw(locale)
  return draw
 }
@@ -234,7 +241,7 @@ const ui = (tag, text, className) => {
   if (className) node.className = className
   return node
 }
-const asset = file => typeof offlineAsset === 'function' ? offlineAsset(file) : file
+const asset = file => typeof offlineAsset === 'function' ? offlineAsset(file) : (file.startsWith('assets/seed-') ? file + '?v=overview1' : file)
 let lang = portfolioLocale.current()
 const tr = (en,zh) => lang === 'zh' ? zh : en
 const translations = all('[data-zh]').map(el => {
@@ -688,7 +695,7 @@ function renderMaps(keys=null){
 const drawArchitecture=mountStoryAtlas($('#creator-atlas'),storyMaps)
 function translate(to,initial=false){
   // The language changes without replacing videos, open examples or saved script drafts.
-  const sections=all('main [id],main>section,main article,footer').filter(e=>!e.closest('#result,#messages,.nodes,.lab'))
+  const sections=all('main [id],main>section,main article,footer,.df-sheet').filter(e=>e.getClientRects().length&&!e.closest('#result,#messages,.nodes,.lab'))
   const anchor=initial||scrollY<=4?null:sections.filter(el=>el.getBoundingClientRect().top<innerHeight*.30).at(-1)
   const offset=anchor?.getBoundingClientRect().top
   lang=to
@@ -697,6 +704,7 @@ function translate(to,initial=false){
   translations.forEach(t=>t.node.nodeValue=t[lang])
   attributes.forEach(t=>t.el.setAttribute(t.attr,t[lang]))
   drawArchitecture(lang)
+  window.updatePortfolioDesigns?.(lang)
   renderStoryPath()
   renderMaps()
   renderLearning()

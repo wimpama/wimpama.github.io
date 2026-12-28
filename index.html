@@ -48,11 +48,10 @@ const portfolioLocale = (() => {
   }
   return {current, choose, ready: detect()}
 })()
-
 </script>
 <meta name="theme-color" content="#fbfaf6">
 <title>Zixuan Tang · AI Product &amp; Systems Engineer</title>
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=overview1">
 </head>
 <body id="top">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
@@ -76,8 +75,8 @@ const portfolioLocale = (() => {
   <nav class="wrap" aria-label="Navigation" data-zh-aria="主导航">
     <a class="signature" href="#top" aria-label="Zixuan Tang · Home" data-zh-aria="唐子轩 · 首页"><svg viewBox="0 0 40 38" aria-hidden="true"><path d="m3 11 12-7h19L22 11zm4 20L20 9h8L15 31zM16 31l12-7h8l-12 7z" fill="currentColor" stroke="none"/></svg>wimpama</a>
     <div class="menu">
-      <a href="#engineering" data-zh="系统工程">Engineering</a>
       <a href="#work" data-zh="产品实践">Products</a>
+      <a href="#engineering" data-zh="系统工程">Engineering</a>
       <a href="#demo" data-zh="影音演示">Demos</a>
       <a href="#experience" data-zh="经历与分享">Experience</a>
     </div>
@@ -92,7 +91,7 @@ const portfolioLocale = (() => {
   <section class="hero" aria-label="About me" data-zh-aria="关于我">
     <div>
       <h1 data-zh="唐子轩">Zixuan Tang <span data-zh="AI 产品与系统工程师">AI Product &amp; Systems Engineer</span></h1>
-      <p><span data-zh="我用 Rust 做智能体运行时和流式语音系统，也和创作者、老师一起设计产品。我做的">I build agent runtimes and streaming audio systems in Rust. I also work with creators and teachers to build tools like a </span><a href="#creator" data-zh="短视频创作助手">WeChat coach</a><span data-zh="能把几天的聊天整理成选题，"> that turns voice notes into video ideas and a </span><a href="#classroom" data-zh="课堂助教">classroom assistant</a><span data-zh="能带学生从答案回到课件原页。"> that links answers to the original slides.</span></p>
+      <p><span data-zh="我和创作者、老师一起做 AI 产品，也用 Rust 开发智能体运行时和流式语音系统。我做的">I build AI products with creators and teachers, and develop agent runtimes and streaming audio systems in Rust. My work includes a </span><a href="#creator" data-zh="短视频创作助手">WeChat coach</a><span data-zh="能把几天的聊天整理成选题，"> that turns voice notes into video ideas and a </span><a href="#classroom" data-zh="课堂助教">classroom assistant</a><span data-zh="能带学生从答案回到课件原页。"> that links answers to the original slides.</span></p>
       <p data-zh="最近在探索 AI 如何积累和复用经验，逐渐理解每个人的目标与节奏。">I’m exploring how agents can learn from past work and adapt to each person’s goals.</p>
       <div class="byline">
         <a href="https://github.com/wimpama" target="_blank" rel="noopener"><svg><use href="#branch"/></svg>GitHub <svg><use href="#up"/></svg></a>
@@ -105,15 +104,17 @@ const portfolioLocale = (() => {
       <figcaption data-zh="北京 · ITEC 2025 AI 场景专项赛">Presenting at ITEC 2025, Beijing</figcaption>
     </figure>
   </section>
-  <section id="engineering" class="part">
-    <h2 data-zh="系统架构">System architecture <i data-zh="Systems"></i>
-      <span class="index"><a href="#runtime" data-zh="Rust 运行记录">Rust examples</a><a href="#creator-architecture" data-zh="创作助手架构 ↓">Creator coach architecture ↓</a></span>
-    </h2>
-    <div class="system-pair">
+  <section id="work" class="part">
+     <h2 class="df-heading" data-zh="产品实践">Selected work <i data-zh="Selected work"></i>
+       <button type="button" id="df-every" aria-controls="seed-architecture creator-architecture voice-design artz-design class-design" aria-expanded="false">
+       <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 15h12M7 8l3-3 3 3M7 12l3 3 3-3"/></svg><span></span></button>
+     </h2>
+     <div class="df-index"><a href="#seed">Seed</a><a href="#voice" data-zh="创星">Hello AI</a><a href="#creator" data-zh="短视频创作助手">Creator coach</a><a href="#artz" data-zh="致美 AI">Artz AI</a><a href="#classroom" data-zh="未来课堂">Future Classroom</a><a href="#jingshi" data-zh="京师模力">Jingshi</a></div>
+     <div class="system-pair">
       <article id="seed">
-        <button class="preview" data-gallery="seed" aria-label="Enlarge Seed architecture" data-zh-aria="放大 Seed 架构图"><img data-map="seed" alt="How story dependencies lead to a reviewed edit in Seed" data-zh-alt="Seed 的叙事依赖图、审阅与版本校验" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
-        <div class="caption-row"><h3 data-zh="Seed · 剧本工作台">Seed · Screenplay editor</h3><button class="jump" data-gallery="seed" data-index="1" data-zh="详细架构">Full diagram <svg><use href="#zoom"/></svg></button></div>
-        <p data-zh="编剧改了一个角色的身世，哪些场戏要跟着改？我用有向图追踪影响。编剧逐条确认修改后，编辑器再核对原稿版本，避免覆盖刚写的内容。">When a writer changes a character’s backstory, a dependency graph flags the scenes that may need edits. The writer reviews each change. My editor checks the draft version again before writing.</p>
+        <button class="preview" type="button" id="seed-cover" aria-haspopup="dialog" aria-label="Enlarge Seed overview" data-zh-aria="放大 Seed 产品概览"><img data-map="seed" alt="Seed · From premise to episode script" data-zh-alt="Seed · 从构思到分集剧本" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
+        <div class="caption-row"><h3 data-zh="Seed · 剧本工作台">Seed · Screenwriting workspace</h3><button type="button" class="jump df-switch" data-toggle-design="seed" aria-expanded="false" aria-controls="seed-architecture"><span></span><i aria-hidden="true"></i></button></div>
+        <p><span data-zh="我把故事概论、人物小传、场景设定和分集剧本放进同一个工作台。删掉第三集的一场戏，第四集里她先签字的理由还站得住吗？">I built a workspace for developing a premise, character bios, settings and episode scripts. Cut one scene from episode three. Does her decision to sign first in episode four still make sense? </span><a href="#seed-case" data-seed-open="7" aria-controls="seed-architecture" data-zh="试删一场 →">Try the cut →</a></p>
       </article>
       <article id="voice">
         <button class="preview" data-gallery="hello" aria-label="Enlarge Hello AI architecture" data-zh-aria="放大创星语音架构图"><img data-map="hello" alt="Time to first audio and parallel speech synthesis in Hello AI" data-zh-alt="创星的首音延迟对照、并发语音合成与顺序播放" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
@@ -121,41 +122,9 @@ const portfolioLocale = (() => {
         <p><span data-zh="我用 Rust 重写了场馆语音客户端。最多三句话并发合成，播放时仍按原句顺序。同一段录音下，首音等待从 18.30 秒缩短到 5.24 秒。">I rewrote the voice client in Rust. It synthesizes up to three sentences in parallel and plays them in order. On the same recording, time to first audio fell from 18.30 to 5.24 seconds. </span><a href="#voice-demo" data-zh="看现场演示 →">Watch the demo →</a></p>
       </article>
     </div>
-    <h2 id="runtime" data-zh="智能体运行时">Agent runtime <i data-zh="Runtime &amp; harness">Rust</i>
-      <a class="jump" href="https://github.com/wimpama/seed-store-rs" target="_blank" rel="noopener"><svg><use href="#branch"/></svg>seed-store-rs<svg><use href="#up"/></svg></a>
-    </h2>
-    <p class="lead" data-zh="我把写入、授权和计划复用的逻辑整理成了 Rust 开源库。这里可以对照运行记录，也可以复制命令在仓库里复现。">I built a Rust library for agent permissions, writes and plan reuse. Compare recorded outputs or run the examples in the repository.</p>
-    <div class="lab">
-      <div class="tabs" role="group" aria-label="Runtime examples" data-zh-aria="选择运行示例">
-        <button data-zh="写入与重试" aria-pressed="true">Writes &amp; retries</button>
-        <button data-zh="权限边界" aria-pressed="false">Permissions</button>
-        <button data-zh="复用执行计划" aria-pressed="false">Plan reuse</button>
-        <button data-zh="执行前检查" aria-pressed="false">Revalidation</button>
-      </div>
-      <div class="labbody">
-        <div class="explain">
-          <h3 id="q"></h3>
-          <p id="finding"></p>
-          <div class="switch" role="group" aria-label="Select a scenario" data-zh-aria="切换执行条件"><button></button><button></button></div>
-        </div>
-        <div class="terminal">
-          <div class="bar">
-            <code id="command"></code>
-            <button id="copy" aria-label="Copy command" data-zh-aria="复制命令"><svg><use href="#icon-copy"/></svg><span data-zh="复制">Copy</span></button>
-          </div>
-          <pre id="output" aria-label="Recorded output from the repository" data-zh-aria="仓库示例的运行记录"></pre>
-          <div class="terminalFoot"><span id="logMode" data-zh="运行记录 · 节选">Recorded output · excerpt</span><button id="logs" aria-controls="full" aria-expanded="false"></button></div>
-        </div>
-      </div>
-      <pre id="full" hidden tabindex="0" aria-label="Full recorded output" data-zh-aria="完整运行记录"></pre>
-    </div>
-  </section>
-  <section id="work" class="part">
-    <h2 data-zh="产品实践">Selected products <i data-zh="Selected work"></i>
-      <span class="index"><a href="#creator" data-zh="创作助手">Creator coach</a><a href="#artz" data-zh="致美 AI">Artz AI</a><a href="#classroom" data-zh="未来课堂">Future Classroom</a><a href="#jingshi" data-zh="京师模力">Jingshi</a></span>
-    </h2>
-    <article id="creator" class="story">
-      <div class="headline"><h3 data-zh="短视频创作助手">AI coach for video creators <span data-zh="让选题从生活里长出来">From everyday moments to scripts</span></h3><a class="jump" href="#creator-architecture" data-zh="系统架构 ↓">Architecture ↓</a></div>
+    <section hidden class="sd-unit" id="seed-architecture"></section>
+    <div id="voice-design" class="df-extra" hidden></div><article id="creator" class="story">
+      <div class="headline"><h3 data-zh="短视频创作助手">AI coach for video creators <span data-zh="让选题从生活里长出来">From everyday moments to scripts</span></h3><button type="button" class="jump df-switch" data-toggle-design="creator" aria-expanded="false" aria-controls="creator-architecture"><span></span><i aria-hidden="true"></i></button></div>
       <p class="lead" data-zh="我和一位大 V 一起设计了这款创作助手，并负责核心开发。创作者在微信里分享近况，AI 教练结合账号定位追问细节。第二天，小程序把几天的素材串成选题，帮创作者搭结构、写稿和准备拍摄。">I designed this with an established creator and wrote the core code. As creators share their day on WeChat, an AI coach asks follow-up questions tailored to their audience. The next morning, a mini app turns recent conversations into video ideas, outlines and scripts.</p>
       <div class="replay">
         <div class="casebar">
@@ -186,7 +155,7 @@ const portfolioLocale = (() => {
           </section>
         </div>
       </div>
-      <section id="creator-architecture">
+      <section id="creator-architecture" hidden>
         <div id="creator-atlas"></div>
         <div id="creator-case" hidden>
         <div class="caption-row">
@@ -308,6 +277,35 @@ const portfolioLocale = (() => {
       <button class="preview" data-gallery="jingshi"><img src="assets/jingshi-5.png" loading="lazy" alt="Jingshi Moli library of teaching apps grouped by subject and task" data-zh-alt="京师模力教师应用广场，按学科和任务选择不同应用"><span><svg><use href="#zoom"/></svg></span></button>
     </article>
   </section>
+  <section id="engineering" class="part"><h2 id="runtime" data-zh="智能体运行时">Agent runtime <i data-zh="Runtime &amp; harness">Rust</i>
+      <a class="jump" href="https://github.com/wimpama/seed-store-rs" target="_blank" rel="noopener"><svg><use href="#branch"/></svg>seed-store-rs<svg><use href="#up"/></svg></a>
+    </h2>
+    <p class="lead" data-zh="我把写入、授权和计划复用的逻辑整理成了 Rust 开源库。这里可以对照运行记录，也可以复制命令在仓库里复现。">I built a Rust library for agent permissions, writes and plan reuse. Compare recorded outputs or run the examples in the repository.</p>
+    <div class="lab">
+      <div class="tabs" role="group" aria-label="Runtime examples" data-zh-aria="选择运行示例">
+        <button data-zh="写入与重试" aria-pressed="true">Writes &amp; retries</button>
+        <button data-zh="权限边界" aria-pressed="false">Permissions</button>
+        <button data-zh="复用执行计划" aria-pressed="false">Plan reuse</button>
+        <button data-zh="执行前检查" aria-pressed="false">Revalidation</button>
+      </div>
+      <div class="labbody">
+        <div class="explain">
+          <h3 id="q"></h3>
+          <p id="finding"></p>
+          <div class="switch" role="group" aria-label="Select a scenario" data-zh-aria="切换执行条件"><button></button><button></button></div>
+        </div>
+        <div class="terminal">
+          <div class="bar">
+            <code id="command"></code>
+            <button id="copy" aria-label="Copy command" data-zh-aria="复制命令"><svg><use href="#icon-copy"/></svg><span data-zh="复制">Copy</span></button>
+          </div>
+          <pre id="output" aria-label="Recorded output from the repository" data-zh-aria="仓库示例的运行记录"></pre>
+          <div class="terminalFoot"><span id="logMode" data-zh="运行记录 · 节选">Recorded output · excerpt</span><button id="logs" aria-controls="full" aria-expanded="false"></button></div>
+        </div>
+      </div>
+      <pre id="full" hidden tabindex="0" aria-label="Full recorded output" data-zh-aria="完整运行记录"></pre>
+    </div>
+  </section>
   <section id="demo" class="part">
     <h2 data-zh="影音演示">Product recordings <i data-zh="Visuals &amp; audio"></i></h2>
     <div class="duo">
@@ -344,7 +342,7 @@ const portfolioLocale = (() => {
     <div class="events">
       <button class="poster preview" data-gallery="events" aria-label="Enlarge the GeekTime course poster" data-zh-aria="放大极客时间课程海报"><img src="assets/geektime-course.jpg" loading="lazy" alt="AI for audio and video, taught by Zixuan Tang" data-zh-alt="极客时间 AI 音视频创作入门课，讲师唐子轩"></button>
       <div class="appearances">
-        <article class="geek"><h4 data-zh="极客时间 · AI 音视频创作入门课">GeekTime · AI for audio and video</h4><p data-zh="我带学员把自己的创作方法变成可复用的 AI 工作流。我们用一部短片做练习，拆解从分镜到成片的每一步，再写插件把重复操作自动化。">I taught creators to build reusable AI workflows for their own projects. We broke down the making of a short film, from storyboard to final cut, and wrote plugins to automate repetitive tasks.</p></article>
+        <article class="geek"><h4 data-zh="极客时间 · AI 音视频创作入门课">GeekTime · AI for audio and video</h4><p data-zh="以一部 AI 短片的完整制作为主线，从分镜设计、关键帧生成到声音设计与剪辑，讲解如何运用工程思维拆解创作问题，构建自己的 AI 创作工作流。">I guided students through making an AI short film, from storyboarding and keyframe generation to sound design and editing. I showed them how to apply engineering principles to break down creative challenges and build their own AI workflows.</p></article>
         <article><button class="mini workshop" data-gallery="events" data-index="1"><img loading="lazy" src="assets/workshop.jpg" alt="AI workshop for designers" data-zh-alt="设计师 AI 实战成长训练营现场"></button><div><h4 data-zh="设计师 AI 实战成长训练营">AI workshop for designers</h4><p data-zh="设计与数字内容创作实操分享">A hands-on session on using AI in design and digital media.</p></div></article>
         <article><button class="mini interview" data-gallery="events" data-index="2"><img loading="lazy" src="assets/interview.jpg" alt="Interview with Yuandian Academy" data-zh-alt="原点学堂夜校采访画面"></button><div><h4 data-zh="原点学堂 · AIGC 艺术创作访谈">Yuandian Academy · Interview on AI and art</h4><p data-zh="聊聊创作中哪些判断留给人，哪些环节交给 AI。">Which creative decisions should stay with the artist, and where can AI help?</p></div></article>
         <article><button class="mini ifly" data-gallery="events" data-index="3"><img loading="lazy" src="assets/iflytek.jpg" alt="At the iFLYTEK AI Developer Competition" data-zh-alt="科大讯飞 AI 开发者大赛现场"></button><div><h4 data-zh="科大讯飞 AI 开发者大赛">iFLYTEK AI Developer Competition</h4><p data-zh="参赛选手 / 嘉宾">Contestant and guest</p></div></article>
@@ -366,6 +364,8 @@ const portfolioLocale = (() => {
 <script src="content.js"></script>
 <script src="examples.js"></script>
 <script src="policy.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=overview1"></script>
+<script src="seed.js?v=overview1"></script>
+<script src="designs.js?v=overview1"></script>
 </body>
 </html>
