@@ -12,6 +12,7 @@ scenarios:[
  desk:[['workbench.png','网页创作工作台 · 开发截图']],
  classroom:['端到端技术架构','总体架构','知识库与证据溯源','教学策略与回答核验','多模态输入与教学工具','个性化辅导与双层记忆','教师协同与学情分析','平台工程与运行治理'].map((s,i)=>['course-'+i+'.png',s]),
  jingshi:[['jingshi-5.png','京师模力 · 教师应用广场'],['jingshi-8.png','京师模力 · 互动课件'],['jingshi-10.png','京师模力 · 多模态教学应用']],
+ pitches:[['pitches-architecture-zh.svg','短视频创作助手 · 从微信聊天到拍摄稿']],
  seed:[['seed-architecture-zh.svg','Seed · 从构思到分集剧本']],
  hello:[['hello-architecture-zh.svg','创星 · 首音延迟与并发合成'],['hello-ai-latency-architecture.png','创星 · 流式语音与版本更新']],
 
@@ -49,6 +50,7 @@ details.en = {
   desk:[['workbench.png','Web editor · Work in progress']],
   classroom:['End-to-end architecture','System overview','Knowledge base and source tracing','Teaching strategies and answer checks','Multimodal input and teaching tools','Personal tutoring and memory','Teacher handoff and class reports','Deployment and operations'].map((s,i)=>['course-'+i+'.png',s]),
   jingshi:[['jingshi-5.png','Jingshi Moli · Teacher app library'],['jingshi-8.png','Jingshi Moli · Interactive lessons'],['jingshi-10.png','Jingshi Moli · Multimodal activities']],
+ pitches:[['pitches-architecture-en.svg','Creator coach · From chat to script']],
  seed:[['seed-architecture-en.svg','Seed · From premise to script']],
   hello:[['hello-architecture-en.svg','Hello AI · Latency and speech synthesis'],['hello-ai-latency-architecture.png','Hello AI · Full architecture (Chinese)']],
 

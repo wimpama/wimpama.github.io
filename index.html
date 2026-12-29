@@ -51,7 +51,7 @@ const portfolioLocale = (() => {
 </script>
 <meta name="theme-color" content="#fbfaf6">
 <title>Zixuan Tang · AI Product &amp; Systems Engineer</title>
-<link rel="stylesheet" href="site.css?v=story2">
+<link rel="stylesheet" href="site.css?v=pair1">
 </head>
 <body id="top">
 <svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
@@ -109,23 +109,23 @@ const portfolioLocale = (() => {
        <button type="button" id="df-every" aria-controls="seed-architecture creator-architecture voice-design artz-design class-design" aria-expanded="false">
        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 15h12M7 8l3-3 3 3M7 12l3 3 3-3"/></svg><span></span></button>
      </h2>
-     <div class="df-index"><a href="#seed">Seed</a><a href="#voice" data-zh="创星">Hello AI</a><a href="#creator" data-zh="短视频创作助手">Creator coach</a><a href="#artz" data-zh="致美 AI">Artz AI</a><a href="#classroom" data-zh="未来课堂">Future Classroom</a><a href="#jingshi" data-zh="京师模力">Jingshi</a></div>
+     <div class="df-index"><a href="#seed">Seed</a><a href="#creator" data-zh="短视频创作助手">Creator coach</a><a href="#artz" data-zh="致美 AI">Artz AI</a><a href="#classroom" data-zh="未来课堂">Future Classroom</a><a href="#jingshi" data-zh="京师模力">Jingshi</a><a href="#voice" data-zh="创星">Hello AI</a></div>
      <div class="system-pair">
       <article id="seed">
         <button class="preview" type="button" id="seed-cover" aria-haspopup="dialog" aria-label="Enlarge Seed overview" data-zh-aria="放大 Seed 产品概览"><img data-map="seed" alt="Seed · From premise to episode script" data-zh-alt="Seed · 从构思到分集剧本" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
         <div class="caption-row"><h3 data-zh="Seed · 剧本工作台">Seed · Screenwriting workspace</h3><button type="button" class="jump df-switch" data-toggle-design="seed" aria-expanded="false" aria-controls="seed-architecture"><span></span><i aria-hidden="true"></i></button></div>
         <p><span data-zh="我把故事概论、人物小传、场景设定和分集剧本放进同一个工作台。试着删掉《白马经过的下午》里妹妹挪椅子的那一段，再读婚礼那场戏。">I built a workspace for story outlines, character bios, settings and episode scripts. Cut the moment when the bride moves a chair in The Afternoon the White Horse Passed By. Then reread the wedding scene. </span><a href="#seed-case" data-seed-open="7" aria-controls="seed-architecture" data-zh="读剧本片段 →">Read the scene →</a></p>
       </article>
-      <article id="voice">
-        <button class="preview" data-gallery="hello" aria-label="Enlarge Hello AI architecture" data-zh-aria="放大创星语音架构图"><img data-map="hello" alt="Time to first audio and parallel speech synthesis in Hello AI" data-zh-alt="创星的首音延迟对照、并发语音合成与顺序播放" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
-        <div class="caption-row"><h3 data-zh="创星 · 场馆语音交互">Hello AI · Voice exhibit</h3><button class="jump" data-gallery="hello" data-index="1" data-zh="详细架构">Full diagram <svg><use href="#zoom"/></svg></button></div>
-        <p><span data-zh="我用 Rust 重写了场馆语音客户端。最多三句话并发合成，播放时仍按原句顺序。同一段录音下，首音等待从 18.30 秒缩短到 5.24 秒。">I rewrote the voice client in Rust. It synthesizes up to three sentences in parallel and plays them in order. On the same recording, time to first audio fell from 18.30 to 5.24 seconds. </span><a href="#voice-demo" data-zh="看现场演示 →">Watch the demo →</a></p>
+      <article id="creator-overview">
+        <button class="preview" type="button" id="creator-cover" aria-haspopup="dialog" aria-label="Enlarge the creator workflow" data-zh-aria="放大短视频创作流程"><img data-map="pitches" alt="From WeChat conversations to a script, with the creator's permission" data-zh-alt="从微信聊天到拍摄稿，按作者授权选择素材" width="620" height="340" fetchpriority="high"><span><svg><use href="#zoom"/></svg></span></button>
+        <div class="caption-row"><h3 data-zh="短视频创作助手">AI coach for video creators</h3><button type="button" class="jump df-switch" data-toggle-design="creator" aria-expanded="false" aria-controls="creator-architecture"><span></span><i aria-hidden="true"></i></button></div>
+        <p><span data-zh="我和一位短视频大 V 共同设计这款助手，负责微信教练和小程序的核心开发。今天在微信里聊近况，明天就能挑选题、搭结构、改稿。">I designed this with an established video creator and built the core of the WeChat coach and mini app. Creators chat about their day, then pick an idea, outline it and edit a script the next morning. </span><a href="#creator" data-zh="试着写一条 →">Try the workflow →</a></p>
       </article>
     </div>
     <section hidden class="sd-unit" id="seed-architecture"></section>
-    <div id="voice-design" class="df-extra" hidden></div><article id="creator" class="story">
-      <div class="headline"><h3 data-zh="短视频创作助手">AI coach for video creators <span data-zh="让选题从生活里长出来">From everyday moments to scripts</span></h3><button type="button" class="jump df-switch" data-toggle-design="creator" aria-expanded="false" aria-controls="creator-architecture"><span></span><i aria-hidden="true"></i></button></div>
-      <p class="lead" data-zh="我和一位短视频大 V 一起设计了这款助手，负责微信教练和小程序的核心开发。创作者在微信里随手聊几句。第二天打开小程序，就能挑选题、搭结构，照稿讲，或者跟着提问用自己的话讲。">I designed this with an established video creator and built the core of the WeChat coach and mini app. Tell the coach about your day. The next morning, pick an idea and outline, then read a script or talk through a series of prompts.</p>
+    <article id="creator" class="story">
+      <div class="headline"><h3 data-zh="让选题从生活里长出来">From everyday moments to scripts</h3><a class="jump" href="#creator-case" data-zh="逐句审稿 →">Review a line →</a></div>
+      <p class="lead" data-zh="选一段微信对话，看看第二天能拍什么。写好后，可以照着逐字稿讲，也可以切到心流口播，跟着提问用自己的话讲。">Pick a conversation and see what you could film the next day. Read the script or switch to prompts and tell the story in your own words.</p>
       <div class="replay">
         <div class="casebar">
           <div id="case-list" class="picks" role="group" aria-label="Choose a creator" data-zh-aria="选择创作者案例">
@@ -310,6 +310,15 @@ const portfolioLocale = (() => {
       </div>
       <pre id="full" hidden tabindex="0" aria-label="Full recorded output" data-zh-aria="完整运行记录"></pre>
     </div>
+    <article id="voice">
+      <div class="voice-copy">
+        <h3 data-zh="创星 · 场馆语音交互">Hello AI · Voice exhibit</h3>
+        <p><span data-zh="我用 Rust 重写了场馆语音客户端。最多三句话并发合成，播放时仍按原句顺序。同一段录音下，首音等待从 18.30 秒缩短到 5.24 秒。">I rewrote the voice client in Rust. It synthesizes up to three sentences in parallel and plays them in order. On the same recording, time to first audio fell from 18.30 to 5.24 seconds. </span></p>
+        <div class="row"><button class="jump" data-gallery="hello" data-index="1" data-zh="详细架构">Full diagram <svg><use href="#zoom"/></svg></button><a href="#voice-demo" data-zh="看现场演示 →">Watch the demo →</a></div>
+      </div>
+      <button class="preview" data-gallery="hello" aria-label="Enlarge Hello AI architecture" data-zh-aria="放大创星语音架构图"><img data-map="hello" alt="Time to first audio and parallel speech synthesis in Hello AI" data-zh-alt="创星的首音延迟对照、并发语音合成与顺序播放" width="620" height="340" loading="lazy"><span><svg><use href="#zoom"/></svg></span></button>
+    </article>
+    <div id="voice-design" class="df-extra" hidden></div>
   </section>
   <section id="demo" class="part">
     <h2 data-zh="影音演示">Product recordings <i data-zh="Visuals &amp; audio"></i></h2>
@@ -366,11 +375,11 @@ const portfolioLocale = (() => {
   <p id="guide" hidden></p>
   <div class="pager"><button id="prev" aria-label="Previous image" data-zh-aria="上一张">←</button><span id="count"></span><button id="next" aria-label="Next image" data-zh-aria="下一张">→</button></div>
 </dialog>
-<script src="content.js?v=story2"></script>
+<script src="content.js?v=pair1"></script>
 <script src="examples.js?v=story2"></script>
 <script src="policy.js?v=story2"></script>
 <script src="app.js?v=story2"></script>
 <script src="seed.js?v=story2"></script>
-<script src="designs.js?v=story2"></script>
+<script src="designs.js?v=pair1"></script>
 </body>
 </html>

@@ -86,8 +86,9 @@ const q=(s,p=document)=>p.querySelector(s)
    return group
  })
  const [seed,coach]=groups
- const cover=q('#seed-cover')
- cover.onclick=()=>enlarge(q('img',cover))
+ for(const cover of document.querySelectorAll('#seed-cover,#creator-cover')){
+   cover.onclick=()=>enlarge(q('img',cover))
+ }
  let full=false
  const labels=()=>{
    const allOn=groups.every(s=>s.many&&!s.container.hidden)

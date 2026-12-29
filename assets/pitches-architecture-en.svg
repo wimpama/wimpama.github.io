@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="680" viewBox="0 0 620 340" role="img" aria-labelledby="name desc"><title id="name">From chat to script</title><desc id="desc">The seller chooses what can be shared. The stall-only script stays at the counter.</desc>
+<defs><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.81" fill="#375065" opacity=".42"/></pattern>
+<marker id="a0" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#89a6bf" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a1" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#7bcaff" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a2" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#c9b4ff" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a3" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#61e5c2" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a4" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ffca7f" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a5" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#ff9f90" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a6" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#bccfdf" d="M0 0L8 4L0 8L2 4Z"/></marker>
+<marker id="a7" viewBox="0 0 8 8" refX="7.4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#90aabd" d="M0 0L8 4L0 8L2 4Z"/></marker>
+</defs><rect width="100%" height="100%" fill="#091826"/><rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="20" y="34" data-bound="300" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="650" fill="#f0f7ff">From chat to script</text>
+<text x="598" y="33" data-bound="190" text-anchor="end" font-family="Consolas, SFMono-Regular, monospace, Microsoft YaHei" font-size="14.5" font-weight="500" fill="#bccfdf">WeChat / Mini App</text>
+<path d="M20 48L600 48" stroke="#324b5e" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="67" width="127" height="69" rx="6" fill="#122d43" stroke="#7bcaff" stroke-width="1" />
+<text x="83.5" y="94" data-bound="117" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.6" font-weight="640" fill="#7bcaff">WeChat</text>
+<text x="83.5" y="118" data-bound="120" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.7" font-weight="450" fill="#bccfdf">Voice and text</text>
+<rect x="171" y="67" width="127" height="69" rx="6" fill="#262640" stroke="#c9b4ff" stroke-width="1" />
+<text x="234.5" y="94" data-bound="117" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.6" font-weight="640" fill="#c9b4ff">Pitches</text>
+<text x="234.5" y="118" data-bound="120" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.7" font-weight="450" fill="#bccfdf">Consent check</text>
+<path d="M148 101L170 101" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="322" y="67" width="127" height="69" rx="6" fill="#262640" stroke="#c9b4ff" stroke-width="1" />
+<text x="385.5" y="94" data-bound="117" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.6" font-weight="640" fill="#c9b4ff">Outline</text>
+<text x="385.5" y="118" data-bound="120" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.7" font-weight="450" fill="#bccfdf">Hook and beats</text>
+<path d="M299 101L321 101" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<rect x="473" y="67" width="127" height="69" rx="6" fill="#103136" stroke="#61e5c2" stroke-width="1" />
+<text x="536.5" y="94" data-bound="117" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16.6" font-weight="640" fill="#61e5c2">Script</text>
+<text x="536.5" y="118" data-bound="120" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14.7" font-weight="450" fill="#bccfdf">Cues and shots</text>
+<path d="M450 101L472 101" stroke="#61e5c2" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<text x="20" y="177" data-bound="350" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17.6" font-weight="650" fill="#f0f7ff">Can I mention the family story?</text>
+<text x="598" y="176" data-bound="210" text-anchor="end" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="500" fill="#ffca7f">Fireworks seller</text>
+<rect x="20" y="206" width="145" height="91" rx="7" fill="#122d43" stroke="#324b5e" stroke-width="1" />
+<path d="M3 5h18v12H11l-6 4v-4H3zM7 11h.5m4.5 0h.5m4.5 0h.5" transform="translate(36 221) scale(0.75)" fill="none" stroke="#7bcaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="61" y="236" data-bound="98" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" fill="#7bcaff">Chat</text>
+<text x="36" y="260" data-bound="122" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="510" fill="#f0f7ff">A sale</text>
+<text x="36" y="282" data-bound="122" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.5" font-weight="510" fill="#f0f7ff">Family story</text>
+<path d="M165 251L185 251Q190 251 190 246L190 225Q190 220 195 220L215 220" stroke="#61e5c2" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<path d="M165 251L185 251Q190 251 190 256L190 279Q190 284 195 284L215 284" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<circle cx="190" cy="251" r="3" fill="#7bcaff" stroke="#7bcaff" stroke-width="1.6"/>
+<rect x="217" y="198" width="128" height="44" rx="5" fill="#103136" stroke="#61e5c2" stroke-width="1" />
+<text x="281" y="226" data-bound="119" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" fill="#61e5c2">Stall only</text>
+<path d="M345 220L367 220" stroke="#61e5c2" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a3)"/>
+<text x="378" y="226" data-bound="219" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.4" font-weight="520" fill="#f0f7ff">“Who’s setting them off?”</text>
+<rect x="217" y="262" width="128" height="44" rx="5" fill="#262640" stroke="#c9b4ff" stroke-width="1" />
+<text x="281" y="290" data-bound="119" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="600" fill="#c9b4ff">Mention it</text>
+<path d="M345 284L367 284" stroke="#c9b4ff" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a2)"/>
+<text x="378" y="290" data-bound="219" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15.4" font-weight="520" fill="#f0f7ff">Voice only. No family photos.</text>
+</svg>
